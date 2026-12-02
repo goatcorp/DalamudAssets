@@ -647,7 +647,7 @@
     "AssemblyVersion": "2.1.0.0"
   },
   {
-    "Name": "Dalamud.CharacterDataSync",
+    "Name": "Dalamud.CharacterSync",
     "Reason": "Fails to load after 7.58hf1",
     "AssemblyVersion": "2.1.1.1"
   }
