@@ -101,6 +101,11 @@
       "Hash": "ADA0C94B92ACCBB7FAE799FE500DB986E923A623"
     },
     {
+      "Url": "https://raw.githubusercontent.com/goatcorp/DalamudAssets/master/UIRes/badgeAtlasV2.png",
+      "FileName": "UIRes/badgeAtlasV2.png",
+      "Hash": "56078591C38EB416791456246741F6E2EE38B40C"
+    },
+    {
       "Url": "https://raw.githubusercontent.com/goatcorp/DalamudAssets/master/UIRes/NotoSansCJK-Medium.ttc",
       "FileName": "UIRes/NotoSansCJK-Medium.ttc",
       "Hash": "32D8A300209C1F8C2AC5BCA1078AAE26870861B7"
