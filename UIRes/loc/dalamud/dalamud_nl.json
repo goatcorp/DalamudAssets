@@ -53,7 +53,7 @@
   },
   "DalamudInstallerPluginChangelogHelp": {
     "message": "Open plugin wijzigingen",
-    "description": "<>c__DisplayClass71_0.<PrintUpdatedPlugins>b__0"
+    "description": "<>c__DisplayClass65_0.<PrintUpdatedPlugins>b__0"
   },
   "InstallerUpdateStatusPending": {
     "message": "In behandeling",
@@ -99,6 +99,18 @@
     "message": "Een plugin schakelen. Gebruik: /xltoggleplugin “Naam plugin”",
     "description": "PluginManagementCommandHandler..ctor"
   },
+  "PluginCommandsEnableTempHint": {
+    "message": "Enable a plugin temporarily. Will reset once the game is restarted or the plugin's state is changed in the installer. Usage: /xlenableplugintemp \"Plugin Name\"",
+    "description": "PluginManagementCommandHandler..ctor"
+  },
+  "PluginCommandsDisableTempHint": {
+    "message": "Disable a plugin. Will reset once the game is restarted or the plugin's state is changed in the installer. Usage: /xldisableplugintemp \"Plugin Name\"",
+    "description": "PluginManagementCommandHandler..ctor"
+  },
+  "PluginCommandsToggleTempHint": {
+    "message": "Toggle a plugin. Will reset once the game is restarted or the plugin's state is changed in the installer. Usage: /xltoggleplugintemp \"Plugin Name\"",
+    "description": "PluginManagementCommandHandler..ctor"
+  },
   "ProfileCommandsDisabling": {
     "message": "Verzameling \"{0}\" uitschakelen...",
     "description": "PluginManagementCommandHandler.HandleProfileOperation"
@@ -136,32 +148,32 @@
     "description": "PluginManagementCommandHandler.ValidatePluginName"
   },
   "PluginCommandsNotInDefaultProfile": {
-    "message": "Plugin “{0}” bevindt zich in een verzameling en kan niet worden beheerd via opdrachten. Beheer in plaats daarvan de verzameling.",
+    "message": "Plugin \"{0}\" is multiple collections and cannot be toggled individually. Manage the collections instead.",
     "description": "PluginManagementCommandHandler.ValidatePluginName"
   },
   "ProfileCommandsApplyFailed": {
     "message": "Het is niet gelukt om uw verzamelingen toe te passen. Controleer de console op fouten.",
-    "description": "<>c__DisplayClass18_0.<HandleProfileOperation>b__4"
+    "description": "<>c__DisplayClass21_0.<HandleProfileOperation>b__5"
   },
   "ProfileCommandsApplySuccess": {
     "message": "Verzamelingen toegepast.",
-    "description": "<>c__DisplayClass18_0.<HandleProfileOperation>b__4"
+    "description": "<>c__DisplayClass21_0.<HandleProfileOperation>b__5"
   },
   "PluginCommandsEnableSuccess": {
     "message": "Plugin “{0}” ingeschakeld.",
-    "description": "<>c__DisplayClass19_0.<HandlePluginOperation>b__3"
+    "description": "<>c__DisplayClass22_0.<HandlePluginOperation>b__4"
   },
   "PluginCommandsEnableFailed": {
     "message": "Het is niet gelukt om plugin “{0}” in te schakelen. Controleer de console op fouten.",
-    "description": "<>c__DisplayClass19_0.<HandlePluginOperation>b__3"
+    "description": "<>c__DisplayClass22_0.<HandlePluginOperation>b__4"
   },
   "PluginCommandsDisableSuccess": {
     "message": "Plugin “{0}” uitgeschakeld.",
-    "description": "<>c__DisplayClass19_0.<HandlePluginOperation>b__5"
+    "description": "<>c__DisplayClass22_0.<HandlePluginOperation>b__6"
   },
   "PluginCommandsDisableFailed": {
     "message": "Het is niet gelukt om plugin “{0}” uit te schakelen. Controleer de console op fouten.",
-    "description": "<>c__DisplayClass19_0.<HandlePluginOperation>b__5"
+    "description": "<>c__DisplayClass22_0.<HandlePluginOperation>b__6"
   },
   "PluginProfilesNewProfile": {
     "message": "Nieuwe Verzameling",
@@ -247,41 +259,93 @@
     "message": "De volgende plugins zijn automatisch bijgewerkt:",
     "description": "<RunAutoUpdates>d__32.MoveNext"
   },
+  "UiBuilderErrorOccurred": {
+    "message": "An error occurred while rendering this plugin. Please contact the developer for details.",
+    "description": "UiBuilder.DrawErrorWindow"
+  },
+  "UiBuilderErrorRecoverButton": {
+    "message": "Attempt to retry",
+    "description": "UiBuilder.DrawErrorWindow"
+  },
+  "UiBuilderErrorReloadButton": {
+    "message": "Reload Plugin",
+    "description": "UiBuilder.DrawErrorWindow"
+  },
+  "UiBuilderReloadSuccess": {
+    "message": "The plugin '{0}' was reloaded successfully.",
+    "description": "<>c__DisplayClass143_0.<DrawErrorWindow>b__2"
+  },
+  "UiBuilderReloadSuccessTitle": {
+    "message": "Plugin reloaded!",
+    "description": "<>c__DisplayClass143_0.<DrawErrorWindow>b__2"
+  },
+  "UiBuilderReloadFailure": {
+    "message": "The plugin '{0}' could not be reloaded.",
+    "description": "<>c__DisplayClass143_0.<DrawErrorWindow>b__2"
+  },
+  "UiBuilderReloadFailureTitle": {
+    "message": "Plugin reload failed!",
+    "description": "<>c__DisplayClass143_0.<DrawErrorWindow>b__2"
+  },
   "WindowSystemContextActionPin": {
     "message": "Pin Venster",
-    "description": "Window.DrawInternal"
+    "description": "WindowHost.DrawInternal"
   },
   "WindowSystemContextActionPinHint": {
     "message": "Vastgemaakte vensters worden niet verplaatst of verkleind als je erop klikt en sleept, en ze worden ook niet gesloten als je op escape drukt.",
-    "description": "Window.DrawInternal"
+    "description": "WindowHost.DrawInternal"
   },
   "WindowSystemContextActionClickthrough": {
     "message": "Maak Doorklikkend",
-    "description": "Window.DrawInternal"
+    "description": "WindowHost.DrawInternal"
   },
   "WindowSystemContextActionClickthroughHint": {
     "message": "Doorklikvensters ontvangen geen invoer van de muis en worden niet verplaatst of verkleind. Ze zijn volledig inert.",
-    "description": "Window.DrawInternal"
+    "description": "WindowHost.DrawInternal"
   },
-  "WindowSystemContextActionAlpha": {
-    "message": "Opaciteit",
-    "description": "Window.DrawInternal"
+  "WindowSystemContextActionTopMost": {
+    "message": "Stay on top",
+    "description": "WindowHost.DrawInternal"
+  },
+  "WindowSystemContextActionTopMostHint": {
+    "message": "Stay-on-top windows will not move into the background.",
+    "description": "WindowHost.DrawInternal"
   },
   "WindowSystemContextActionReset": {
     "message": "Herstellen",
-    "description": "Window.DrawInternal"
+    "description": "WindowHost.DrawInternal"
+  },
+  "WindowSystemContextActionAlpha": {
+    "message": "Opaciteit",
+    "description": "WindowHost.DrawInternal"
+  },
+  "WindowSystemContextActionBlur": {
+    "message": "Background Blur",
+    "description": "WindowHost.DrawInternal"
+  },
+  "WindowSystemContextActionBlurDisabledHint": {
+    "message": "Background blur only takes effect when the window is inside the game window.",
+    "description": "WindowHost.DrawInternal"
   },
   "WindowSystemContextActionClickthroughDisclaimer": {
     "message": "Open dit menu opnieuw door op de drie streepjes te klikken om doorklikken uit te schakelen.",
-    "description": "Window.DrawInternal"
-  },
-  "WindowSystemContextActionViewportDisclaimer": {
-    "message": "Deze functies zijn alleen beschikbaar als dit venster zich in het spelvenster bevindt.",
-    "description": "Window.DrawInternal"
+    "description": "WindowHost.DrawInternal"
   },
   "WindowSystemContextActionPrintWindow": {
     "message": "Venster afdrukken",
-    "description": "Window.DrawInternal"
+    "description": "WindowHost.DrawInternal"
+  },
+  "WindowSystemErrorOccurred": {
+    "message": "Tijdens het weergeven van dit venster is er een fout opgetreden. Neem contact op met de ontwikkelaar voor meer informatie.",
+    "description": "WindowHost.DrawErrorMessage"
+  },
+  "WindowSystemErrorRecoverButton": {
+    "message": "Probeer opnieuw",
+    "description": "WindowHost.DrawErrorMessage"
+  },
+  "WindowSystemErrorClose": {
+    "message": "Venster sluiten",
+    "description": "WindowHost.DrawErrorMessage"
   },
   "DalamudUnloadHelp": {
     "message": "Laadt de XIVLauncher addon in het spel. Alleen voor foutopsporing!",
@@ -403,17 +467,45 @@
     "message": "Vensters met meerdere monitoren uitgeschakeld.",
     "description": "DalamudCommands.OnToggleMultiMonitorCommand"
   },
+  "DalamudInternalDrawErrorTitle": {
+    "message": "Dalamud Error",
+    "description": "DalamudInterface.DrawInternalErrorWindow"
+  },
+  "DalamudInternalDrawError": {
+    "message": "An error occurred while rendering the Dalamud interface. Some features may be unavailable, you may need to restart your game to continue using plugins.\nPlease contact us via Discord or GitHub.",
+    "description": "DalamudInterface.DrawInternalErrorWindow"
+  },
+  "DalamudInternalDrawErrorRecoverButton": {
+    "message": "Attempt to retry",
+    "description": "DalamudInterface.DrawInternalErrorWindow"
+  },
+  "DalamudInternalDrawErrorIgnoreButton": {
+    "message": "Ignore and disable Dalamud UI",
+    "description": "DalamudInterface.DrawInternalErrorWindow"
+  },
+  "DalamudBadgeArtist": {
+    "message": "Art by {0}",
+    "description": "DalamudInterface.DrawTitleScreenBadges"
+  },
   "TSMDalamudPlugins": {
     "message": "Plugin Installatievenster",
-    "description": "<>c__DisplayClass27_0.<.ctor>b__0"
+    "description": "<>c__DisplayClass30_0.<.ctor>b__0"
   },
   "TSMDalamudSettings": {
     "message": "Dalamud Instellingen",
-    "description": "<>c__DisplayClass27_0.<.ctor>b__0"
+    "description": "<>c__DisplayClass30_0.<.ctor>b__0"
   },
   "TSMDalamudDevMenu": {
     "message": "Ontwikkelaarsmenu",
-    "description": "<>c__DisplayClass27_0.<.ctor>b__0"
+    "description": "<>c__DisplayClass30_0.<.ctor>b__0"
+  },
+  "DalamudGamepadModeNotifierTitle": {
+    "message": "Gamepad Mode On",
+    "description": "GamepadModeNotifier.Draw"
+  },
+  "DalamudGamepadModeNotifierText": {
+    "message": "Dalamud is sending gamepad inputs to plugin windows.\nPress {0}+{1} to deactivate or press {2} to toggle the plugin installer.\nHold {3} to select windows.",
+    "description": "GamepadModeNotifier.Draw"
   },
   "ImGuiClipboardFunctionProviderClipboardInUse": {
     "message": "Een andere applicatie gebruikt het klembord. Probeer het later opnieuw.",
@@ -429,15 +521,15 @@
   },
   "ReShadeNoAddonSupportNotificationMinimizedText": {
     "message": "Verkeerde ReShade installatie",
-    "description": "<>c.<SetupHooks>b__134_0"
+    "description": "<>c.<SetupHooks>b__139_0"
   },
   "ReShadeNoAddonSupportNotificationContent": {
     "message": "Je installatie van ReShade heeft geen volledige addon-ondersteuning en werkt mogelijk niet met Dalamud en/of het spel.\nDownload en installeer ReShade met volledige addon-ondersteuning.",
-    "description": "<>c.<SetupHooks>b__134_0"
+    "description": "<>c.<SetupHooks>b__139_0"
   },
   "LearnMore": {
     "message": "Meer Informatie...",
-    "description": "<>c.<SetupHooks>b__134_14"
+    "description": "<>c.<SetupHooks>b__139_14"
   },
   "InstallerDevTools": {
     "message": "Gereedschap voor Ontwikkelaars",
@@ -482,6 +574,22 @@
   "InstallerCategoryCanBeUpdated": {
     "message": "Kan worden bijgewerkt",
     "description": "Locs.get_Category_UpdateablePlugins"
+  },
+  "InstallerCategoryEnabledPlugins": {
+    "message": "Enabled",
+    "description": "Locs.get_Category_EnabledPlugins"
+  },
+  "InstallerCategoryDisabledPlugins": {
+    "message": "Disabled",
+    "description": "Locs.get_Category_DisabledPlugins"
+  },
+  "InstallerCategoryIncompatiblePlugins": {
+    "message": "Incompatible",
+    "description": "Locs.get_Category_IncompatiblePlugins"
+  },
+  "InstallerCategoryFavoritePlugins": {
+    "message": "Favorites",
+    "description": "Locs.get_Category_FavoritePlugins"
   },
   "InstallerCategoryOther": {
     "message": "Overig",
@@ -535,10 +643,6 @@
     "message": "Dalamud brengt u alleen op de hoogte van updates als u niet actief bent.",
     "description": "ChangelogWindow.Draw"
   },
-  "DalamudGamepadModeNotifierText": {
-    "message": "Controllermodus staat AAN. Druk L1+L3 om uit te zetten, druk R3 om de plugin installatiescherm aan of uit te zetten.",
-    "description": "GamepadModeNotifierWindow.Draw"
-  },
   "RenameStyleModalTitle": {
     "message": "Stijl hernoemen",
     "description": "StyleEditorWindow.Draw"
@@ -567,10 +671,6 @@
     "message": "Stijl importeren van klembord",
     "description": "StyleEditorWindow.Draw"
   },
-  "StyleEditorNotAllowed": {
-    "message": "U kunt ingebouwde stijlen niet bewerken. Voeg eerst een nieuwe stijl toe.",
-    "description": "StyleEditorWindow.Draw"
-  },
   "StyleEditorApplying": {
     "message": "Stijl toepassen...",
     "description": "StyleEditorWindow.Draw"
@@ -583,45 +683,105 @@
     "message": "Kleuren",
     "description": "StyleEditorWindow.Draw"
   },
-  "Close": {
-    "message": "Sluiten",
+  "StyleEditorBlur": {
+    "message": "Blur",
     "description": "StyleEditorWindow.Draw"
   },
-  "SaveAndClose": {
-    "message": "Opslaan en afsluiten",
+  "StyleEditorWindowBgBlur": {
+    "message": "Background Blur strength",
+    "description": "StyleEditorWindow.Draw"
+  },
+  "DalamudSettingBackgroundBlurHint": {
+    "message": "This will allow you to set the strength of the blur effect for plugin windows.\nSet to 0% to disable the blur effect. This may not be supported by all of your plugins. Contact the plugin author if you want them to support this feature.",
+    "description": "StyleEditorWindow.Draw"
+  },
+  "StyleEditorWindowBgBlurTint": {
+    "message": "Background Blur Tint",
+    "description": "StyleEditorWindow.Draw"
+  },
+  "DalamudSettingBackgroundBlurTintHint": {
+    "message": "This will allow you to tint the background blur for inactive windows.",
+    "description": "StyleEditorWindow.Draw"
+  },
+  "StyleEditorWindowBgBlurTintActive": {
+    "message": "Background Blur Tint (Active Window)",
+    "description": "StyleEditorWindow.Draw"
+  },
+  "DalamudSettingBackgroundBlurTintActiveHint": {
+    "message": "This will allow you to tint the background blur for active windows.",
+    "description": "StyleEditorWindow.Draw"
+  },
+  "StyleEditorWindowBgBlurLuminosity": {
+    "message": "Background Blur Luminosity",
+    "description": "StyleEditorWindow.Draw"
+  },
+  "DalamudSettingBackgroundBlurLuminosityHint": {
+    "message": "Luminosity target color (RGB) and luminosity blend strength (Alpha).\nReduces contrast of the blurred background by replacing the blurred image's lightness with the target colors' lightness (keeping the blurred background's hue and saturation).",
+    "description": "StyleEditorWindow.Draw"
+  },
+  "StyleEditorCharacterAssignments": {
+    "message": "Character Assignments",
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorEnterName": {
     "message": "Voer de nieuwe naam voor deze stijl in.",
     "description": "StyleEditorWindow.Draw"
   },
+  "StyleEditorNotAllowed": {
+    "message": "U kunt ingebouwde stijlen niet bewerken. Voeg eerst een nieuwe stijl toe.",
+    "description": "StyleEditorWindow.DrawBuiltinWarning"
+  },
+  "StyleEditorCharacterAssignmentsHint": {
+    "message": "Assign a style to each character. When that character logs in, the assigned style will be applied automatically.",
+    "description": "StyleEditorWindow.DrawCharacterAssignmentsTab"
+  },
+  "StyleEditorCharacterAssignmentsLastSelected": {
+    "message": "Last selected",
+    "description": "StyleEditorWindow.DrawCharacterAssignmentsTab"
+  },
+  "StyleEditorNoCharacterAssignments": {
+    "message": "No character assignments yet. Add your current character using the button below.",
+    "description": "StyleEditorWindow.DrawCharacterAssignmentsTab"
+  },
+  "StyleEditorRemoveCharacterAssignment": {
+    "message": "Remove this character assignment",
+    "description": "StyleEditorWindow.DrawCharacterAssignmentsTab"
+  },
+  "StyleEditorAddCurrentCharacter": {
+    "message": "Add current character: {0}",
+    "description": "StyleEditorWindow.DrawCharacterAssignmentsTab"
+  },
+  "StyleEditorCharacterNotLoaded": {
+    "message": "You must be logged in to add your current character.",
+    "description": "StyleEditorWindow.DrawCharacterAssignmentsTab"
+  },
   "DalamudSettingsHeader": {
     "message": "Dalamud Instellingen",
     "description": "SettingsWindow.get_Title"
   },
   "DalamudSettingsSearchPlaceholder": {
-    "message": "Search for settings...",
+    "message": "Zoeken naar instellingen...",
     "description": "SettingsWindow.Draw"
   },
-  "DalamudSettingsSave": {
-    "message": "Wijzigingen opslaan",
-    "description": "SettingsWindow.Draw"
-  },
-  "DalamudSettingsSaveAndExit": {
-    "message": "Opslaan en sluiten",
+  "DalamudSettingsSaveBlocked": {
+    "message": "Some settings have invalid values and cannot be saved.",
     "description": "SettingsWindow.Draw"
   },
   "DalamudSettingsSearchResults": {
-    "message": "Search Results",
+    "message": "Zoekresultaten",
     "description": "SettingsWindow.DrawSearchResults"
   },
   "DalamudSettingsNoSearchResultsFound": {
-    "message": "No results found...",
+    "message": "Geen resultaten gevonden...",
     "description": "SettingsWindow.DrawSearchResults"
   },
   "DalamudSettingsDevPluginLocation": {
     "message": "Dev Plugin Locaties",
     "description": "DevPluginsSettingsEntry..ctor"
+  },
+  "DalamudSettingDevModeDisabledWithDevPlugins": {
+    "message": "Developer Mode is disabled, but dev plugins were loaded during this session.\nThey will stay loaded, but will not show in the installer next time the game is restarted.",
+    "description": "DevPluginsSettingsEntry.Draw"
   },
   "DalamudSettingsChanged": {
     "message": "(Gewijzigd)",
@@ -635,13 +795,25 @@
     "message": "Selecteer Dev-plugin DLL",
     "description": "DevPluginsSettingsEntry.Draw"
   },
+  "DalamudDevPluginNicknameHint": {
+    "message": "Optional nickname shown next to the plugin name in the plugin list.",
+    "description": "DevPluginsSettingsEntry.Draw"
+  },
   "DalamudDevPluginLocationExists": {
     "message": "Locatie bestaat al.",
-    "description": "DevPluginsSettingsEntry.Draw"
+    "description": "DevPluginsSettingsEntry.AddDevPlugin"
   },
   "DalamudDevPluginInvalid": {
     "message": "De ingevoerde waarde is geen geldig pad naar een potentiële Dev-plugin.\nBedoelde je om het in plaats daarvan in te voeren als een aangepaste plugin opslagplaats in de onderstaande velden?",
-    "description": "DevPluginsSettingsEntry.Draw"
+    "description": "DevPluginsSettingsEntry.AddDevPlugin"
+  },
+  "DalamudDevPluginLocationFileDoesNotExist": {
+    "message": "File does not exist.",
+    "description": "DevPluginsSettingsEntry.TryGetError"
+  },
+  "DalamudDevPluginLocationManifestDoesNotExist": {
+    "message": "Manifest does not exist.",
+    "description": "DevPluginsSettingsEntry.TryGetError"
   },
   "DalamudSettingsLanguage": {
     "message": "Taal",
@@ -779,6 +951,70 @@
     "message": "Update deze altijd",
     "description": "SettingsTabAutoUpdates.<Draw>g__OptKindToString|13_5"
   },
+  "DalamudSettingsBadge": {
+    "message": "Badges",
+    "description": "SettingsTabBadge.get_Title"
+  },
+  "DalamudSettingBadgesHint": {
+    "message": "On this tab, you can unlock small badges that show on your title screen.\nBadge codes are usually given out during community events or contests.",
+    "description": "SettingsTabBadge.Draw"
+  },
+  "DalamudSettingsBadgesUnlock": {
+    "message": "Unlock a badge",
+    "description": "SettingsTabBadge.Draw"
+  },
+  "DalamudSettingsBadgesUnlockHint": {
+    "message": "If you have received a code for a badge, enter it here to unlock the badge.",
+    "description": "SettingsTabBadge.Draw"
+  },
+  "DalamudSettingsBadgesUnlockHintInput": {
+    "message": "Enter badge code here",
+    "description": "SettingsTabBadge.Draw"
+  },
+  "DalamudSettingsBadgesUnlockButton": {
+    "message": "Unlock Badge",
+    "description": "SettingsTabBadge.Draw"
+  },
+  "DalamudSettingsBadgesUnlockError": {
+    "message": "Failed to unlock badge. The code may be invalid or you may have already unlocked this badge.",
+    "description": "SettingsTabBadge.Draw"
+  },
+  "DalamudSettingsBadgesDidNone": {
+    "message": "You did not unlock any badges yet.",
+    "description": "SettingsTabBadge.Draw"
+  },
+  "DalamudSettingsShowBadgesOnTitleScreen": {
+    "message": "Show Badges on Title Screen",
+    "description": "SettingsTabBadge..ctor"
+  },
+  "DalamudSettingsShowBadgesOnTitleScreenHint": {
+    "message": "If enabled, your unlocked badges will also be shown on the title screen.",
+    "description": "SettingsTabBadge..ctor"
+  },
+  "DalamudSettingsBadgeCorner": {
+    "message": "Badge position",
+    "description": "SettingsTabBadge..ctor"
+  },
+  "DalamudSettingsBadgeCornerHint": {
+    "message": "The corner of the title screen your badges are shown from.",
+    "description": "SettingsTabBadge..ctor"
+  },
+  "DalamudSettingsBadgeCornerTopRight": {
+    "message": "Top right",
+    "description": "<>c.<.ctor>b__10_4"
+  },
+  "DalamudSettingsBadgeCornerTopLeft": {
+    "message": "Top left",
+    "description": "<>c.<.ctor>b__10_4"
+  },
+  "DalamudSettingsBadgeCornerBottomRight": {
+    "message": "Bottom right",
+    "description": "<>c.<.ctor>b__10_4"
+  },
+  "DalamudSettingsBadgeCornerBottomLeft": {
+    "message": "Bottom left",
+    "description": "<>c.<.ctor>b__10_4"
+  },
   "DalamudSettingsServerInfoBar": {
     "message": "Server informatiebalk",
     "description": "SettingsTabDtr.get_Title"
@@ -807,16 +1043,20 @@
     "message": "Indien aangevinkt, zullen de Server informatie Balk elementen naar rechts uitklappen in plaats van links.",
     "description": "SettingsTabDtr.Draw"
   },
-  "DalamudSettingsExperimental": {
-    "message": "Experimenteel",
-    "description": "SettingsTabExperimental.get_Title"
+  "DalamudSettingEnableDeveloperMode": {
+    "message": "Enable Developer Mode",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableDeveloperModeHint": {
+    "message": "Unlocks developer-specific settings.",
+    "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsPluginTest": {
     "message": "Download plugin testing builds/versies",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsPluginTestHint": {
-    "message": "Receive testing prereleases for selected plugins.\nTo opt-in to testing builds for a plugin, you have to right click it in the \"Installed Plugins\" tab of the plugin installer and select \"Receive plugin testing versions\".",
+    "message": "Ontvang testversies van geselecteerde plugins.\nOm je aan te melden voor het testen van een plugin, klik je met de rechtermuisknop op de plugin in het tabblad ‘Geïnstalleerde plugins’ van het plug-in-installatieprogramma en selecteer je ‘Testversies van plugins ontvangen’.",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsPluginTestWarning": {
@@ -829,6 +1069,34 @@
   },
   "DalamudSettingsClearHiddenHint": {
     "message": "Herstel plugins die u eerder hebt verborgen in het installatieprogramma voor plugins.",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableDeveloperModeDescription": {
+    "message": "Developer mode adds various features to Dalamud that are useful to plugin developers. This includes, but is not limited to:",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableDeveloperModeDevPlugins": {
+    "message": "Loading plugins from local paths",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableDeveloperModeTitleMenu": {
+    "message": "A developer menu entry on the title screen",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableDeveloperModeAsserts": {
+    "message": "A window showing failed ImGui asserts",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableDeveloperModeMainThread": {
+    "message": "Checks that plugins call game APIs in safe ways",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableDeveloperModeHooks": {
+    "message": "Verification of plugin hooks",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableDeveloperModeDescriptionEnd": {
+    "message": "These can sometimes cause plugins to behave differently. If you are encountering issues, please try again with developer mode disabled.",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableImGuiAsserts": {
@@ -854,6 +1122,10 @@
   "DalamudSettingsReShadeHandlingModeHint": {
     "message": "U kunt verschillende opties proberen om problemen te omzeilen.\nDe wijzigingen worden pas van kracht als u opnieuw opstart.",
     "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingsExperimental": {
+    "message": "Experimenteel",
+    "description": "SettingsTabExperimental.get_Title"
   },
   "DalamudSettingsGeneral": {
     "message": "Algemeen",
@@ -912,7 +1184,15 @@
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingsSystemMenuMsgHint": {
-    "message": "Voeg knoppen voor Dalamud plugins en instellingen toe aan het systeemmenu.",
+    "message": "Add buttons for Dalamud plugins and settings to the system menu. You may have to restart the game for this setting to take effect.",
+    "description": "SettingsTabGeneral..ctor"
+  },
+  "DalamudSettingsUpdateDisabledPluginsOnManualUpdate": {
+    "message": "Update disabled plugins",
+    "description": "SettingsTabGeneral..ctor"
+  },
+  "DalamudUpdateDisabledPluginsOnManualUpdateHint": {
+    "message": "Include disabled plugins when manually updating plugins from the installer.",
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingDoMbCollect": {
@@ -954,6 +1234,22 @@
   "DalamudSettingResetDefaultFont": {
     "message": "Standaard lettertype gebruiken",
     "description": "SettingsTabLook.Draw"
+  },
+  "DalamudSettingToggleGamepadNavigation": {
+    "message": "Plugins beheersen via gamepad",
+    "description": "SettingsTabLook.CreateGamepadGroup"
+  },
+  "DalamudSettingToggleGamepadNavigationHint": {
+    "message": "Hiermee kunt u schakelen tussen game- en plug-innavigatie via L1 + L3. \nSchakel het PluginInstaller-venster in via R3 als ImGui-navigatie is ingeschakeld.",
+    "description": "SettingsTabLook.CreateGamepadGroup"
+  },
+  "DalamudSettingGamepadAutoExit": {
+    "message": "Return gamepad control to the game when the last window closes",
+    "description": "SettingsTabLook.CreateGamepadGroup"
+  },
+  "DalamudSettingGamepadAutoExitHint": {
+    "message": "Automatically disable gamepad mode when closing the last open Dalamud/plugin window.",
+    "description": "SettingsTabLook.CreateGamepadGroup"
   },
   "DalamudSettingsOpenStyleEditor": {
     "message": "Open stijlbewerker",
@@ -1047,14 +1343,6 @@
     "message": "Hiermee kun je geluidseffecten die worden gegenereerd door plugin-gebruikersinterfaces in- of uitschakelen.\nDit wordt beïnvloed door de volume-instellingen van je in-game `Systeemgeluiden`.",
     "description": "SettingsTabLook..ctor"
   },
-  "DalamudSettingToggleGamepadNavigation": {
-    "message": "Plugins beheersen via gamepad",
-    "description": "SettingsTabLook..ctor"
-  },
-  "DalamudSettingToggleGamepadNavigationHint": {
-    "message": "Hiermee kunt u schakelen tussen game- en plug-innavigatie via L1 + L3. \nSchakel het PluginInstaller-venster in via R3 als ImGui-navigatie is ingeschakeld.",
-    "description": "SettingsTabLook..ctor"
-  },
   "DalamudSettingToggleTsm": {
     "message": "Titelscherm menu weergeven",
     "description": "SettingsTabLook..ctor"
@@ -1077,6 +1365,14 @@
   },
   "DalamudSettingReducedMotionHint": {
     "message": "Hierdoor worden bepaalde animaties van Dalamud onderdrukt, zoals de meldingspop-up.",
+    "description": "SettingsTabLook..ctor"
+  },
+  "DalamudSettingAllowSeasonalEvent": {
+    "message": "Allow Seasonal Events",
+    "description": "SettingsTabLook..ctor"
+  },
+  "DalamudSettingAllowSeasonalEventHint": {
+    "message": "Allow Dalamud to run certain seasonal events, such as April Fools.\nPlugins may also choose to hide certain content during seasonal events if this setting is disabled, but certain plugins may not respect this setting.",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingImeStateIndicatorOpacity": {
@@ -1107,6 +1403,22 @@
     "message": "Zoeken",
     "description": "Locs.get_Header_SearchPlaceholder"
   },
+  "InstallerFilterToggleTooltip": {
+    "message": "Show filters",
+    "description": "Locs.get_Filter_ToggleTooltip"
+  },
+  "InstallerFilterInstalled": {
+    "message": "Installed",
+    "description": "Locs.get_Filter_Installed"
+  },
+  "InstallerFilterUnverified": {
+    "message": "Custom Repository",
+    "description": "Locs.get_Filter_Unverified"
+  },
+  "InstallerFilterIncompatible": {
+    "message": "Incompatible",
+    "description": "Locs.get_Filter_Incompatible"
+  },
   "InstallerSearchScore": {
     "message": "Zoek score",
     "description": "Locs.get_SortBy_SearchScore"
@@ -1126,10 +1438,6 @@
   "InstallerNewOrNot": {
     "message": "Nieuw of niet",
     "description": "Locs.get_SortBy_NewOrNot"
-  },
-  "InstallerNotInstalled": {
-    "message": "Niet geïnstalleerd",
-    "description": "Locs.get_SortBy_NotInstalled"
   },
   "InstallerEnabledDisabled": {
     "message": "In-/uitschakelen",
@@ -1174,6 +1482,22 @@
   "InstallerNoPluginsDev": {
     "message": "Je hebt geen dev plugins. Voeg ze toe via de instellingen.",
     "description": "Locs.get_TabBody_NoPluginsDev"
+  },
+  "InstallerNoPluginsEnabled": {
+    "message": "You don't have any enabled plugins.",
+    "description": "Locs.get_TabBody_NoPluginsEnabled"
+  },
+  "InstallerNoPluginsDisabled": {
+    "message": "You don't have any disabled plugins.",
+    "description": "Locs.get_TabBody_NoPluginsDisabled"
+  },
+  "InstallerNoPluginsIncompatible": {
+    "message": "You don't have any incompatible plugins.",
+    "description": "Locs.get_TabBody_NoPluginsIncompatible"
+  },
+  "InstallerNoPluginsFavorite": {
+    "message": "You don't have any favorite plugins.\nYou can mark plugins as favorite in the plugin context menu.",
+    "description": "Locs.get_TabBody_NoPluginsFavorite"
   },
   "InstallerNoMatching": {
     "message": "Er zijn geen plugins gevonden die overeenkomen met uw zoekopdracht.",
@@ -1303,6 +1627,34 @@
     "message": "Plugin-gegevens resetten en opnieuw laden",
     "description": "Locs.get_PluginContext_DeletePluginConfigReload"
   },
+  "InstallerAddFavorite": {
+    "message": "Add to favorites",
+    "description": "Locs.get_PluginContext_AddFavorite"
+  },
+  "InstallerRemoveFavorite": {
+    "message": "Remove from favorites",
+    "description": "Locs.get_PluginContext_RemoveFavorite"
+  },
+  "InstallerPinPlugin": {
+    "message": "Pin to top",
+    "description": "Locs.get_PluginContext_PinPlugin"
+  },
+  "InstallerUnpinPlugin": {
+    "message": "Unpin from top",
+    "description": "Locs.get_PluginContext_UnpinPlugin"
+  },
+  "InstallerOpenConfigFile": {
+    "message": "Open config file",
+    "description": "Locs.get_PluginContext_OpenConfigFile"
+  },
+  "InstallerOpenConfigFolder": {
+    "message": "Open config folder",
+    "description": "Locs.get_PluginContext_OpenConfigFolder"
+  },
+  "InstallerOpenPluginFolder": {
+    "message": "Open plugin folder",
+    "description": "Locs.get_PluginContext_OpenPluginFolder"
+  },
   "InstallerAuthorWithoutDownloadCount": {
     "message": " van {0}",
     "description": "Locs.PluginBody_AuthorWithoutDownloadCount"
@@ -1330,6 +1682,10 @@
   "InstallerPlugin3rdPartyRepo": {
     "message": "Van aangepaste plugin repository {0}",
     "description": "Locs.PluginBody_Plugin3rdPartyRepo"
+  },
+  "InstallerPluginMainRepo": {
+    "message": "From the official plugin repository",
+    "description": "Locs.PluginBody_PluginMainRepo"
   },
   "InstallerOutdatedPluginBody ": {
     "message": "Deze plugin is verouderd en incompatibel.",
@@ -1486,6 +1842,18 @@
   "InstallerSingleProfileDisabled": {
     "message": "De collectie '{0}' die deze plugin bevat is uitgeschakeld.\nActiveer deze in de collectiebeheerder om de plugin individueel aan te zetten.",
     "description": "Locs.PluginButtonToolTip_SingleProfileDisabled"
+  },
+  "InstallerSingleProfileDoesNotWantActive": {
+    "message": "The collection '{0}' which contains this plugin is active, but is not set to activate on this character.\nPlease change the collection's settings or remove the plugin from that collection to toggle the plugin individually.",
+    "description": "Locs.PluginButtonToolTip_SingleProfileDoesNotWantActive"
+  },
+  "InstallerFavoriteTooltip": {
+    "message": "This plugin is in your favorites.",
+    "description": "Locs.get_PluginIconToolTip_FavoriteIconTooltip"
+  },
+  "InstallerPinnedTooltip": {
+    "message": "This plugin is pinned to the top.",
+    "description": "Locs.get_PluginIconToolTip_PinnedIconTooltip"
   },
   "NotificationsPluginInstalledTitle": {
     "message": "Plugin geïnstalleerd!",
@@ -1771,9 +2139,25 @@
     "message": "Deze plugin is niet beoordeeld door het Dalamud team.\nWe kunnen geen verantwoordelijkheid nemen voor aangepaste plugins en repositories.\nZorg ervoor dat je alleen plugins installeert van ontwikkelaars die je vertrouwt.\n\nJe krijgt geen ondersteuning voor plugins die geïnstalleerd zijn vanuit aangepaste repositories op de XIVLauncher & Dalamud server.",
     "description": "Locs.get_VerifiedCheckmark_UnverifiedTooltip"
   },
+  "ProfileManagerNoCharactersAdded": {
+    "message": "This collection will not be active for any characters until you add some with the button below.",
+    "description": "ProfileManagerWidget.DrawEdit"
+  },
+  "ProfileManagerRemoveCharacter": {
+    "message": "Remove character",
+    "description": "ProfileManagerWidget.DrawEdit"
+  },
+  "ProfileManagerCharacterNotLoaded": {
+    "message": "You must be logged in to add your current character.",
+    "description": "ProfileManagerWidget.DrawEdit"
+  },
   "ProfileManagerStartupBehavior": {
     "message": "Opstartgedrag",
     "description": "Locs.get_StartupBehavior"
+  },
+  "ProfileManagerEnableForCharacters": {
+    "message": "Only enable for specific characters",
+    "description": "Locs.get_EnableForSpecificCharacters"
   },
   "ProfileManagerEnableDisableHint": {
     "message": "Deze verzameling in-/uitschakelen",
@@ -1871,6 +2255,10 @@
     "message": "Individuele plugins binnen een verzameling hebben ook een selectievakje ernaast. Dit geeft aan of een plugin actief is binnen die verzameling - als het selectievakje niet is aangevinkt, wordt de plugin niet ingeschakeld als die verzameling actief is. Houd er rekening mee dat de plugin nog steeds actief is als deze deel uitmaakt van een andere verzameling.",
     "description": "Locs.get_TutorialParagraphFour"
   },
+  "ProfileManagerTutorialParagraphFive": {
+    "message": "When ticking the \"{0}\" checkbox, the collection will only be active for specific characters. You can add characters to the list by clicking the plus button and selecting a character, or by clicking the button with the person icon to add your current character. This is useful if you want different collections active on different characters.",
+    "description": "Locs.get_TutorialParagraphFive"
+  },
   "ProfileManagerTutorialCommands": {
     "message": "Je kunt de volgende commando's in chat of in macro's gebruiken om actieve verzamelingen te beheren:",
     "description": "Locs.get_TutorialCommands"
@@ -1903,9 +2291,17 @@
     "message": "Ja, schakel Plugin Verzamelingen in",
     "description": "Locs.get_ChoiceConfirmation"
   },
+  "ProfileManagerPickerInOneCollection": {
+    "message": "(in 1 other collection)",
+    "description": "Locs.get_InOneCollection"
+  },
   "ProfileManagerNotInstalled": {
     "message": "{0} (Niet geïnstalleerd)",
     "description": "Locs.NotInstalled"
+  },
+  "ProfileManagerPickerInNCollections": {
+    "message": "(in {0} other collections)",
+    "description": "Locs.InNCollections"
   },
   "ProfileManagerRememberState": {
     "message": "Onthoud staat",
@@ -1918,6 +2314,30 @@
   "ProfileManagerAlwaysDisableAtBoot": {
     "message": "Altijd uitschakelen bij opstarten",
     "description": "Locs.PolicyToLocalisedName"
+  },
+  "ErrorDisplayDetails": {
+    "message": "Error Details:",
+    "description": "DalamudComponents.DrawErrorDisplay"
+  },
+  "ErrorDisplayCopy": {
+    "message": "Copy",
+    "description": "DalamudComponents.DrawErrorDisplay"
+  },
+  "DalamudSaveButton": {
+    "message": "Save",
+    "description": "DalamudComponents.DrawFloatingSaveDiscardButtons"
+  },
+  "DalamudCloseWithoutSaving": {
+    "message": "Close without saving",
+    "description": "DalamudComponents.DrawFloatingSaveDiscardButtons"
+  },
+  "DalamudSave": {
+    "message": "Save",
+    "description": "DalamudComponents.DrawFloatingSaveDiscardButtons"
+  },
+  "DalamudSaveAndClose": {
+    "message": "Save and close",
+    "description": "DalamudComponents.DrawFloatingSaveDiscardButtons"
   },
   "ProfileManagerSearchHint": {
     "message": "Zoeken...",
@@ -1947,6 +2367,14 @@
     "message": "Informatie",
     "description": "NotificationConstants.ToTitle"
   },
+  "NotificationPositionChooser.InstructionsGamepad": {
+    "message": "Drag your mouse or use the Left Stick to move notifications.\nLeft-click or press A/Cross to select the position.\nRight-click or press B/Circle to cancel.",
+    "description": "<>c.<.cctor>b__2_0"
+  },
+  "NotificationPositionChooser.InstructionMouse": {
+    "message": "Drag to move the notifications to where you would like them to appear.\nLeft-click to select the position.\nRight-click to close without making changes.",
+    "description": "<>c.<.cctor>b__2_1"
+  },
   "DalamudWelcome": {
     "message": "Dalamud {0} geladen.",
     "description": "ChatHandlers.PrintWelcomeMessage"
@@ -1964,15 +2392,39 @@
     "description": "ChatHandlers.PrintWelcomeMessage"
   },
   "DalamudClickToViewChangelogs": {
-    "message": " Klik hier om de lijst met wijzigingen te bekijken.",
+    "message": "Click here to view the changelog",
     "description": "ChatHandlers.PrintWelcomeMessage"
+  },
+  "DeveloperModeEnabledWarning": {
+    "message": "Developer Mode is enabled.",
+    "description": "ChatHandlers.PrintWelcomeMessage"
+  },
+  "DeveloperModeMoreInfoLink": {
+    "message": "Learn more here",
+    "description": "ChatHandlers.PrintWelcomeMessage"
+  },
+  "LoadingPluginsForCharacter": {
+    "message": "Loading plugins for this character...",
+    "description": "LobbyProfileHandler.get_LocDalamudLoadingPluginsForCharacter"
   },
   "SystemMenuPlugins": {
     "message": "Dalamud Plugins",
-    "description": "DalamudAtkTweaks..ctor"
+    "description": "SystemMenuIntegration.get_LocDalamudPlugins"
   },
   "SystemMenuSettings": {
     "message": "Dalamud Instellingen",
-    "description": "DalamudAtkTweaks..ctor"
+    "description": "SystemMenuIntegration.get_LocDalamudSettings"
+  },
+  "SystemMenuPluginsDescription": {
+    "message": "Opens the Dalamud Plugin Installer.",
+    "description": "SystemMenuIntegration.get_LocDalamudPluginsDescription"
+  },
+  "SystemMenuSettingsDescription": {
+    "message": "Opens the Dalamud Settings.",
+    "description": "SystemMenuIntegration.get_LocDalamudSettingsDescription"
+  },
+  "CommandHandlerMacroBlocked": {
+    "message": "Command {0} cannot be run in a macro.",
+    "description": "CommandManager.ProcessCommand"
   }
 }

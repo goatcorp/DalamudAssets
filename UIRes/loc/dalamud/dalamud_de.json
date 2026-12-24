@@ -1,46 +1,46 @@
 {
   "LoadingDialogMainInstructionLoadingDalamud": {
-    "message": "Dalamud is loading...",
+    "message": "Dalamud wird geladen...",
     "description": "LoadingDialog.UpdateMainInstructionText"
   },
   "LoadingDialogMainInstructionLoadingPlugins": {
-    "message": "Waiting for plugins to load...",
+    "message": "Lade Plugins...",
     "description": "LoadingDialog.UpdateMainInstructionText"
   },
   "LoadingDialogMainInstructionAutoUpdatePlugins": {
-    "message": "Updating plugins...",
+    "message": "Plugins aktualisieren...",
     "description": "LoadingDialog.UpdateMainInstructionText"
   },
   "LoadingDialogContentInfo": {
-    "message": "Some of the plugins you have installed through Dalamud are taking a long time to load.\nThis is likely normal, please wait a little while longer.",
+    "message": "Einige deiner Dalamud-Plugins brauchen ungewöhnlich lange zum Laden.\nDas ist wahrscheinlich normal. Bitte warte noch etwas länger.",
     "description": "LoadingDialog.UpdateContentText"
   },
   "LoadingDialogContentCurrentPlugin": {
-    "message": "Waiting for: {0}",
+    "message": "Warten auf: {0}",
     "description": "LoadingDialog.UpdateContentText"
   },
   "LoadingDialogContentTakingTooLong": {
-    "message": "It's been a while now. Please report this issue on our Discord server.",
+    "message": "Das dauert zu lange. Bitte melde dieses Problem in unserem Discord Server.",
     "description": "LoadingDialog.UpdateContentText"
   },
   "LoadingDialogHide": {
-    "message": "Hide",
+    "message": "Verstecken",
     "description": "LoadingDialog.ThreadStart"
   },
   "LoadingDialogShowLatestLogs": {
-    "message": "Show Latest Logs",
+    "message": "Neueste Protokolle anzeigen",
     "description": "LoadingDialog.ThreadStart"
   },
   "LoadingDialogHideLatestLogs": {
-    "message": "Hide Latest Logs",
+    "message": "Neueste Protokolle ausblenden",
     "description": "LoadingDialog.ThreadStart"
   },
   "DateTimeSpanExtensions.RelativeFormatStringsLong": {
-    "message": "172800,{0:%d} days ago\n86400,yesterday\n7200,{0:%h} hours ago\n3600,an hour ago\n120,{0:%m} minutes ago\n60,a minute ago\n2,{0:%s} seconds ago\n1,a second ago\n-Infinity,just now",
+    "message": "172800,vor {0:%d} Tagen\n86400,gestern\n7200,vor {0:%h} Stunden\n3600,vor einer Stunde\n120,vor {0:%m} Minuten\n60,vor einer Minute\n2,vor {0:%s} Sekunden\n1,vor einer Sekunde\n-Infinity,gerade",
     "description": "DateTimeSpanExtensions.LocRelativePastLong"
   },
   "DateTimeSpanExtensions.RelativeFormatStringsShort": {
-    "message": "86400,{0:%d}d\n3600,{0:%h}h\n60,{0:%m}m\n1,{0:%s}s\n-Infinity,now",
+    "message": "86400,{0:%d}d\n3600,{0:%h}h\n60,{0:%m}m\n1,{0:%s}s\n-Infinity,jetzt",
     "description": "DateTimeSpanExtensions.LocRelativePastShort"
   },
   "DalamudPluginUpdateSuccessful": {
@@ -53,7 +53,7 @@
   },
   "DalamudInstallerPluginChangelogHelp": {
     "message": "Plugin-Changelogs öffnen",
-    "description": "<>c__DisplayClass71_0.<PrintUpdatedPlugins>b__0"
+    "description": "<>c__DisplayClass65_0.<PrintUpdatedPlugins>b__0"
   },
   "InstallerUpdateStatusPending": {
     "message": "Ausstehend",
@@ -88,15 +88,27 @@
     "description": "PluginManagementCommandHandler..ctor"
   },
   "PluginCommandsEnableHint": {
-    "message": "Enable a plugin. Usage: /xlenableplugin \"Plugin Name\"",
+    "message": "Plugin aktivieren. Verwendung: /xlenableplugin \"Plugin Name\"",
     "description": "PluginManagementCommandHandler..ctor"
   },
   "PluginCommandsDisableHint": {
-    "message": "Disable a plugin. Usage: /xldisableplugin \"Plugin Name\"",
+    "message": "Plugin deaktivieren. Verwendung: /xldisableplugin \"Plugin Name\"",
     "description": "PluginManagementCommandHandler..ctor"
   },
   "PluginCommandsToggleHint": {
-    "message": "Toggle a plugin. Usage: /xltoggleplugin \"Plugin Name\"",
+    "message": "Plugin umschalten. Verwendung: /xltoggleplugin \"Plugin Name\"",
+    "description": "PluginManagementCommandHandler..ctor"
+  },
+  "PluginCommandsEnableTempHint": {
+    "message": "Plugin vorübergehend aktivieren. Wird zurückgesetzt, sobald das Spiel neu gestartet wird oder der Plugin-Status im Installer geändert wird. Verwendung: /xlenableplugintemp \"Plugin-Name\"",
+    "description": "PluginManagementCommandHandler..ctor"
+  },
+  "PluginCommandsDisableTempHint": {
+    "message": "Ein Plugin deaktivieren. Wird zurückgesetzt, sobald das Spiel neu gestartet wird oder der Status des Plugins im Installer geändert wird. Verwendung: /xldisableplugintemp \"Plugin-Name\"",
+    "description": "PluginManagementCommandHandler..ctor"
+  },
+  "PluginCommandsToggleTempHint": {
+    "message": "Ein Plugin umschalten. Wird zurückgesetzt, sobald das Spiel neu gestartet wird oder der Plugin-Status im Installer geändert wird. Verwendung: /xltoggleplugintemp \"Plugin-Name\"",
     "description": "PluginManagementCommandHandler..ctor"
   },
   "ProfileCommandsDisabling": {
@@ -108,60 +120,60 @@
     "description": "PluginManagementCommandHandler.HandleProfileOperation"
   },
   "PluginCommandsFailed": {
-    "message": "Plugin \"{0}\" has previously failed to load/unload, not continuing.",
+    "message": "Plugin \"{0}\" hat zuvor nicht geladen/entladen.Vorgang abgebrochen.",
     "description": "PluginManagementCommandHandler.HandlePluginOperation"
   },
   "PluginCommandsAlreadyEnabled": {
-    "message": "Plugin \"{0}\" is already enabled.",
+    "message": "Plugin \"{0}\" ist bereits aktiviert.",
     "description": "PluginManagementCommandHandler.HandlePluginOperation"
   },
   "PluginCommandsAlreadyDisabled": {
-    "message": "Plugin \"{0}\" is already disabled.",
+    "message": "Plugin \"{0}\" ist bereits deaktiviert.",
     "description": "PluginManagementCommandHandler.HandlePluginOperation"
   },
   "PluginCommandsEnabling": {
-    "message": "Enabling plugin \"{0}\"...",
+    "message": "Aktiviere Plugin \"{0}\"...",
     "description": "PluginManagementCommandHandler.HandlePluginOperation"
   },
   "PluginCommandsDisabling": {
-    "message": "Disabling plugin \"{0}\"...",
+    "message": "Deaktiviere Plugin \"{0}\"...",
     "description": "PluginManagementCommandHandler.HandlePluginOperation"
   },
   "ProfileCommandsNotFound": {
-    "message": "Collection \"{0}\" not found.",
+    "message": "Sammlung \"{0}\" nicht gefunden.",
     "description": "PluginManagementCommandHandler.ValidateProfileName"
   },
   "PluginCommandsNotFound": {
-    "message": "Plugin \"{0}\" not found.",
+    "message": "Plugin \"{0}\" nicht gefunden.",
     "description": "PluginManagementCommandHandler.ValidatePluginName"
   },
   "PluginCommandsNotInDefaultProfile": {
-    "message": "Plugin \"{0}\" is in a collection and can't be managed through commands. Manage the collection instead.",
+    "message": "Plugin \"{0}\" ist in mehreren Sammlungen und kann nicht einzeln umgeschaltet werden. Verwalte stattdessen die Sammlungen.",
     "description": "PluginManagementCommandHandler.ValidatePluginName"
   },
   "ProfileCommandsApplyFailed": {
     "message": "Deine Sammlungen konnten nicht angewendet werden. Bitte überprüfe die Konsole auf Fehler.",
-    "description": "<>c__DisplayClass18_0.<HandleProfileOperation>b__4"
+    "description": "<>c__DisplayClass21_0.<HandleProfileOperation>b__5"
   },
   "ProfileCommandsApplySuccess": {
     "message": "Sammlungen angewandt.",
-    "description": "<>c__DisplayClass18_0.<HandleProfileOperation>b__4"
+    "description": "<>c__DisplayClass21_0.<HandleProfileOperation>b__5"
   },
   "PluginCommandsEnableSuccess": {
-    "message": "Plugin \"{0}\" enabled.",
-    "description": "<>c__DisplayClass19_0.<HandlePluginOperation>b__3"
+    "message": "Plugin \"{0}\" aktiviert.",
+    "description": "<>c__DisplayClass22_0.<HandlePluginOperation>b__4"
   },
   "PluginCommandsEnableFailed": {
-    "message": "Failed to enable plugin \"{0}\". Please check the console for errors.",
-    "description": "<>c__DisplayClass19_0.<HandlePluginOperation>b__3"
+    "message": "Plugin \"{0}\" konnte nicht aktiviert werden. Bitte überprüfe die Konsole auf Fehler.",
+    "description": "<>c__DisplayClass22_0.<HandlePluginOperation>b__4"
   },
   "PluginCommandsDisableSuccess": {
-    "message": "Plugin \"{0}\" disabled.",
-    "description": "<>c__DisplayClass19_0.<HandlePluginOperation>b__5"
+    "message": "Plugin \"{0}\" deaktiviert.",
+    "description": "<>c__DisplayClass22_0.<HandlePluginOperation>b__6"
   },
   "PluginCommandsDisableFailed": {
-    "message": "Failed to disable plugin \"{0}\". Please check the console for errors.",
-    "description": "<>c__DisplayClass19_0.<HandlePluginOperation>b__5"
+    "message": "Konnte Plugin \"{0}\" nicht deaktivieren. Bitte überprüfe die Konsole auf Fehler.",
+    "description": "<>c__DisplayClass22_0.<HandlePluginOperation>b__6"
   },
   "PluginProfilesNewProfile": {
     "message": "Neue Sammlung",
@@ -172,119 +184,171 @@
     "description": "AutoUpdateManager.NotifyUpdatesAreAvailable"
   },
   "AutoUpdateOpenPluginInstaller": {
-    "message": "Open installer",
+    "message": "Installer öffnen",
     "description": "Locs.get_NotificationButtonOpenPluginInstaller"
   },
   "AutoUpdateUpdate": {
-    "message": "Update",
+    "message": "Aktualisieren",
     "description": "Locs.get_NotificationButtonUpdate"
   },
   "AutoUpdateUpdatesAvailable": {
-    "message": "Updates available!",
+    "message": "Updates verfügbar!",
     "description": "Locs.get_NotificationTitleUpdatesAvailable"
   },
   "AutoUpdateUpdatesSuccessful": {
-    "message": "Updates successful!",
+    "message": "Updates erfolgreich!",
     "description": "Locs.get_NotificationTitleUpdatesSuccessful"
   },
   "AutoUpdateUpdatingPlugins": {
-    "message": "Updating plugins...",
+    "message": "Aktualisiere Plugins...",
     "description": "Locs.get_NotificationTitleUpdatingPlugins"
   },
   "AutoUpdateUpdatesFailed": {
-    "message": "Updates failed!",
+    "message": "Update fehlgeschlagen!",
     "description": "Locs.get_NotificationTitleUpdatesFailed"
   },
   "AutoUpdateUpdatesSuccessfulContent": {
-    "message": "All plugins have been updated successfully.",
+    "message": "Alle Plugins wurden erfolgreich aktualisiert.",
     "description": "Locs.get_NotificationContentUpdatesSuccessful"
   },
   "AutoUpdateUpdatesSuccessfulContentMinimized": {
-    "message": "Plugins updated successfully.",
+    "message": "Plugins erfolgreich aktualisiert.",
     "description": "Locs.get_NotificationContentUpdatesSuccessfulMinimized"
   },
   "AutoUpdateUpdatesFailedContent": {
-    "message": "Some plugins failed to update. Please check the plugin installer for more information.",
+    "message": "Einige Plugins konnten nicht aktualisiert werden. Bitte überprüfe den Plugin Installer für weitere Informationen.",
     "description": "Locs.get_NotificationContentUpdatesFailed"
   },
   "AutoUpdateUpdatesFailedContentMinimized": {
-    "message": "Plugins failed to update.",
+    "message": "Plugins konnten nicht aktualisiert werden.",
     "description": "Locs.get_NotificationContentUpdatesFailedMinimized"
   },
   "AutoUpdateUpdatesAvailableContentPlural": {
-    "message": "There are {0} plugins that can be updated:",
+    "message": "Es gibt {0} Plugins, die aktualisiert werden können:",
     "description": "Locs.NotificationContentUpdatesAvailable"
   },
   "AutoUpdateUpdatesAvailableContentSingular": {
-    "message": "There is a plugin that can be updated:",
+    "message": "Es gibt ein Plugin, das aktualisiert werden kann:",
     "description": "Locs.NotificationContentUpdatesAvailable"
   },
   "AutoUpdateUpdatesAvailableContentMinimizedPlural": {
-    "message": "{0} plugin updates available",
+    "message": "{0} Plugin-Updates verfügbar",
     "description": "Locs.NotificationContentUpdatesAvailableMinimized"
   },
   "AutoUpdateUpdatesAvailableContentMinimizedSingular": {
-    "message": "1 plugin update available",
+    "message": "1 Plugin-Update verfügbar",
     "description": "Locs.NotificationContentUpdatesAvailableMinimized"
   },
   "AutoUpdatePreparingToUpdatePlural": {
-    "message": "Preparing to update {0} plugins...",
+    "message": "Bereite {0} Plugin-Updates vor...",
     "description": "Locs.NotificationContentPreparingToUpdate"
   },
   "AutoUpdatePreparingToUpdateSingular": {
-    "message": "Preparing to update 1 plugin...",
+    "message": "Bereite 1 Plugin-Update vor...",
     "description": "Locs.NotificationContentPreparingToUpdate"
   },
   "AutoUpdateUpdating": {
-    "message": "Updating {0}...",
+    "message": "Aktualisiere {0}...",
     "description": "Locs.NotificationContentUpdating"
   },
   "AutoUpdateFailedPlugins": {
-    "message": "Failed plugin(s): {0}",
+    "message": "Fehlgeschlagene Plugin(s): {0}",
     "description": "Locs.NotificationContentFailedPlugins"
   },
   "DalamudPluginAutoUpdate": {
-    "message": "The following plugins were auto-updated:",
+    "message": "Die folgenden Plugins wurden automatisch aktualisiert:",
     "description": "<RunAutoUpdates>d__32.MoveNext"
+  },
+  "UiBuilderErrorOccurred": {
+    "message": "Beim Rendern dieses Fensters ist ein Fehler aufgetreten. Bitte kontaktiere den Entwickler für Details.",
+    "description": "UiBuilder.DrawErrorWindow"
+  },
+  "UiBuilderErrorRecoverButton": {
+    "message": "Erneut versuchen",
+    "description": "UiBuilder.DrawErrorWindow"
+  },
+  "UiBuilderErrorReloadButton": {
+    "message": "Plugin neu laden",
+    "description": "UiBuilder.DrawErrorWindow"
+  },
+  "UiBuilderReloadSuccess": {
+    "message": "Das Plugin \"{0}\" wurde erfolgreich neu geladen.",
+    "description": "<>c__DisplayClass143_0.<DrawErrorWindow>b__2"
+  },
+  "UiBuilderReloadSuccessTitle": {
+    "message": "Plugin neu geladen!",
+    "description": "<>c__DisplayClass143_0.<DrawErrorWindow>b__2"
+  },
+  "UiBuilderReloadFailure": {
+    "message": "Das Plugin \"{0}\" konnte nicht neu geladen werden.",
+    "description": "<>c__DisplayClass143_0.<DrawErrorWindow>b__2"
+  },
+  "UiBuilderReloadFailureTitle": {
+    "message": "Plugin neu laden fehlgeschlagen!",
+    "description": "<>c__DisplayClass143_0.<DrawErrorWindow>b__2"
   },
   "WindowSystemContextActionPin": {
     "message": "Fenster anpinnen",
-    "description": "Window.DrawInternal"
+    "description": "WindowHost.DrawInternal"
   },
   "WindowSystemContextActionPinHint": {
-    "message": "Pinned windows will not move or resize when you click and drag them, nor will they close when escape is pressed.",
-    "description": "Window.DrawInternal"
+    "message": "Angeheftete Fenster werden unbeweglich, können nicht in ihrer Größe verändert und nicht mit Escape geschlossen werden.",
+    "description": "WindowHost.DrawInternal"
   },
   "WindowSystemContextActionClickthrough": {
     "message": "Fenster durchklickbar machen",
-    "description": "Window.DrawInternal"
+    "description": "WindowHost.DrawInternal"
   },
   "WindowSystemContextActionClickthroughHint": {
-    "message": "Clickthrough windows will not receive mouse input, move or resize. They are completely inert.",
-    "description": "Window.DrawInternal"
+    "message": "Durchklickbare Fenster erhalten keine Eingabe und ihre Position und Größe kann nicht geändert werden.",
+    "description": "WindowHost.DrawInternal"
   },
-  "WindowSystemContextActionAlpha": {
-    "message": "Deckkraft",
-    "description": "Window.DrawInternal"
+  "WindowSystemContextActionTopMost": {
+    "message": "Immer im Vordergrund",
+    "description": "WindowHost.DrawInternal"
+  },
+  "WindowSystemContextActionTopMostHint": {
+    "message": "Das Fenster bewegt sich nicht in den Hintergrund.",
+    "description": "WindowHost.DrawInternal"
   },
   "WindowSystemContextActionReset": {
     "message": "Zurücksetzen",
-    "description": "Window.DrawInternal"
+    "description": "WindowHost.DrawInternal"
+  },
+  "WindowSystemContextActionAlpha": {
+    "message": "Deckkraft",
+    "description": "WindowHost.DrawInternal"
+  },
+  "WindowSystemContextActionBlur": {
+    "message": "Hintergrundunschärfe",
+    "description": "WindowHost.DrawInternal"
+  },
+  "WindowSystemContextActionBlurDisabledHint": {
+    "message": "Hintergrundunschärfe wirkt nur, wenn sich das Fenster innerhalb des Spielfensters befindet.",
+    "description": "WindowHost.DrawInternal"
   },
   "WindowSystemContextActionClickthroughDisclaimer": {
-    "message": "Open this menu again by clicking the three dashes to disable clickthrough.",
-    "description": "Window.DrawInternal"
-  },
-  "WindowSystemContextActionViewportDisclaimer": {
-    "message": "Diese Funktionen sind nur verfügbar, wenn sich dieses Fenster im Spielfenster befindet.",
-    "description": "Window.DrawInternal"
+    "message": "Öffne dieses Menü, indem du auf die drei Bindestriche klickst, um das Durchklicken zu deaktivieren.",
+    "description": "WindowHost.DrawInternal"
   },
   "WindowSystemContextActionPrintWindow": {
-    "message": "Print window",
-    "description": "Window.DrawInternal"
+    "message": "Fenster drucken",
+    "description": "WindowHost.DrawInternal"
+  },
+  "WindowSystemErrorOccurred": {
+    "message": "Beim Rendern dieses Fensters ist ein Fehler aufgetreten. Bitte kontaktiere den Entwickler für Details.",
+    "description": "WindowHost.DrawErrorMessage"
+  },
+  "WindowSystemErrorRecoverButton": {
+    "message": "Erneut versuchen",
+    "description": "WindowHost.DrawErrorMessage"
+  },
+  "WindowSystemErrorClose": {
+    "message": "Fenster schließen",
+    "description": "WindowHost.DrawErrorMessage"
   },
   "DalamudUnloadHelp": {
-    "message": "Unloads XIVLauncher in-game addon. For debug use only!",
+    "message": "Entlade Dalamud. Nur für Debug-Nutzung!",
     "description": "DalamudCommands..ctor"
   },
   "DalamudCmdInfoHelp": {
@@ -320,7 +384,7 @@
     "description": "DalamudCommands..ctor"
   },
   "DalamudBranchSwitcher": {
-    "message": "Open the branch switcher",
+    "message": "Branch-Wechsler öffnen",
     "description": "DalamudCommands..ctor"
   },
   "DalamudDevDataMenuHelp": {
@@ -328,7 +392,7 @@
     "description": "DalamudCommands..ctor"
   },
   "DalamudDevLogHelp": {
-    "message": "Open the plugin log window/console",
+    "message": "Plugin Log Fenster/Konsole öffnen",
     "description": "DalamudCommands..ctor"
   },
   "DalamudLanguageHelp": {
@@ -348,11 +412,11 @@
     "description": "DalamudCommands..ctor"
   },
   "DalamudCopyLogHelp": {
-    "message": "Copy the dalamud.log file to your clipboard.",
+    "message": "Kopiere die dalamud.log Datei in Ihre Zwischenablage.",
     "description": "DalamudCommands..ctor"
   },
   "DalamudToggleMultiMonitorHelp": {
-    "message": "Toggle multi-monitor windows.",
+    "message": "Multi-Monitor-Fenster aktivieren.",
     "description": "DalamudCommands..ctor"
   },
   "DalamudCmdHelpAvailable": {
@@ -364,7 +428,7 @@
     "description": "DalamudCommands.OnHelpCommand"
   },
   "DalamudMuteListDeprecation": {
-    "message": "The built-in Dalamud bad word list is deprecated and no new words can be added. Please use a plugin for this functionality.",
+    "message": "Die in Dalamud eingebaute Liste unangebrachter Wörter wurde eingestellt und es konnten keine neuen Wörter hinzugefügt werden. Bitte verwende ein Plugin für diese Funktionalität.",
     "description": "DalamudCommands.OnBadWordsAddCommand"
   },
   "DalamudNoneMuted": {
@@ -388,32 +452,60 @@
     "description": "DalamudCommands.OnSetLanguageCommand"
   },
   "DalamudLogCopyFailure": {
-    "message": "Could not copy log file to clipboard.",
+    "message": "Konnte Protokolldatei nicht in die Zwischenablage kopieren.",
     "description": "DalamudCommands.OnCopyLogCommand"
   },
   "DalamudLogCopySuccess": {
-    "message": "Log file copied to clipboard.",
+    "message": "Protokolldatei in Zwischenablage kopiert.",
     "description": "DalamudCommands.OnCopyLogCommand"
   },
   "DalamudMultiMonitorEnabled": {
-    "message": "Multi-monitor windows enabled.",
+    "message": "Multimonitor-Fenster aktiviert.",
     "description": "DalamudCommands.OnToggleMultiMonitorCommand"
   },
   "DalamudMultiMonitorDisabled": {
-    "message": "Multi-monitor windows disabled.",
+    "message": "Multimonitor-Fenster deaktiviert.",
     "description": "DalamudCommands.OnToggleMultiMonitorCommand"
+  },
+  "DalamudInternalDrawErrorTitle": {
+    "message": "Dalamud Fehler",
+    "description": "DalamudInterface.DrawInternalErrorWindow"
+  },
+  "DalamudInternalDrawError": {
+    "message": "Beim Rendern der Dalamud-Oberfläche ist ein Fehler aufgetreten. Einige Funktionen sind möglicherweise nicht verfügbar. Du musst dein Spiel neu starten, um Plugins weiter zu verwenden.\nBitte kontaktiere uns über Discord oder GitHub.",
+    "description": "DalamudInterface.DrawInternalErrorWindow"
+  },
+  "DalamudInternalDrawErrorRecoverButton": {
+    "message": "Erneut versuchen",
+    "description": "DalamudInterface.DrawInternalErrorWindow"
+  },
+  "DalamudInternalDrawErrorIgnoreButton": {
+    "message": "Dalamud UI ignorieren und deaktivieren",
+    "description": "DalamudInterface.DrawInternalErrorWindow"
+  },
+  "DalamudBadgeArtist": {
+    "message": "Kunst von {0}",
+    "description": "DalamudInterface.DrawTitleScreenBadges"
   },
   "TSMDalamudPlugins": {
     "message": "Plugins",
-    "description": "<>c__DisplayClass27_0.<.ctor>b__0"
+    "description": "<>c__DisplayClass30_0.<.ctor>b__0"
   },
   "TSMDalamudSettings": {
     "message": "Einstellungen",
-    "description": "<>c__DisplayClass27_0.<.ctor>b__0"
+    "description": "<>c__DisplayClass30_0.<.ctor>b__0"
   },
   "TSMDalamudDevMenu": {
     "message": "Entwicklermenü",
-    "description": "<>c__DisplayClass27_0.<.ctor>b__0"
+    "description": "<>c__DisplayClass30_0.<.ctor>b__0"
+  },
+  "DalamudGamepadModeNotifierTitle": {
+    "message": "Gamepad-Modus an",
+    "description": "GamepadModeNotifier.Draw"
+  },
+  "DalamudGamepadModeNotifierText": {
+    "message": "Dalamud sendet Gamepad-Eingaben an Plugin-Fenster.\nZum Deaktivieren, drücke {0}+{1}, oder drücke {2}, um den Plugin-Installer umzuschalten.\nHalte {3}, um Fenster auszuwählen.",
+    "description": "GamepadModeNotifier.Draw"
   },
   "ImGuiClipboardFunctionProviderClipboardInUse": {
     "message": "Eine andere Anwendung benutzt die Zwischenablage. Versuchen es später erneut.",
@@ -428,16 +520,16 @@
     "description": "ImGuiClipboardFunctionProvider.GetClipboardTextImpl"
   },
   "ReShadeNoAddonSupportNotificationMinimizedText": {
-    "message": "Wrong ReShade installation",
-    "description": "<>c.<SetupHooks>b__134_0"
+    "message": "Falsche ReShade-Installation",
+    "description": "<>c.<SetupHooks>b__139_0"
   },
   "ReShadeNoAddonSupportNotificationContent": {
-    "message": "Your installation of ReShade does not have full addon support, and may not work with Dalamud and/or the game.\nDownload and install ReShade with full addon-support.",
-    "description": "<>c.<SetupHooks>b__134_0"
+    "message": "Deine Installation von ReShade hat keine volle Addon-Unterstützung und kann nicht mit Dalamud und/oder dem Spiel funktionieren.\nLade ReShade mit vollständiger Addon-Unterstützung herunter und installiere diese.",
+    "description": "<>c.<SetupHooks>b__139_0"
   },
   "LearnMore": {
-    "message": "Learn more...",
-    "description": "<>c.<SetupHooks>b__134_14"
+    "message": "Mehr erfahren...",
+    "description": "<>c.<SetupHooks>b__139_14"
   },
   "InstallerDevTools": {
     "message": "Entwickler-Tools",
@@ -468,7 +560,7 @@
     "description": "Locs.get_Category_AvailableForTesting"
   },
   "InstallerCategoryHidden": {
-    "message": "Hidden",
+    "message": "Ausgeblendet",
     "description": "Locs.get_Category_Hidden"
   },
   "InstallerInstalledDevPlugins": {
@@ -480,8 +572,24 @@
     "description": "Locs.get_Category_PluginProfiles"
   },
   "InstallerCategoryCanBeUpdated": {
-    "message": "Can be updated",
+    "message": "Kann aktualisiert werden",
     "description": "Locs.get_Category_UpdateablePlugins"
+  },
+  "InstallerCategoryEnabledPlugins": {
+    "message": "Aktiviert",
+    "description": "Locs.get_Category_EnabledPlugins"
+  },
+  "InstallerCategoryDisabledPlugins": {
+    "message": "Deaktiviert",
+    "description": "Locs.get_Category_DisabledPlugins"
+  },
+  "InstallerCategoryIncompatiblePlugins": {
+    "message": "Inkompatibel",
+    "description": "Locs.get_Category_IncompatiblePlugins"
+  },
+  "InstallerCategoryFavoritePlugins": {
+    "message": "Favoriten",
+    "description": "Locs.get_Category_FavoritePlugins"
   },
   "InstallerCategoryOther": {
     "message": "Sonstiges",
@@ -524,20 +632,16 @@
     "description": "Locs.get_Category_Dalamud"
   },
   "DalamudSettingsAutoUpdateHint": {
-    "message": "Dalamud can update your plugins automatically, making sure that you always have the newest features and bug fixes. You can choose when and how auto-updates are run here.",
+    "message": "Dalamud kann deine Plugins automatisch aktualisieren und stellt sicher, dass du immer die neuesten Funktionen und Fehlerbehebungen bekommst. Du kannst hier wählen, wie und wann automatische Updates ausgeführt werden sollen.",
     "description": "ChangelogWindow.Draw"
   },
   "DalamudSettingsAutoUpdateDisclaimer1": {
-    "message": "You can always update your plugins manually by clicking the update button in the plugin list. You can also opt into updates for specific plugins by right-clicking them and selecting \"Always auto-update\".",
+    "message": "Du kannst deine Plugins jederzeit manuell aktualisieren, indem du auf den Update-Button in der Plugin-Liste klickst. Du kannst dich auch für Updates für bestimmte Plugins entscheiden, indem du mit der rechten Maustaste auf sie klickst und \"Immer automatisch aktualisieren\" auswählst.",
     "description": "ChangelogWindow.Draw"
   },
   "DalamudSettingsAutoUpdateDisclaimer2": {
-    "message": "Dalamud will only notify you about updates while you are idle.",
+    "message": "Dalamud wird dich nur über Aktualisierungen informieren, solange du inaktiv bist.",
     "description": "ChangelogWindow.Draw"
-  },
-  "DalamudGamepadModeNotifierText": {
-    "message": "Gamepad-Modus ist aktiviert. Drücke L1+L3, um ihn zu deaktivieren, drücke R3, um den Plugin-Installer zu öffnen.",
-    "description": "GamepadModeNotifierWindow.Draw"
   },
   "RenameStyleModalTitle": {
     "message": "Stil umbenennen",
@@ -567,10 +671,6 @@
     "message": "Stil aus Zwischenablage importieren",
     "description": "StyleEditorWindow.Draw"
   },
-  "StyleEditorNotAllowed": {
-    "message": "Du kannst eingebaute Stile nicht bearbeiten. Bitte füge zuerst einen neuen Stil hinzu.",
-    "description": "StyleEditorWindow.Draw"
-  },
   "StyleEditorApplying": {
     "message": "Stil wird angewendet...",
     "description": "StyleEditorWindow.Draw"
@@ -583,65 +683,137 @@
     "message": "Farben",
     "description": "StyleEditorWindow.Draw"
   },
-  "Close": {
-    "message": "Schließen",
+  "StyleEditorBlur": {
+    "message": "Unschärfe",
     "description": "StyleEditorWindow.Draw"
   },
-  "SaveAndClose": {
-    "message": "Speichern und Schließen",
+  "StyleEditorWindowBgBlur": {
+    "message": "Stärke der Hintergrundunschärfe",
+    "description": "StyleEditorWindow.Draw"
+  },
+  "DalamudSettingBackgroundBlurHint": {
+    "message": "Dies erlaubt dir die Stärke des Unschärfeeffekts für Plugin-Fenster zu setzen.\nSetze sie auf 0%, um den Unschärfeeffekt zu deaktivieren. Dies wird möglicherweise nicht von allen Plugins unterstützt. Wende dich an den Plugin-Autor, falls diese Funktion unterstützt werden soll.",
+    "description": "StyleEditorWindow.Draw"
+  },
+  "StyleEditorWindowBgBlurTint": {
+    "message": "Farbton der Hintergrundunschärfe",
+    "description": "StyleEditorWindow.Draw"
+  },
+  "DalamudSettingBackgroundBlurTintHint": {
+    "message": "Dadurch kannst du die Hintergrundunschärfe für inaktive Fenster einfärben.",
+    "description": "StyleEditorWindow.Draw"
+  },
+  "StyleEditorWindowBgBlurTintActive": {
+    "message": "Farbton der Hintergrundunschärfe (Aktives Fenster)",
+    "description": "StyleEditorWindow.Draw"
+  },
+  "DalamudSettingBackgroundBlurTintActiveHint": {
+    "message": "Dadurch kannst du die Hintergrundunschärfe für aktive Fenster einfärben.",
+    "description": "StyleEditorWindow.Draw"
+  },
+  "StyleEditorWindowBgBlurLuminosity": {
+    "message": "Helligkeit der Hintergrundunschärfe",
+    "description": "StyleEditorWindow.Draw"
+  },
+  "DalamudSettingBackgroundBlurLuminosityHint": {
+    "message": "Leuchtdichte-Zielfarbe (RGB) und Lichtstärke (Alpha).\nReduziert den Kontrast des verschwommenen Hintergrunds, indem die Helligkeit des verschwommenen Bildes durch die Helligkeit der Farben der Zielfarben ersetzt wird (wobei die Farbe und Sättigung des verschwommenen Hintergrunds beibehalten wird).",
+    "description": "StyleEditorWindow.Draw"
+  },
+  "StyleEditorCharacterAssignments": {
+    "message": "Charakterzuordnungen",
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorEnterName": {
     "message": "Bitte gebe den neuen Namen für diesen Stil ein.",
     "description": "StyleEditorWindow.Draw"
   },
+  "StyleEditorNotAllowed": {
+    "message": "Du kannst eingebaute Stile nicht bearbeiten. Bitte füge zuerst einen neuen Stil hinzu.",
+    "description": "StyleEditorWindow.DrawBuiltinWarning"
+  },
+  "StyleEditorCharacterAssignmentsHint": {
+    "message": "Weise jedem Charakter einen Stil zu. Wenn dieser sich einloggt, wird der zugewiesene Stil automatisch angewendet.",
+    "description": "StyleEditorWindow.DrawCharacterAssignmentsTab"
+  },
+  "StyleEditorCharacterAssignmentsLastSelected": {
+    "message": "Zuletzt ausgewählt",
+    "description": "StyleEditorWindow.DrawCharacterAssignmentsTab"
+  },
+  "StyleEditorNoCharacterAssignments": {
+    "message": "Noch keine Charakterzuordnungen hinzugefügt. Füge deinen aktuellen Charakter mit dem unten stehenden Button hinzu.",
+    "description": "StyleEditorWindow.DrawCharacterAssignmentsTab"
+  },
+  "StyleEditorRemoveCharacterAssignment": {
+    "message": "Diese Charakterzuordnung entfernen",
+    "description": "StyleEditorWindow.DrawCharacterAssignmentsTab"
+  },
+  "StyleEditorAddCurrentCharacter": {
+    "message": "Aktuellen Charakter hinzufügen: {0}",
+    "description": "StyleEditorWindow.DrawCharacterAssignmentsTab"
+  },
+  "StyleEditorCharacterNotLoaded": {
+    "message": "Du musst eingeloggt sein, um deinen aktuellen Charakter hinzuzufügen.",
+    "description": "StyleEditorWindow.DrawCharacterAssignmentsTab"
+  },
   "DalamudSettingsHeader": {
     "message": "Dalamud-Einstellungen",
     "description": "SettingsWindow.get_Title"
   },
   "DalamudSettingsSearchPlaceholder": {
-    "message": "Search for settings...",
+    "message": "Nach Einstellungen suchen...",
     "description": "SettingsWindow.Draw"
   },
-  "DalamudSettingsSave": {
-    "message": "Änderungen speichern",
-    "description": "SettingsWindow.Draw"
-  },
-  "DalamudSettingsSaveAndExit": {
-    "message": "Änderungen speichern und schließen",
+  "DalamudSettingsSaveBlocked": {
+    "message": "Einige Einstellungen haben ungültige Werte und können nicht gespeichert werden.",
     "description": "SettingsWindow.Draw"
   },
   "DalamudSettingsSearchResults": {
-    "message": "Search Results",
+    "message": "Suchergebnisse",
     "description": "SettingsWindow.DrawSearchResults"
   },
   "DalamudSettingsNoSearchResultsFound": {
-    "message": "No results found...",
+    "message": "Keine Ergebnisse gefunden...",
     "description": "SettingsWindow.DrawSearchResults"
   },
   "DalamudSettingsDevPluginLocation": {
     "message": "Entwickler-Plugin Pfade",
     "description": "DevPluginsSettingsEntry..ctor"
   },
+  "DalamudSettingDevModeDisabledWithDevPlugins": {
+    "message": "Entwickler-Modus ist deaktiviert, aber Entwickler-Plugins wurden während dieser Sitzung geladen.\nSie bleiben geladen, werden aber beim nächsten Start des Spiels nicht im Installer angezeigt.",
+    "description": "DevPluginsSettingsEntry.Draw"
+  },
   "DalamudSettingsChanged": {
     "message": "(geändert)",
     "description": "DevPluginsSettingsEntry.Draw"
   },
   "DalamudSettingsDevPluginLocationsHint": {
-    "message": "Add dev plugin load locations.\nThis must be a path to the plugin DLL.",
+    "message": "Füge Pfade zu Entwickler-Plugins hinzu.\nDiese müssen Pfade zu Plugin-DLL-Dateien sein.",
     "description": "DevPluginsSettingsEntry.Draw"
   },
   "DalamudDevPluginLocationSelect": {
-    "message": "Select Dev Plugin DLL",
+    "message": "Entwickler-Plugin DLL auswählen",
+    "description": "DevPluginsSettingsEntry.Draw"
+  },
+  "DalamudDevPluginNicknameHint": {
+    "message": "Optionaler Nickname neben dem Plugin-Namen in der Plugin-Liste.",
     "description": "DevPluginsSettingsEntry.Draw"
   },
   "DalamudDevPluginLocationExists": {
     "message": "Pfad existiert bereits.",
-    "description": "DevPluginsSettingsEntry.Draw"
+    "description": "DevPluginsSettingsEntry.AddDevPlugin"
   },
   "DalamudDevPluginInvalid": {
     "message": "Der eingegebene Wert ist kein gültiger Pfad zu einem potenziellen Entwickler-Plugin.\nMeintest du stattdessen, ihn als benutzerdefiniertes Plugin-Repository in die Felder unten eingeben?",
-    "description": "DevPluginsSettingsEntry.Draw"
+    "description": "DevPluginsSettingsEntry.AddDevPlugin"
+  },
+  "DalamudDevPluginLocationFileDoesNotExist": {
+    "message": "Datei existiert nicht.",
+    "description": "DevPluginsSettingsEntry.TryGetError"
+  },
+  "DalamudDevPluginLocationManifestDoesNotExist": {
+    "message": "Manifest existiert nicht.",
+    "description": "DevPluginsSettingsEntry.TryGetError"
   },
   "DalamudSettingsLanguage": {
     "message": "Sprache",
@@ -704,80 +876,144 @@
     "description": "SettingsTabAbout.get_Title"
   },
   "DalamudSettingsAutoUpdates": {
-    "message": "Auto-Updates",
+    "message": "Automatische Updates",
     "description": "SettingsTabAutoUpdates.get_Title"
   },
   "DalamudSettingsAutoUpdateBehavior": {
-    "message": "When the game starts...",
+    "message": "Wenn das Spiel startet...",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateNone": {
-    "message": "Do not check for updates automatically",
+    "message": "Nicht automatisch nach Updates suchen",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateNotify": {
-    "message": "Only notify me of new updates",
+    "message": "Nur über neue Updates benachrichtigen",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateMainRepo": {
-    "message": "Auto-update main repository plugins",
+    "message": "Nur Plugins von der Dalamud-Quelle automatisch aktualisieren",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateAll": {
-    "message": "Auto-update all plugins",
+    "message": "Alle Plugins automatisch aktualisieren",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateAllWarning": {
-    "message": "Warning: This will update all plugins, including those not from the main repository.\nThese updates are not reviewed by the Dalamud team and may contain malicious code.",
+    "message": "Warnung: Dies aktualisiert alle Plugins, einschließlich der Plugins, die aus Drittanbieter-Quellen stammen.\nDiese Updates werden vom Dalamud Team nicht überprüft und können bösartigen Code enthalten.",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateDisabledPlugins": {
-    "message": "Auto-Update plugins that are currently disabled",
+    "message": "Deaktivierte Plugins automatisch aktualisieren",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateChatMessage": {
-    "message": "Show notification about updates available in chat",
+    "message": "Benachrichtigung über verfügbare Updates im Chat anzeigen",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdatePeriodically": {
-    "message": "Periodically check for new updates while playing",
+    "message": "Während des Spielens regelmäßig nach neuen Updates suchen",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdatePeriodicallyHint": {
-    "message": "Plugins won't update automatically after startup, you will only receive a notification while you are not actively playing.",
+    "message": "Plugins werden nach dem Start nicht automatisch aktualisiert. Du erhälst nur eine Benachrichtigung, solange du nicht aktiv spielst.",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateOptedIn": {
-    "message": "Per-plugin overrides",
+    "message": "Per-Plugin-Überschreibungen",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateOverrideHint": {
-    "message": "Here, you can choose to receive or not to receive updates for specific plugins. This will override the settings above for the selected plugins.",
+    "message": "Hier kannst du auswählen, ob du Updates für bestimmte Plugins empfangen willst oder nicht. Dies wird die obigen Einstellungen für die ausgewählten Plugins überschreiben.",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateOptedInHint2": {
-    "message": "You don't have auto-update rules for any plugins.",
+    "message": "Du hast keine Auto-Update-Regeln für irgendwelche Plugins.",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateOptInUnknownPlugin": {
-    "message": "Unknown plugin",
+    "message": "Unbekanntes Plugin",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateOptInRemove": {
-    "message": "Remove this override",
+    "message": "Diese Überschreibung entfernen",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateOptInAdd": {
-    "message": "Add new override",
+    "message": "Neue Überschreibung hinzufügen",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateOptInNeverUpdate": {
-    "message": "Never update this",
+    "message": "Nie automatisch aktualisieren",
     "description": "SettingsTabAutoUpdates.<Draw>g__OptKindToString|13_5"
   },
   "DalamudSettingsAutoUpdateOptInAlwaysUpdate": {
-    "message": "Always update this",
+    "message": "Immer automatisch aktualisieren",
     "description": "SettingsTabAutoUpdates.<Draw>g__OptKindToString|13_5"
+  },
+  "DalamudSettingsBadge": {
+    "message": "Badges",
+    "description": "SettingsTabBadge.get_Title"
+  },
+  "DalamudSettingBadgesHint": {
+    "message": "Auf diesem Tab kannst du kleine Badges freischalten, die auf dem Titelbildschirm angezeigt werden.\nBadge-Codes werden normalerweise bei Community-Events oder Wettbewerben ausgegeben.",
+    "description": "SettingsTabBadge.Draw"
+  },
+  "DalamudSettingsBadgesUnlock": {
+    "message": "Schalte eine Badge frei",
+    "description": "SettingsTabBadge.Draw"
+  },
+  "DalamudSettingsBadgesUnlockHint": {
+    "message": "Wenn du einen Code für eine Badge erhalten hast, gib ihn hier ein, um die Badge freizuschalten.",
+    "description": "SettingsTabBadge.Draw"
+  },
+  "DalamudSettingsBadgesUnlockHintInput": {
+    "message": "Badge-Code hier eingeben",
+    "description": "SettingsTabBadge.Draw"
+  },
+  "DalamudSettingsBadgesUnlockButton": {
+    "message": "Badge freischalten",
+    "description": "SettingsTabBadge.Draw"
+  },
+  "DalamudSettingsBadgesUnlockError": {
+    "message": "Fehler beim Freischalten der Badge. Der Code ist möglicherweise ungültig oder du hast diese Badge bereits freigeschaltet.",
+    "description": "SettingsTabBadge.Draw"
+  },
+  "DalamudSettingsBadgesDidNone": {
+    "message": "Du hast noch keine Badges freigeschaltet.",
+    "description": "SettingsTabBadge.Draw"
+  },
+  "DalamudSettingsShowBadgesOnTitleScreen": {
+    "message": "Badges auf Titelbildschirm anzeigen",
+    "description": "SettingsTabBadge..ctor"
+  },
+  "DalamudSettingsShowBadgesOnTitleScreenHint": {
+    "message": "Wenn aktiviert, werden die freigeschalteten Badges auch auf dem Titelbildschirm angezeigt.",
+    "description": "SettingsTabBadge..ctor"
+  },
+  "DalamudSettingsBadgeCorner": {
+    "message": "Badge-Position",
+    "description": "SettingsTabBadge..ctor"
+  },
+  "DalamudSettingsBadgeCornerHint": {
+    "message": "Die Ecke des Titelbildschirms, in der die Badges angezeigt werden sollen.",
+    "description": "SettingsTabBadge..ctor"
+  },
+  "DalamudSettingsBadgeCornerTopRight": {
+    "message": "Oben rechts",
+    "description": "<>c.<.ctor>b__10_4"
+  },
+  "DalamudSettingsBadgeCornerTopLeft": {
+    "message": "Oben links",
+    "description": "<>c.<.ctor>b__10_4"
+  },
+  "DalamudSettingsBadgeCornerBottomRight": {
+    "message": "Unten rechts",
+    "description": "<>c.<.ctor>b__10_4"
+  },
+  "DalamudSettingsBadgeCornerBottomLeft": {
+    "message": "Unten links",
+    "description": "<>c.<.ctor>b__10_4"
   },
   "DalamudSettingsServerInfoBar": {
     "message": "Server-Infoleiste",
@@ -807,16 +1043,20 @@
     "message": "Wenn aktiviert, werden die Elemente der Server Info Bar nach rechts anstatt nach links erweitert.",
     "description": "SettingsTabDtr.Draw"
   },
-  "DalamudSettingsExperimental": {
-    "message": "Experimentell",
-    "description": "SettingsTabExperimental.get_Title"
+  "DalamudSettingEnableDeveloperMode": {
+    "message": "Entwicklermodus aktivieren",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableDeveloperModeHint": {
+    "message": "Schaltet entwicklerspezifische Einstellungen frei.",
+    "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsPluginTest": {
     "message": "Plugin-Testversionen erhalten",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsPluginTestHint": {
-    "message": "Receive testing prereleases for selected plugins.\nTo opt-in to testing builds for a plugin, you have to right click it in the \"Installed Plugins\" tab of the plugin installer and select \"Receive plugin testing versions\".",
+    "message": "Erhalte Testversionen für ausgewählte Plugins.\nUm ein Plugin zu testen, musst du es mit der rechten Maustaste im \"{0}\" Tab des Plugin-Installers anklicken und \"{1} \" auswählen.",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsPluginTestWarning": {
@@ -831,29 +1071,61 @@
     "message": "Diese Option bringt Plugins, die du vorher im Plugin-Installer versteckt hast, zurück.",
     "description": "SettingsTabExperimental..ctor"
   },
+  "DalamudSettingEnableDeveloperModeDescription": {
+    "message": "Der Entwicklermodus fügt Dalamud verschiedene Funktionen hinzu, die für Plugin-Entwickler nützlich sind. Unter Anderem beinhaltet dies:",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableDeveloperModeDevPlugins": {
+    "message": "Das Laden von Plugins über lokale Pfade",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableDeveloperModeTitleMenu": {
+    "message": "Ein Entwickler-Menüeintrag auf dem Titelbildschirm",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableDeveloperModeAsserts": {
+    "message": "Ein Fenster mit fehlgeschlagenen ImGui Asserts",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableDeveloperModeMainThread": {
+    "message": "Stellt sicher, dass Plugins Spiel-APIs sicher verwenden",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableDeveloperModeHooks": {
+    "message": "Verifizierung von Plugin-Hooks",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableDeveloperModeDescriptionEnd": {
+    "message": "Dies kann dazu führen, dass sich Plugins gelegentlich anders verhalten. Falls Probleme auftreten, versuche es bitte erneut mit deaktiviertem Entwicklermodus.",
+    "description": "SettingsTabExperimental..ctor"
+  },
   "DalamudSettingEnableImGuiAsserts": {
-    "message": "Enable ImGui asserts",
+    "message": "ImGui-Assets aktivieren",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableImGuiAssertsHint": {
-    "message": "If this setting is enabled, a window containing further details will be shown when an internal assertion in ImGui fails.\nWe recommend enabling this when developing plugins. This setting does not persist and will reset when the game restarts.\nUse the setting below to enable it at startup.",
+    "message": "Wenn diese Einstellung aktiviert ist, wird ein Fenster mit weiteren Details angezeigt, wenn eine internes Assert in ImGui fehlschlägt.\nWir empfehlen dies bei der Entwicklung von Plugins zu aktivieren. Diese Einstellung bleibt nicht bestehen und wird beim Neustart des Spiels zurückgesetzt.\nVerwende die unten stehende Einstellung, um sie beim Start zu aktivieren.",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableImGuiAssertsAtStartup": {
-    "message": "Always enable ImGui asserts at startup",
+    "message": "ImGui-Assets beim Start immer aktivieren",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableImGuiAssertsAtStartupHint": {
-    "message": "This will enable ImGui asserts every time the game starts.",
+    "message": "Dies aktiviert ImGui-Asserts jedes Mal, wenn das Spiel startet.",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsReShadeHandlingMode": {
-    "message": "ReShade handling mode",
+    "message": "ReShade-Verarbeitungsmodus",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsReShadeHandlingModeHint": {
-    "message": "You may try different options to work around problems you may encounter.\nRestart is required for changes to take effect.",
+    "message": "Du könntest verschiedene Optionen ausprobieren, um eventuell auftretende Probleme zu umgehen.\nDamit die Änderungen wirksam werden, ist ein Neustart erforderlich.",
     "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingsExperimental": {
+    "message": "Experimentell",
+    "description": "SettingsTabExperimental.get_Title"
   },
   "DalamudSettingsGeneral": {
     "message": "Allgemein",
@@ -872,7 +1144,7 @@
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingsWaitForPluginsOnStartupHint": {
-    "message": "Do not let the game load, until plugins are loaded.",
+    "message": "Lässt das Spiel nicht laden, bis Plugins geladen sind.",
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingsFlash": {
@@ -912,7 +1184,15 @@
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingsSystemMenuMsgHint": {
-    "message": "Fügt Verknüpfungen für Dalamud-Plugins und Einstellungen in das Systemmenü ein.",
+    "message": "Füge Schaltflächen für Dalamud Plugins und Einstellungen zum Systemmenü hinzu. Möglicherweise musst du das Spiel neu starten, damit diese Einstellung wirksam wird.",
+    "description": "SettingsTabGeneral..ctor"
+  },
+  "DalamudSettingsUpdateDisabledPluginsOnManualUpdate": {
+    "message": "Deaktivierte Plugins aktualisieren",
+    "description": "SettingsTabGeneral..ctor"
+  },
+  "DalamudUpdateDisabledPluginsOnManualUpdateHint": {
+    "message": "Deaktivierte Plugins beim manuellen Aktualisieren im Plugin Installer einschließen.",
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingDoMbCollect": {
@@ -936,7 +1216,7 @@
     "description": "SettingsTabLook.Draw"
   },
   "DalamudSettingsFontBuildInProgressWithEndingThreeDots": {
-    "message": "Building fonts...",
+    "message": "Schriftarten werden geladen...",
     "description": "SettingsTabLook.Draw"
   },
   "DalamudSettingsGlobalUiScaleHint": {
@@ -955,6 +1235,22 @@
     "message": "Standardschriftart zurücksetzen",
     "description": "SettingsTabLook.Draw"
   },
+  "DalamudSettingToggleGamepadNavigation": {
+    "message": "Plugins über Gamepad steuern",
+    "description": "SettingsTabLook.CreateGamepadGroup"
+  },
+  "DalamudSettingToggleGamepadNavigationHint": {
+    "message": "Dies erlaubt es dir, zwischen Spiel- und Plugin-Navigation über L1+L3 umzuschalten.\nSchalte das Plugin-Installer-Fenster über R3 um, wenn die ImGui-Navigation aktiviert ist.",
+    "description": "SettingsTabLook.CreateGamepadGroup"
+  },
+  "DalamudSettingGamepadAutoExit": {
+    "message": "Gamepad-Steuerung zurück an das Spiel geben, wenn das letzte Fenster geschlossen wird",
+    "description": "SettingsTabLook.CreateGamepadGroup"
+  },
+  "DalamudSettingGamepadAutoExitHint": {
+    "message": "Automatisch den Gamepad-Modus deaktivieren, wenn das zuletzt geöffnete Dalamud/Plugin-Fenster geschlossen wird.",
+    "description": "SettingsTabLook.CreateGamepadGroup"
+  },
   "DalamudSettingsOpenStyleEditor": {
     "message": "Stil-Editor öffnen",
     "description": "SettingsTabLook..ctor"
@@ -964,11 +1260,11 @@
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingsOpenNotificationEditor": {
-    "message": "Modify Notification Position",
+    "message": "Benachrichtigungsposition ändern",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingsNotificationEditorHint": {
-    "message": "Choose where Dalamud notifications appear on the screen.",
+    "message": "Wähle wo Dalamud Benachrichtigungen auf dem Bildschirm erscheinen.",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingsUseDarkMode": {
@@ -1047,48 +1343,48 @@
     "message": "Damit kannst du Soundeffekte, die von Plugin-Benutzeroberflächen erzeugt werden, aktivieren oder deaktivieren.\nDies wird durch die Lautstärkeeinstellungen für „System Sounds“ im Spiel geregelt.",
     "description": "SettingsTabLook..ctor"
   },
-  "DalamudSettingToggleGamepadNavigation": {
-    "message": "Plugins über Gamepad steuern",
-    "description": "SettingsTabLook..ctor"
-  },
-  "DalamudSettingToggleGamepadNavigationHint": {
-    "message": "Dies erlaubt es dir, zwischen Spiel- und Plugin-Navigation über L1+L3 umzuschalten.\nSchalte das Plugin-Installer-Fenster über R3 um, wenn die ImGui-Navigation aktiviert ist.",
-    "description": "SettingsTabLook..ctor"
-  },
   "DalamudSettingToggleTsm": {
     "message": "Titelbildschirm-Menü anzeigen",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingToggleTsmHint": {
-    "message": "This will allow you to access certain Dalamud and Plugin functionality from the title screen.\nDisabling this will also hide the Dalamud version text on the title screen.",
+    "message": "Auf diese Weise kannst du über den Titelbildschirm auf bestimmte Dalamud- und Pluginfunktionen zugreifen.\nDas Deaktivieren blendet auch den Text der Dalamud Version auf dem Titelbildschirm aus.",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingInstallerOpenDefault": {
-    "message": "Open the Plugin Installer to the \"Installed Plugins\" tab by default",
+    "message": "Öffne den Plugin-Installer standardmäßig auf der Registerkarte \"Installierte Plugins\"",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingInstallerOpenDefaultHint": {
-    "message": "This will allow you to open the Plugin Installer to the \"Installed Plugins\" tab by default, instead of the \"Available Plugins\" tab.",
+    "message": "Dadurch kannst du den Plugin-Installer standardmäßig auf der Reiter \"Installierte Plugins\" öffnen, anstatt auf dem Reiter \"Verfügbare Plugins\".",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingReducedMotion": {
-    "message": "Reduce motions",
+    "message": "Reduziere Bewegungen",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingReducedMotionHint": {
-    "message": "This will suppress certain animations from Dalamud, such as the notification popup.",
+    "message": "Dies wird bestimmte Animationen von Dalamud unterdrücken, wie zum Beispiel das Benachrichtigungs-Popup.",
+    "description": "SettingsTabLook..ctor"
+  },
+  "DalamudSettingAllowSeasonalEvent": {
+    "message": "Saisonale Ereignisse erlauben",
+    "description": "SettingsTabLook..ctor"
+  },
+  "DalamudSettingAllowSeasonalEventHint": {
+    "message": "Erlaube Dalamud bestimmte saisonale Veranstaltungen, wie Aprilscherze, durchzuführen.\nPlugins können auch bestimmte Inhalte während saisonaler Ereignisse ausblenden, wenn diese Einstellung deaktiviert ist, aber manche Plugins könnten diese Einstellung nicht beachten.",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingImeStateIndicatorOpacity": {
-    "message": "IME State Indicator Opacity (CJK only)",
+    "message": "Deckkraft des IME Statusindikators (nur CJK)",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingImeStateIndicatorOpacityHint": {
-    "message": "When any of CJK IMEs is in use, the state of IME will be shown with the opacity specified here.",
+    "message": "Wenn eines der CJK IMEs verwendet wird, wird der Zustand der IME mit der hier angegebenen Deckkraft angezeigt.",
     "description": "SettingsTabLook..ctor"
   },
   "ChangelogNoText": {
-    "message": "No changelog for this version.",
+    "message": "Kein Changelog für diese Version.",
     "description": "PluginChangelogEntry..ctor"
   },
   "InstallerHeader": {
@@ -1100,15 +1396,31 @@
     "description": "Locs.get_WindowTitleMod_Testing"
   },
   "InstallerHint": {
-    "message": "This window allows you to install and remove Dalamud plugins.\nThey are made by the community.",
+    "message": "Dieses Fenster erlaubt es dir, Plugins zu installieren.\nSie werden von der Community entwickelt.",
     "description": "Locs.get_Header_Hint"
   },
   "InstallerSearch": {
     "message": "Suche",
     "description": "Locs.get_Header_SearchPlaceholder"
   },
+  "InstallerFilterToggleTooltip": {
+    "message": "Filter anzeigen",
+    "description": "Locs.get_Filter_ToggleTooltip"
+  },
+  "InstallerFilterInstalled": {
+    "message": "Installiert",
+    "description": "Locs.get_Filter_Installed"
+  },
+  "InstallerFilterUnverified": {
+    "message": "Drittanbieter-Quelle",
+    "description": "Locs.get_Filter_Unverified"
+  },
+  "InstallerFilterIncompatible": {
+    "message": "Inkompatibel",
+    "description": "Locs.get_Filter_Incompatible"
+  },
   "InstallerSearchScore": {
-    "message": "Search score",
+    "message": "Relevanz",
     "description": "Locs.get_SortBy_SearchScore"
   },
   "InstallerAlphabetical": {
@@ -1127,16 +1439,12 @@
     "message": "Neu oder nicht neu",
     "description": "Locs.get_SortBy_NewOrNot"
   },
-  "InstallerNotInstalled": {
-    "message": "Nicht installiert",
-    "description": "Locs.get_SortBy_NotInstalled"
-  },
   "InstallerEnabledDisabled": {
     "message": "Aktiviert/Deaktiviert",
     "description": "Locs.get_SortBy_EnabledDisabled"
   },
   "InstallerProfileOrNot": {
-    "message": "In einer Kollektion",
+    "message": "In einer Sammlung",
     "description": "Locs.get_SortBy_ProfileOrNot"
   },
   "InstallerSortBy": {
@@ -1156,24 +1464,40 @@
     "description": "Locs.get_TabBody_SafeMode"
   },
   "InstallerNoPluginsTesting": {
-    "message": "You aren't testing any plugins at the moment!\nYou can opt in to testing versions in the plugin context menu.",
+    "message": "Du testest derzeit keine Plugins!\nDu kannst im Plugin-Kontextmenü Testversionen aktivieren.",
     "description": "Locs.get_TabBody_NoPluginsTesting"
   },
   "InstallerNoPluginsInstalled": {
-    "message": "You don't have any plugins installed yet!\nYou can install them from the \"{0}\" tab.",
+    "message": "Du hast noch keine Plugins installiert!\nDu kannst sie unter \"{0}\" installieren.",
     "description": "Locs.get_TabBody_NoPluginsInstalled"
   },
   "InstallerNoPluginsAvailable": {
-    "message": "No plugins are available at the moment.",
+    "message": "Derzeit sind keine Plugins verfügbar.",
     "description": "Locs.get_TabBody_NoPluginsAvailable"
   },
   "InstallerNoPluginsUpdate": {
-    "message": "No plugins have updates available at the moment.",
+    "message": "Derzeit stehen keine Plugin-Updates zur Verfügung.",
     "description": "Locs.get_TabBody_NoPluginsUpdateable"
   },
   "InstallerNoPluginsDev": {
-    "message": "You don't have any dev plugins. Add them from the settings.",
+    "message": "Du hast keine Entwickler-Plugins. Füge welche in den Einstellungen hinzu.",
     "description": "Locs.get_TabBody_NoPluginsDev"
+  },
+  "InstallerNoPluginsEnabled": {
+    "message": "Du hast keine aktivierten Plugins.",
+    "description": "Locs.get_TabBody_NoPluginsEnabled"
+  },
+  "InstallerNoPluginsDisabled": {
+    "message": "Du hast keine deaktivierten Plugins.",
+    "description": "Locs.get_TabBody_NoPluginsDisabled"
+  },
+  "InstallerNoPluginsIncompatible": {
+    "message": "Du hast keine inkompatiblen Plugins.",
+    "description": "Locs.get_TabBody_NoPluginsIncompatible"
+  },
+  "InstallerNoPluginsFavorite": {
+    "message": "Du hast keine favorisierten Plugins.\nDu kannst Plugins im Plugin-Kontextmenü als Favorit markieren.",
+    "description": "Locs.get_TabBody_NoPluginsFavorite"
   },
   "InstallerNoMatching": {
     "message": "Es wurden keine Plugins gefunden, die der Suche entsprechen.",
@@ -1188,7 +1512,7 @@
     "description": "Locs.get_TabBody_SearchNoInstalled"
   },
   "InstallerNoMoreResultsForQuery": {
-    "message": "No more search results for \"{0}\".",
+    "message": "Keine weiteren Suchergebnisse für \"{0}\".",
     "description": "Locs.TabBody_NoMoreResultsFor"
   },
   "InstallerNoChangelog": {
@@ -1196,7 +1520,7 @@
     "description": "Locs.get_TabBody_ChangelogNone"
   },
   "InstallerChangelogError": {
-    "message": "Changelogs konnte nicht heruntergeladen werden.",
+    "message": "Changelogs konnten nicht heruntergeladen werden.",
     "description": "Locs.get_TabBody_ChangelogError"
   },
   "InstallerInstalled": {
@@ -1208,7 +1532,7 @@
     "description": "Locs.get_PluginTitleMod_Disabled"
   },
   "InstallerNoService": {
-    "message": " (decommissioned)",
+    "message": " (eingestellt)",
     "description": "Locs.get_PluginTitleMod_NoService"
   },
   "InstallerUnloaded": {
@@ -1228,19 +1552,19 @@
     "description": "Locs.get_PluginTitleMod_TestingVersion"
   },
   "InstallerTestingExclusive": {
-    "message": " (testing exclusive)",
+    "message": " (nur als Testversion verfügbar)",
     "description": "Locs.get_PluginTitleMod_TestingExclusive"
   },
   "InstallerTestingAvailable": {
-    "message": " (has testing version)",
+    "message": " (Testversion verfügbar)",
     "description": "Locs.get_PluginTitleMod_TestingAvailable"
   },
   "InstallerTitleModIncompatible": {
-    "message": " (incompatible)",
+    "message": "(inkompatibel)",
     "description": "Locs.get_PluginTitleMod_Incompatible"
   },
   "InstallerDevPlugin": {
-    "message": " (dev plugin)",
+    "message": " (Entwickler-Plugin)",
     "description": "Locs.get_PluginTitleMod_DevPlugin"
   },
   "InstallerUpdateFailed": {
@@ -1264,11 +1588,11 @@
     "description": "Locs.get_PluginTitleMod_BannedError"
   },
   "InstallerOrphanedError": {
-    "message": " (unknown repository)",
+    "message": " (unbekannte Quelle)",
     "description": "Locs.get_PluginTitleMod_OrphanedError"
   },
   "InstallerScheduledForDeletion": {
-    "message": " (scheduled for deletion)",
+    "message": " (zum Löschen geplant)",
     "description": "Locs.get_PluginTitleMod_ScheduledForDeletion"
   },
   "InstallerNewPlugin ": {
@@ -1276,11 +1600,11 @@
     "description": "Locs.get_PluginTitleMod_New"
   },
   "InstallerTestingOptIn": {
-    "message": "Receive plugin testing versions",
+    "message": "Plugin-Testversionen erhalten",
     "description": "Locs.get_PluginContext_TestingOptIn"
   },
   "InstallerInstallTestingVersion": {
-    "message": "Install testing version",
+    "message": "Testversion installieren",
     "description": "Locs.get_PluginContext_InstallTestingVersion"
   },
   "InstallerMarkAllSeen": {
@@ -1292,7 +1616,7 @@
     "description": "Locs.get_PluginContext_HidePlugin"
   },
   "InstallerUnhidePlugin": {
-    "message": "Unhide from installer",
+    "message": "Im Installer einblenden",
     "description": "Locs.get_PluginContext_UnhidePlugin"
   },
   "InstallerDeletePluginConfig": {
@@ -1303,16 +1627,44 @@
     "message": "Plugin-Einstellungen zurücksetzen und neu laden",
     "description": "Locs.get_PluginContext_DeletePluginConfigReload"
   },
+  "InstallerAddFavorite": {
+    "message": "Zu den Favoriten hinzufügen",
+    "description": "Locs.get_PluginContext_AddFavorite"
+  },
+  "InstallerRemoveFavorite": {
+    "message": "Aus den Favoriten entfernen",
+    "description": "Locs.get_PluginContext_RemoveFavorite"
+  },
+  "InstallerPinPlugin": {
+    "message": "Oben anheften",
+    "description": "Locs.get_PluginContext_PinPlugin"
+  },
+  "InstallerUnpinPlugin": {
+    "message": "Nicht mehr oben anheften",
+    "description": "Locs.get_PluginContext_UnpinPlugin"
+  },
+  "InstallerOpenConfigFile": {
+    "message": "Konfigurationsdatei öffnen",
+    "description": "Locs.get_PluginContext_OpenConfigFile"
+  },
+  "InstallerOpenConfigFolder": {
+    "message": "Konfigurationsordner öffnen",
+    "description": "Locs.get_PluginContext_OpenConfigFolder"
+  },
+  "InstallerOpenPluginFolder": {
+    "message": "Plugin-Ordner öffnen",
+    "description": "Locs.get_PluginContext_OpenPluginFolder"
+  },
   "InstallerAuthorWithoutDownloadCount": {
     "message": " von {0}",
     "description": "Locs.PluginBody_AuthorWithoutDownloadCount"
   },
   "InstallerAuthorWithDownloadCount": {
-    "message": " by {0} ({1} downloads)",
+    "message": " von {0} ({1} Downloads)",
     "description": "Locs.PluginBody_AuthorWithDownloadCount"
   },
   "InstallerAuthorWithDownloadCountUnavailable": {
-    "message": " by {0}",
+    "message": " von {0}",
     "description": "Locs.PluginBody_AuthorWithDownloadCountUnavailable"
   },
   "InstallerCurrentChangeLog": {
@@ -1320,7 +1672,7 @@
     "description": "Locs.PluginBody_CurrentChangeLog"
   },
   "InstallerUpdateChangeLog": {
-    "message": "Available update changelog (v{0})",
+    "message": "Changelog des verfügbaren Updates (v{0})",
     "description": "Locs.PluginBody_UpdateChangeLog"
   },
   "InstallerDevPluginPath": {
@@ -1331,48 +1683,52 @@
     "message": "Aus Drittanbieter-Quelle {0}",
     "description": "Locs.PluginBody_Plugin3rdPartyRepo"
   },
+  "InstallerPluginMainRepo": {
+    "message": "Aus der offiziellen Dalamud-Quelle",
+    "description": "Locs.PluginBody_PluginMainRepo"
+  },
   "InstallerOutdatedPluginBody ": {
-    "message": "This plugin is outdated and incompatible.",
+    "message": "Dieses Plugin ist veraltet und inkompatibel.",
     "description": "Locs.get_PluginBody_Outdated"
   },
   "InstallerIncompatiblePluginBody ": {
-    "message": "This plugin is incompatible with your version of Dalamud. Please attempt to restart your game.",
+    "message": "Dieses Plugin ist mit deiner Dalamud-Version nicht kompatibel. Bitte versuche dein Spiel neu zu starten.",
     "description": "Locs.get_PluginBody_Incompatible"
   },
   "InstallerOutdatedWaitForUpdate": {
-    "message": "Please wait for it to be updated by its author.",
+    "message": "Bitte warte, bis das Plugin von seinem Autor aktualisiert wird.",
     "description": "Locs.get_PluginBody_Outdated_WaitForUpdate"
   },
   "InstallerOutdatedCanNowUpdate": {
-    "message": "An update is available for installation.",
+    "message": "Ein Update ist zur Installation verfügbar.",
     "description": "Locs.get_PluginBody_Outdated_CanNowUpdate"
   },
   "InstallerOrphanedPluginBody ": {
-    "message": "This plugin's source repository is no longer available. You may need to reinstall it from its repository, or re-add the repository.",
+    "message": "Die Quelle dieses Plugins ist nicht mehr verfügbar. Du musst es möglicherweise von seiner Quelle neu installieren oder die Quelle erneut hinzufügen.",
     "description": "Locs.get_PluginBody_Orphaned"
   },
   "InstallerNoServiceOfficialPluginBody": {
-    "message": "This plugin is no longer being maintained. It will still work, but there will be no further updates and you can't reinstall it.",
+    "message": "Dieses Plugin wird nicht mehr gewartet. Es wird weiterhin funktionieren, aber es wird keine weiteren Updates geben und du kannst es nicht neu installieren.",
     "description": "Locs.get_PluginBody_NoServiceOfficial"
   },
   "InstallerNoServiceThirdPluginBody": {
-    "message": "This plugin is no longer being serviced by its source repo. You may have to look for an updated version in another repo.",
+    "message": "Dieses Plugin wird von seiner ursprünglichen Drittanbieter-Quelle nicht mehr bereitgestellt. Möglicherweise musst du nach einer aktualisierten Version in einer anderen Quelle suchen.",
     "description": "Locs.get_PluginBody_NoServiceThird"
   },
   "InstallerNoServiceThirdCrossUpdatePluginBody": {
-    "message": "This plugin is no longer being serviced by its source repo. An update is available and will update it to a version from the official repository.",
+    "message": "Dieses Plugin wird von seiner ursprünglichen Drittanbieter-Quelle nicht mehr bereitgestellt. Ein Update ist verfügbar und es wird auf eine Version von der offiziellen Dalamud-Quelle aktualisiert.",
     "description": "Locs.get_PluginBody_NoServiceThirdCrossUpdate"
   },
   "InstallerLoadFailedPluginBody ": {
-    "message": "This plugin failed to load. Please contact the author for more information.",
+    "message": "Dieses Plugin konnte nicht geladen werden. Bitte kontaktiere den Autor für weitere Informationen.",
     "description": "Locs.get_PluginBody_LoadFailed"
   },
   "InstallerBannedPluginBody ": {
-    "message": "This plugin was automatically disabled due to incompatibilities and is not available.",
+    "message": "Dieses Plugin wurde aufgrund von Inkompatibilität automatisch deaktiviert und ist nicht verfügbar.",
     "description": "Locs.get_PluginBody_Banned"
   },
   "InstallerPolicyPluginBody ": {
-    "message": "Plugin loads for this type of plugin were manually disabled.",
+    "message": "Das Laden von Plugins dieser Art wurde manuell deaktiviert.",
     "description": "Locs.get_PluginBody_Policy"
   },
   "InstallerBannedPluginBodyReason ": {
@@ -1400,11 +1756,11 @@
     "description": "Locs.get_PluginButton_Unload"
   },
   "InstallerSafeModeButton": {
-    "message": "Can't change in safe mode",
+    "message": "Kann im sicheren Modus nicht geändert werden",
     "description": "Locs.get_PluginButton_SafeMode"
   },
   "InstallerOpenPluginUi": {
-    "message": "Open",
+    "message": "Öffnen",
     "description": "Locs.get_PluginButton_OpenUi"
   },
   "InstallerOpenPluginSettings": {
@@ -1436,7 +1792,7 @@
     "description": "Locs.get_PluginButtonToolTip_AutomaticReloading"
   },
   "InstallerNotifyForErrors": {
-    "message": "Show Dalamud notifications when this plugin is creating errors",
+    "message": "Dalamud-Benachrichtigungen anzeigen, wenn dieses Plugin Fehler erstellt",
     "description": "Locs.get_PluginButtonToolTip_NotifyForErrors"
   },
   "InstallerDeletePlugin ": {
@@ -1480,12 +1836,24 @@
     "description": "Locs.get_PluginButtonToolTip_NeedsToBeInSingleProfile"
   },
   "InstallerButtonSafeModeTooltip": {
-    "message": "Cannot enable plugins in safe mode.",
+    "message": "Plugins können im sicheren Modus nicht aktiviert werden.",
     "description": "Locs.get_PluginButtonToolTip_SafeMode"
   },
   "InstallerSingleProfileDisabled": {
     "message": "Die Sammlung '{0}', die dieses Plugin enthält, ist deaktiviert.\nBitte aktiviere sie im Sammlungs-Manager, um das Plugin einzeln umzuschalten.",
     "description": "Locs.PluginButtonToolTip_SingleProfileDisabled"
+  },
+  "InstallerSingleProfileDoesNotWantActive": {
+    "message": "Die Sammlung \"{0}\", die dieses Plugin enthält, ist aktiv, wird aber nicht für diesen Charakter aktiviert.\nBitte ändere die Einstellungen der Sammlung oder entferne das Plugin aus dieser Sammlung, um das Plugin einzeln umzuschalten.",
+    "description": "Locs.PluginButtonToolTip_SingleProfileDoesNotWantActive"
+  },
+  "InstallerFavoriteTooltip": {
+    "message": "Dieses Plugin ist in deinen Favoriten.",
+    "description": "Locs.get_PluginIconToolTip_FavoriteIconTooltip"
+  },
+  "InstallerPinnedTooltip": {
+    "message": "Dieses Plugin ist oben angeheftet.",
+    "description": "Locs.get_PluginIconToolTip_PinnedIconTooltip"
   },
   "NotificationsPluginInstalledTitle": {
     "message": "Plugin installiert!",
@@ -1516,7 +1884,7 @@
     "description": "Locs.get_Notifications_UpdatesInstalledTitle"
   },
   "NotificationsUpdatesInstalled": {
-    "message": "Updates for {0} of your plugins were installed.\n\n{1}",
+    "message": "Updates für {0} Plugin(s) wurden installiert.\n\n{1}",
     "description": "Locs.Notifications_UpdatesInstalled"
   },
   "NotificationsPluginDisabledTitle": {
@@ -1680,7 +2048,7 @@
     "description": "Locs.get_FeedbackModal_ContactInformationRequired"
   },
   "ContactInformationDiscordButton": {
-    "message": "Join XIVLauncher & Dalamud Discord",
+    "message": "XIVLauncher & Dalamud Discord beitreten",
     "description": "Locs.get_FeedbackModal_ContactInformationDiscordButton"
   },
   "ContactInformationDiscordUrl": {
@@ -1712,27 +2080,27 @@
     "description": "Locs.get_TestingWarningModal_Title"
   },
   "InstallerTestingWarningDowngradeBody": {
-    "message": "Take care! If you opt out of testing for a plugin, you will remain on the testing version until it is deleted and reinstalled, or the non-testing version of the plugin is updated.\nKeep in mind that you may lose the settings for this plugin if you downgrade manually.",
+    "message": "Sei vorsichtig! Wenn du die Testphase eines Plugins deaktivierst, bleibt die Testversion so lange installiert, bis das Plugin gelöscht und neu installiert wird, oder die Nicht-Testversion des Plugins aktualisiert wird.\nDenk daran, dass du die Einstellungen für dieses Plugin verlieren könntest, wenn du manuell downgradest.",
     "description": "Locs.get_TestingWarningModal_DowngradeBody"
   },
   "InstallerDeletePluginConfigWarning": {
-    "message": "Warning###InstallerDeletePluginConfigWarning",
+    "message": "Warnung###InstallerDeletePluginConfigWarning",
     "description": "Locs.get_DeletePluginConfigWarningModal_Title"
   },
   "InstallerDeletePluginConfigWarningExplainTesting": {
-    "message": "Do not select this option if you are only trying to disable testing!",
+    "message": "Wähle diese Option nicht aus, wenn du nur versuchen Tests zu deaktivieren!",
     "description": "Locs.DeletePluginConfigWarningModal_ExplainTesting"
   },
   "InstallerDeletePluginConfigWarningBody": {
-    "message": "Are you sure you want to delete all data and configuration for {0}?\nYou will lose all of your settings for this plugin.",
+    "message": "Bist du sicher, dass du alle Daten und Konfigurationen für {0} löschen möchtest?\nDu wirst alle Einstellungen für dieses Plugin verlieren.",
     "description": "Locs.DeletePluginConfigWarningModal_Body"
   },
   "InstallerDeletePluginConfigWarningYes": {
-    "message": "Yes",
+    "message": "Ja",
     "description": "Locs.get_DeletePluginConfirmWarningModal_Yes"
   },
   "InstallerDeletePluginConfigWarningNo": {
-    "message": "No",
+    "message": "Nein",
     "description": "Locs.get_DeletePluginConfirmWarningModal_No"
   },
   "DalamudPluginUpdates": {
@@ -1744,183 +2112,235 @@
     "description": "Locs.get_ErrorModalButton_Ok"
   },
   "SafeModeDisclaimer": {
-    "message": "You enabled safe mode, no plugins will be loaded.\nYou may delete plugins from the \"Installed plugins\" tab.\nSimply restart your game to disable safe mode.",
+    "message": "Du hast den sicheren Modus aktiviert. Es werden keine Plugins geladen.\nDu kannst Plugins unter \"Installierte Plugins\" löschen.\nStarte einfach das Spiel neu, um den sicheren Modus zu deaktivieren.",
     "description": "Locs.get_SafeModeDisclaimer"
   },
   "InstallerProfilesCouldNotAdd": {
-    "message": "Couldn't add plugin to this collection.",
+    "message": "Konnte kein Plugin zu dieser Sammlung hinzufügen.",
     "description": "Locs.get_Profiles_CouldNotAdd"
   },
   "InstallerProfilesCouldNotRemove": {
-    "message": "Couldn't remove plugin from this collection.",
+    "message": "Konnte das Plugin nicht aus dieser Sammlung entfernen.",
     "description": "Locs.get_Profiles_CouldNotRemove"
   },
   "InstallerProfilesNone": {
-    "message": "No collections! Go add some in \"Plugin Collections\"!",
+    "message": "Keine Sammlungen! Füge welche unter \"Plugin-Sammlungen\" hinzu!",
     "description": "Locs.get_Profiles_None"
   },
   "InstallerProfilesRemoveFromAll": {
-    "message": "Remove from all collections",
+    "message": "Aus allen Sammlungen entfernen",
     "description": "Locs.get_Profiles_RemoveFromAll"
   },
   "VerifiedCheckmarkVerifiedTooltip": {
-    "message": "This plugin has been reviewed by the Dalamud team.\nIt follows our technical and safety criteria, and adheres to our guidelines.",
+    "message": "Dieses Plugin wurde vom Dalamud-Team überprüft.\nEs erfüllt unsere technischen und sicherheitsrelevanten Kriterien und entspricht unseren Richtlinien.",
     "description": "Locs.get_VerifiedCheckmark_VerifiedTooltip"
   },
   "VerifiedCheckmarkUnverifiedTooltip": {
-    "message": "This plugin has not been reviewed by the Dalamud team.\nWe cannot take any responsibility for custom plugins and repositories.\nPlease make absolutely sure that you only install plugins from developers you trust.\n\nYou will not receive support for plugins installed from custom repositories on the XIVLauncher & Dalamud server.",
+    "message": "Dieses Plugin wurde vom Dalamud-Team nicht überprüft.\nWir können keine Verantwortung für Drittanbieter-Plugins und Repositories übernehmen.\nBitte stelle sicher, dass du nur Plugins von Entwicklern installierst, denen du vertraust.\n\nDu wirst keine Unterstützung auf dem XIVLauncher & Dalamud Discord-Server für Plugins erhalten, die von Drittanbieter-Quellen installiert wurden.",
     "description": "Locs.get_VerifiedCheckmark_UnverifiedTooltip"
   },
+  "ProfileManagerNoCharactersAdded": {
+    "message": "Diese Sammlung wird für keine Charaktere aktiv sein, bis du welche mit dem Button unten hinzufügst.",
+    "description": "ProfileManagerWidget.DrawEdit"
+  },
+  "ProfileManagerRemoveCharacter": {
+    "message": "Charakter entfernen",
+    "description": "ProfileManagerWidget.DrawEdit"
+  },
+  "ProfileManagerCharacterNotLoaded": {
+    "message": "Du musst eingeloggt sein, um deinen aktuellen Charakter hinzuzufügen.",
+    "description": "ProfileManagerWidget.DrawEdit"
+  },
   "ProfileManagerStartupBehavior": {
-    "message": "Startup behavior",
+    "message": "Start-Verhalten",
     "description": "Locs.get_StartupBehavior"
   },
+  "ProfileManagerEnableForCharacters": {
+    "message": "Nur für bestimmte Charaktere aktivieren",
+    "description": "Locs.get_EnableForSpecificCharacters"
+  },
   "ProfileManagerEnableDisableHint": {
-    "message": "Enable/Disable this collection",
+    "message": "Diese Sammlung aktivieren/deaktivieren",
     "description": "Locs.get_TooltipEnableDisable"
   },
   "ProfileManagerInstall": {
-    "message": "Install this plugin",
+    "message": "Dieses Plugin installieren",
     "description": "Locs.get_InstallPlugin"
   },
   "ProfileManagerRemoveFromProfile": {
-    "message": "Remove plugin from this collection",
+    "message": "Plugin aus dieser Sammlung entfernen",
     "description": "Locs.get_RemovePlugin"
   },
   "ProfileManagerAddPlugin": {
-    "message": "Add a plugin!",
+    "message": "Plugin hinzufügen!",
     "description": "Locs.get_AddPlugin"
   },
   "ProfileManagerNoPluginsInProfile": {
-    "message": "Collection has no plugins!",
+    "message": "Sammlung hat keine Plugins!",
     "description": "Locs.get_NoPluginsInProfile"
   },
   "ProfileManagerDeleteProfile": {
-    "message": "Delete this collection",
+    "message": "Diese Sammlung löschen",
     "description": "Locs.get_DeleteProfileHint"
   },
   "ProfileManagerCopyToClipboard": {
-    "message": "Copy collection to clipboard for sharing",
+    "message": "Sammlung zum Teilen in die Zwischenablage kopieren",
     "description": "Locs.get_CopyToClipboardHint"
   },
   "ProfileManagerCopyToClipboardHint": {
-    "message": "Copied to clipboard!",
+    "message": "In Zwischenablage kopiert!",
     "description": "Locs.get_CopyToClipboardNotification"
   },
   "ProfileManagerBackToOverview": {
-    "message": "Back to overview",
+    "message": "Zurück zur Übersicht",
     "description": "Locs.get_BackToOverview"
   },
   "ProfileManagerAddProfileHint": {
-    "message": "No collections! Add one!",
+    "message": "Keine Sammlungen! Füge eine hinzu!",
     "description": "Locs.get_AddProfileHint"
   },
   "ProfileManagerCloneProfile": {
-    "message": "Clone this collection",
+    "message": "Diese Sammlung klonen",
     "description": "Locs.get_CloneProfileHint"
   },
   "ProfileManagerEditProfile": {
-    "message": "Edit this collection",
+    "message": "Diese Sammlung bearbeiten",
     "description": "Locs.get_EditProfileHint"
   },
   "ProfileManagerImportProfile": {
-    "message": "Import a shared collection from your clipboard",
+    "message": "Eine geteilte Sammlung aus der Zwischenablage importieren",
     "description": "Locs.get_ImportProfileHint"
   },
   "ProfileManagerTutorialHint": {
-    "message": "Learn more about collections",
+    "message": "Mehr über Sammlungen erfahren",
     "description": "Locs.get_TutorialHint"
   },
   "ProfileManagerAddProfile": {
-    "message": "Add a new collection",
+    "message": "Neue Sammlung hinzufügen",
     "description": "Locs.get_AddProfile"
   },
   "ProfileManagerNotificationImportSuccess": {
-    "message": "Collection successfully imported!",
+    "message": "Sammlung erfolgreich importiert!",
     "description": "Locs.get_NotificationImportSuccess"
   },
   "ProfileManagerNotificationImportError": {
-    "message": "Could not import collection.",
+    "message": "Sammlung konnte nicht importiert werden.",
     "description": "Locs.get_NotificationImportError"
   },
   "ProfileManagerCouldNotRemove": {
-    "message": "Could not remove plugin.",
+    "message": "Plugin konnte nicht entfernt werden.",
     "description": "Locs.get_ErrorCouldNotRemove"
   },
   "ProfileManagerCouldNotChangeState": {
-    "message": "Could not change plugin state.",
+    "message": "Plugin-Status konnte nicht geändert werden.",
     "description": "Locs.get_ErrorCouldNotChangeState"
   },
   "ProfileManagerTutorial": {
-    "message": "About Collections",
+    "message": "Über Sammlungen",
     "description": "Locs.get_TutorialTitle"
   },
   "ProfileManagerTutorialParagraphOne": {
-    "message": "Collections are shareable lists of plugins that can be enabled or disabled in the plugin installer or via chat commands.\nWhen a plugin is part of a collection, it will be enabled if the collection is enabled. If a plugin is part of multiple collections, it will be enabled if one or more collections it is a part of are enabled.",
+    "message": "Sammlungen sind teilbare Listen von Plugins, die im Plugin-Installer oder über Chat-Befehle aktiviert oder deaktiviert werden können.\nWenn ein Plugin Teil einer Sammlung ist, wird es aktiviert, wenn die Sammlung aktiviert ist. Wenn ein Plugin Teil mehrerer Sammlungen ist, wird es aktiviert, wenn eine oder mehrere Sammlungen aktiviert sind.",
     "description": "Locs.get_TutorialParagraphOne"
   },
   "ProfileManagerTutorialParagraphTwo": {
-    "message": "You can add plugins to collections by clicking the plus button when editing a collection on this screen, or by using the button with the toolbox icon on the \"Installed Plugins\" screen.",
+    "message": "Du kannst Plugins zu Sammlungen hinzufügen, indem du auf die Plus-Schaltfläche klickst, wenn du eine Sammlung in diesem Fenster bearbeitest, oder unter \"Installierte Plugins\" auf den Button mit dem Werkzeugkasten-Symbol klickst.",
     "description": "Locs.get_TutorialParagraphTwo"
   },
   "ProfileManagerTutorialParagraphThree": {
-    "message": "If a collection's \"Start on boot\" checkbox is ticked, the collection and the plugins within will be enabled every time the game starts up, even if it has been manually disabled in a prior session.",
+    "message": "Wenn das Kontrollkästchen \"Beim Start aktivieren\" einer Sammlung aktiviert ist, werden die Sammlung und die Plugins jedes Mal aktiviert, wenn das Spiel gestartet wird, auch wenn es in einer vorherigen Sitzung manuell deaktiviert wurde.",
     "description": "Locs.get_TutorialParagraphThree"
   },
   "ProfileManagerTutorialParagraphFour": {
-    "message": "Individual plugins inside a collection also have a checkbox next to them. This indicates if a plugin is active within that collection - if the checkbox is not ticked, the plugin will not be enabled if that collection is active. Mind that it will still be enabled if the plugin is an active part of any other collection.",
+    "message": "Die einzelnen Plugins innerhalb einer Sammlung sind ebenfalls mit einem Kontrollkästchen versehen. Dies zeigt an, ob ein Plugin innerhalb dieser Sammlung aktiv ist - wenn das Kontrollkästchen nicht aktiviert ist, wird das Plugin nicht aktiviert, wenn diese Sammlung aktiv ist. Beachte, dass es immer noch aktiviert ist, wenn das Plugin ein aktiver Teil einer anderen Sammlung ist.",
     "description": "Locs.get_TutorialParagraphFour"
   },
+  "ProfileManagerTutorialParagraphFive": {
+    "message": "Wenn Du das Kontrollkästchen \"{0}\" anklickst, ist die Sammlung nur für bestimmte Charaktere aktiv. Du kannst Charaktere zur Liste hinzufügen, indem du auf die Plus-Schaltfläche klickst und einen Charakter auswählst, oder indem du auf den Button mit dem Personensymbol klickst, um deinen aktuellen Charakter hinzuzufügen. Dies ist nützlich, wenn verschiedene Sammlungen auf verschiedenen Charakteren aktiv sein sollen.",
+    "description": "Locs.get_TutorialParagraphFive"
+  },
   "ProfileManagerTutorialCommands": {
-    "message": "You can use the following commands in chat or in macros to manage active collections:",
+    "message": "Du kannst die folgenden Befehle im Chat oder in Makros verwenden, um aktive Sammlungen zu verwalten:",
     "description": "Locs.get_TutorialCommands"
   },
   "ProfileManagerTutorialCommandsEnable": {
-    "message": "{0} \"Collection Name\" - Enable a collection",
+    "message": "{0} \"Sammlungsname\" - Sammlung aktivieren",
     "description": "Locs.get_TutorialCommandsEnable"
   },
   "ProfileManagerTutorialCommandsDisable": {
-    "message": "{0} \"Collection Name\" - Disable a collection",
+    "message": "{0} \"Sammlungsname\" - Eine Sammlung deaktivieren",
     "description": "Locs.get_TutorialCommandsDisable"
   },
   "ProfileManagerTutorialCommandsToggle": {
-    "message": "{0} \"Collection Name\" - Toggle a collection's state",
+    "message": "{0} \"Sammlungsname\" - Schalte den Status einer Sammlung ein",
     "description": "Locs.get_TutorialCommandsToggle"
   },
   "ProfileManagerTutorialCommandsEnd": {
-    "message": "If you run multiple of these commands, they will be executed in order.",
+    "message": "Wenn du mehrere dieser Befehle ausführen, werden diese in der Reihenfolge ausgeführt.",
     "description": "Locs.get_TutorialCommandsEnd"
   },
   "ProfileManagerChoice1": {
-    "message": "Plugin collections are a new feature that allow you to group plugins into collections which can be toggled and shared.",
+    "message": "Plugin-Sammlungen sind eine neue Funktion, mit der Plugins in Sammlungen gruppiert, umgeschaltet und geteilt werden können.",
     "description": "Locs.get_Choice1"
   },
   "ProfileManagerChoice2": {
-    "message": "They are experimental and may still contain bugs. Do you want to enable them now?",
+    "message": "Sie sind experimentell und können immer noch Fehler enthalten. Möchtest du sie jetzt aktivieren?",
     "description": "Locs.get_Choice2"
   },
   "ProfileManagerChoiceConfirmation": {
-    "message": "Yes, enable Plugin Collections",
+    "message": "Ja, Plugin-Sammlungen aktivieren",
     "description": "Locs.get_ChoiceConfirmation"
   },
+  "ProfileManagerPickerInOneCollection": {
+    "message": "(in 1 anderer Sammlung)",
+    "description": "Locs.get_InOneCollection"
+  },
   "ProfileManagerNotInstalled": {
-    "message": "{0} (Not Installed)",
+    "message": "{0} (nicht installiert)",
     "description": "Locs.NotInstalled"
   },
+  "ProfileManagerPickerInNCollections": {
+    "message": "(in {0} anderen Sammlungen)",
+    "description": "Locs.InNCollections"
+  },
   "ProfileManagerRememberState": {
-    "message": "Remember state",
+    "message": "Einstellungen merken",
     "description": "Locs.PolicyToLocalisedName"
   },
   "ProfileManagerAlwaysEnableAtBoot": {
-    "message": "Always enable at boot",
+    "message": "Beim Starten immer aktivieren",
     "description": "Locs.PolicyToLocalisedName"
   },
   "ProfileManagerAlwaysDisableAtBoot": {
-    "message": "Always disable at boot",
+    "message": "Beim Starten immer deaktivieren",
     "description": "Locs.PolicyToLocalisedName"
   },
+  "ErrorDisplayDetails": {
+    "message": "Fehlerdetails:",
+    "description": "DalamudComponents.DrawErrorDisplay"
+  },
+  "ErrorDisplayCopy": {
+    "message": "Kopieren",
+    "description": "DalamudComponents.DrawErrorDisplay"
+  },
+  "DalamudSaveButton": {
+    "message": "Speichern",
+    "description": "DalamudComponents.DrawFloatingSaveDiscardButtons"
+  },
+  "DalamudCloseWithoutSaving": {
+    "message": "Schließen ohne Speichern",
+    "description": "DalamudComponents.DrawFloatingSaveDiscardButtons"
+  },
+  "DalamudSave": {
+    "message": "Speichern",
+    "description": "DalamudComponents.DrawFloatingSaveDiscardButtons"
+  },
+  "DalamudSaveAndClose": {
+    "message": "Speichern und schließen",
+    "description": "DalamudComponents.DrawFloatingSaveDiscardButtons"
+  },
   "ProfileManagerSearchHint": {
-    "message": "Search...",
+    "message": "Suchen...",
     "description": "Locs.get_SearchHint"
   },
   "NotificationConstants.DefaultInitiator": {
@@ -1928,27 +2348,35 @@
     "description": "NotificationConstants.get_DefaultInitiator"
   },
   "NotificationConstants.UnloadedInitiatorNameFormat": {
-    "message": "{0} (unloaded)",
+    "message": "{0} (entladen)",
     "description": "NotificationConstants.get_UnloadedInitiatorNameFormat"
   },
   "NotificationConstants.Title.Success": {
-    "message": "Success",
+    "message": "Erfolg",
     "description": "NotificationConstants.ToTitle"
   },
   "NotificationConstants.Title.Warning": {
-    "message": "Warning",
+    "message": "Warnung",
     "description": "NotificationConstants.ToTitle"
   },
   "NotificationConstants.Title.Error": {
-    "message": "Error",
+    "message": "Fehler",
     "description": "NotificationConstants.ToTitle"
   },
   "NotificationConstants.Title.Info": {
     "message": "Info",
     "description": "NotificationConstants.ToTitle"
   },
+  "NotificationPositionChooser.InstructionsGamepad": {
+    "message": "Ziehe die Maus oder nutze den linken Stick, um Benachrichtigungen zu verschieben.\nLinksklick oder A/Kreuz drücken, um die Position auszuwählen.\nRechtsklick oder B/Kreis drücken, um abzubrechen.",
+    "description": "<>c.<.cctor>b__2_0"
+  },
+  "NotificationPositionChooser.InstructionMouse": {
+    "message": "Ziehe die Benachrichtigungen an die Stelle, an der sie erscheinen sollen.\nLinksklick, um die Position auszuwählen.\nRechtsklick, um ohne Änderungen zu schließen.",
+    "description": "<>c.<.cctor>b__2_1"
+  },
   "DalamudWelcome": {
-    "message": "Dalamud {0} loaded.",
+    "message": "Dalamud {0} geladen.",
     "description": "ChatHandlers.PrintWelcomeMessage"
   },
   "PluginsWelcome": {
@@ -1960,19 +2388,43 @@
     "description": "ChatHandlers.PrintWelcomeMessage"
   },
   "DalamudUpdated": {
-    "message": "Dalamud has been updated successfully!",
+    "message": "Dalamud wurde erfolgreich aktualisiert!",
     "description": "ChatHandlers.PrintWelcomeMessage"
   },
   "DalamudClickToViewChangelogs": {
-    "message": " Click here to view the changelog.",
+    "message": "Hier klicken, um das Changelog zu sehen",
     "description": "ChatHandlers.PrintWelcomeMessage"
+  },
+  "DeveloperModeEnabledWarning": {
+    "message": "Entwicklermodus ist aktiviert.",
+    "description": "ChatHandlers.PrintWelcomeMessage"
+  },
+  "DeveloperModeMoreInfoLink": {
+    "message": "Mehr erfahren",
+    "description": "ChatHandlers.PrintWelcomeMessage"
+  },
+  "LoadingPluginsForCharacter": {
+    "message": "Lade Plugins für diesen Charakter...",
+    "description": "LobbyProfileHandler.get_LocDalamudLoadingPluginsForCharacter"
   },
   "SystemMenuPlugins": {
     "message": "Dalamud Plugins",
-    "description": "DalamudAtkTweaks..ctor"
+    "description": "SystemMenuIntegration.get_LocDalamudPlugins"
   },
   "SystemMenuSettings": {
     "message": "Dalamud-Einstellungen",
-    "description": "DalamudAtkTweaks..ctor"
+    "description": "SystemMenuIntegration.get_LocDalamudSettings"
+  },
+  "SystemMenuPluginsDescription": {
+    "message": "Öffnet den Dalamud Plugin Installer.",
+    "description": "SystemMenuIntegration.get_LocDalamudPluginsDescription"
+  },
+  "SystemMenuSettingsDescription": {
+    "message": "Öffnet die Dalamud-Einstellungen.",
+    "description": "SystemMenuIntegration.get_LocDalamudSettingsDescription"
+  },
+  "CommandHandlerMacroBlocked": {
+    "message": "Befehl {0} kann nicht in einem Makro ausgeführt werden.",
+    "description": "CommandManager.ProcessCommand"
   }
 }
