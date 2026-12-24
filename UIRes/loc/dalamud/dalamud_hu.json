@@ -100,15 +100,15 @@
     "description": "PluginManagementCommandHandler..ctor"
   },
   "PluginCommandsEnableTempHint": {
-    "message": "Enable a plugin temporarily. Will reset once the game is restarted or the plugin's state is changed in the installer. Usage: /xlenableplugintemp \"Plugin Name\"",
+    "message": "Bővítmény engedélyezése átmenetileg. Ezen beállítás mellett a bővítmény ismét letiltásra kerül a játék újraindításakor vagy amikor a bővítmény állapota megváltozik a telepítőben. Használat: /xlenableplugintemp \"bővítmény neve\"",
     "description": "PluginManagementCommandHandler..ctor"
   },
   "PluginCommandsDisableTempHint": {
-    "message": "Disable a plugin. Will reset once the game is restarted or the plugin's state is changed in the installer. Usage: /xldisableplugintemp \"Plugin Name\"",
+    "message": "Bővítmény letiltása átmenetileg. Ezen beállítás mellett a bővítmény ismét engedélyezésre kerül a játék újraindításakor vagy amikor a bővítmény állapota megváltozik a telepítőben. Használat: /xldisableplugintemp \"bővítmény neve\"",
     "description": "PluginManagementCommandHandler..ctor"
   },
   "PluginCommandsToggleTempHint": {
-    "message": "Toggle a plugin. Will reset once the game is restarted or the plugin's state is changed in the installer. Usage: /xltoggleplugintemp \"Plugin Name\"",
+    "message": "Bővítmény ki-/bekapcsolása átmenetileg. Ezen beállítás mellett a bővítmény visszaáll a korábbi állapotába a játék újraindításakor vagy amikor a bővítmény állapota megváltozik a telepítőben. Használat: /xltoggleplugintemp \"bővítmény neve\"",
     "description": "PluginManagementCommandHandler..ctor"
   },
   "ProfileCommandsDisabling": {

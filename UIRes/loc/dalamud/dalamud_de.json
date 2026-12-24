@@ -1056,7 +1056,7 @@
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsPluginTestHint": {
-    "message": "Erhalte Testversionen für ausgewählte Plugins.\nUm ein Plugin zu testen, musst du es mit der rechten Maustaste im \"{0}\" Tab des Plugin-Installers anklicken und \"{1} \" auswählen.",
+    "message": "Erhalte Testversionen für ausgewählte Plugins.\nUm ein Plugin zu testen, musst du es mit der rechten Maustaste im \"Installierte Plugins\" Reiter des Plugin-Installers anklicken und \"Plugin-Testversionen erhalten\" auswählen.",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsPluginTestWarning": {
