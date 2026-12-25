@@ -1051,6 +1051,14 @@
     "message": "解鎖開發者專用設定。",
     "description": "SettingsTabExperimental..ctor"
   },
+  "DalamudSettingEnableImGuiAssertsAtStartup": {
+    "message": "啟動時始終啟用 ImGui 斷言",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableImGuiAssertsAtStartupHint": {
+    "message": "在每次遊戲啟動時將會啟用 ImGui 斷言。",
+    "description": "SettingsTabExperimental..ctor"
+  },
   "DalamudSettingsPluginTest": {
     "message": "獲取外掛程式測試版本",
     "description": "SettingsTabExperimental..ctor"
@@ -1105,14 +1113,6 @@
   },
   "DalamudSettingEnableImGuiAssertsHint": {
     "message": "If this setting is enabled, a window containing further details will be shown when an internal assertion in ImGui fails.\nWe recommend enabling this when developing plugins. This setting does not persist and will reset when the game restarts.\nUse the setting below to enable it at startup.",
-    "description": "SettingsTabExperimental..ctor"
-  },
-  "DalamudSettingEnableImGuiAssertsAtStartup": {
-    "message": "啟動時始終啟用 ImGui 斷言",
-    "description": "SettingsTabExperimental..ctor"
-  },
-  "DalamudSettingEnableImGuiAssertsAtStartupHint": {
-    "message": "在每次遊戲啟動時將會啟用 ImGui 斷言。",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsReShadeHandlingMode": {

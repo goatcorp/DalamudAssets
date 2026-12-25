@@ -484,7 +484,7 @@
     "description": "DalamudInterface.DrawInternalErrorWindow"
   },
   "DalamudBadgeArtist": {
-    "message": "Art by {0}",
+    "message": "Grafikus: {0}",
     "description": "DalamudInterface.DrawTitleScreenBadges"
   },
   "TSMDalamudPlugins": {
@@ -500,11 +500,11 @@
     "description": "<>c__DisplayClass30_0.<.ctor>b__0"
   },
   "DalamudGamepadModeNotifierTitle": {
-    "message": "Gamepad Mode On",
+    "message": "Vezérlős mód be",
     "description": "GamepadModeNotifier.Draw"
   },
   "DalamudGamepadModeNotifierText": {
-    "message": "Dalamud is sending gamepad inputs to plugin windows.\nPress {0}+{1} to deactivate or press {2} to toggle the plugin installer.\nHold {3} to select windows.",
+    "message": "A Dalamud a vezérlő gombnyomásait a bővítményablakoknak továbbítja.\n{0}+{1}: kikapcsolás. {2}: bővítménytelepítő megjelenítése/elrejtése.\nAblakok kiválasztásához tartsd lenyomva a(z) {3} gombot.",
     "description": "GamepadModeNotifier.Draw"
   },
   "ImGuiClipboardFunctionProviderClipboardInUse": {
@@ -588,7 +588,7 @@
     "description": "Locs.get_Category_IncompatiblePlugins"
   },
   "InstallerCategoryFavoritePlugins": {
-    "message": "Favorites",
+    "message": "Kedvencek",
     "description": "Locs.get_Category_FavoritePlugins"
   },
   "InstallerCategoryOther": {
@@ -688,7 +688,7 @@
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorWindowBgBlur": {
-    "message": "Background Blur strength",
+    "message": "Háttérelmosás erőssége",
     "description": "StyleEditorWindow.Draw"
   },
   "DalamudSettingBackgroundBlurHint": {
@@ -696,27 +696,27 @@
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorWindowBgBlurTint": {
-    "message": "Background Blur Tint",
+    "message": "Háttérelmosás színe",
     "description": "StyleEditorWindow.Draw"
   },
   "DalamudSettingBackgroundBlurTintHint": {
-    "message": "This will allow you to tint the background blur for inactive windows.",
+    "message": "A háttérelmosás átszínezése inaktív ablakok esetén.",
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorWindowBgBlurTintActive": {
-    "message": "Background Blur Tint (Active Window)",
+    "message": "Háttérelmosás színe (aktív ablak)",
     "description": "StyleEditorWindow.Draw"
   },
   "DalamudSettingBackgroundBlurTintActiveHint": {
-    "message": "This will allow you to tint the background blur for active windows.",
+    "message": "A háttérelmosás átszínezése aktív ablakok esetén.",
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorWindowBgBlurLuminosity": {
-    "message": "Background Blur Luminosity",
+    "message": "Háttérelmosás fényessége",
     "description": "StyleEditorWindow.Draw"
   },
   "DalamudSettingBackgroundBlurLuminosityHint": {
-    "message": "Luminosity target color (RGB) and luminosity blend strength (Alpha).\nReduces contrast of the blurred background by replacing the blurred image's lightness with the target colors' lightness (keeping the blurred background's hue and saturation).",
+    "message": "A fényesség célszíne (RGB-színmodellben) és keverési erőssége (alfa). Ezzel csökkenteni lehetséges az elmosott háttér kontrasztját az elmosott kép fényerejének a célszínére történő cseréjével (az elmosott háttér árnyalatának és telítettségének megőrzésével).",
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorCharacterAssignments": {
@@ -808,11 +808,11 @@
     "description": "DevPluginsSettingsEntry.AddDevPlugin"
   },
   "DalamudDevPluginLocationFileDoesNotExist": {
-    "message": "File does not exist.",
+    "message": "A megadott fájl nem létezik.",
     "description": "DevPluginsSettingsEntry.TryGetError"
   },
   "DalamudDevPluginLocationManifestDoesNotExist": {
-    "message": "Manifest does not exist.",
+    "message": "A kimutatás nem létezik.",
     "description": "DevPluginsSettingsEntry.TryGetError"
   },
   "DalamudSettingsLanguage": {
@@ -824,11 +824,11 @@
     "description": "LanguageChooserSettingsEntry.Draw"
   },
   "DalamudSettingsCustomRepo": {
-    "message": "Egyéni bővítmény-adattárak",
+    "message": "Egyéni bővítménytárolók",
     "description": "ThirdRepoSettingsEntry.Draw"
   },
   "DalamudSettingCustomRepoHint": {
-    "message": "Egyéni bővítmény-adattárak hozzáadása.",
+    "message": "Egyéni bővítménytárolók hozzáadása.",
     "description": "ThirdRepoSettingsEntry.Draw"
   },
   "DalamudSettingCustomRepoWarningReadThis": {
@@ -836,7 +836,7 @@
     "description": "ThirdRepoSettingsEntry.Draw"
   },
   "DalamudSettingCustomRepoWarning": {
-    "message": "Az egyéni bővítményekért és adattárakért nem vállalunk felelősséget.",
+    "message": "Az egyéni bővítményekért és tárolókért nem vállalunk felelősséget.",
     "description": "ThirdRepoSettingsEntry.Draw"
   },
   "DalamudSettingCustomRepoWarning5": {
@@ -864,7 +864,7 @@
     "description": "ThirdRepoSettingsEntry.Draw"
   },
   "DalamudThirdRepoExists": {
-    "message": "Ez az adattár már létezik.",
+    "message": "Ez a tároló már létezik.",
     "description": "ThirdRepoSettingsEntry.Draw"
   },
   "DalamudThirdRepoNotUrl": {
@@ -892,7 +892,7 @@
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateMainRepo": {
-    "message": "Fő adattáras bővítmények automatikus frissítése",
+    "message": "Főtárolós bővítmények automatikus frissítése",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateAll": {
@@ -900,7 +900,7 @@
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateAllWarning": {
-    "message": "Figyelmeztetés: Ezzel a beállítással az összes bővítmény automatikusan frissítésre kerül – még azok is, amelyek nem a fő adattárból származnak.\nEzeket a frissítéseket a Dalamud csapata nem ellenőrzi és káros kódot tartalmazhatnak.",
+    "message": "Figyelmeztetés: Ezzel a beállítással az összes bővítmény automatikusan frissítésre kerül – még azok is, amelyek nem a fő tárolóból származnak.\nEzeket a frissítéseket a Dalamud csapata nem ellenőrzi és káros kódot tartalmazhatnak.",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateDisabledPlugins": {
@@ -992,27 +992,27 @@
     "description": "SettingsTabBadge..ctor"
   },
   "DalamudSettingsBadgeCorner": {
-    "message": "Badge position",
+    "message": "Jelvény elhelyezkedése",
     "description": "SettingsTabBadge..ctor"
   },
   "DalamudSettingsBadgeCornerHint": {
-    "message": "The corner of the title screen your badges are shown from.",
+    "message": "A főcímképernyő azon sarka, amelyben a Dalamud-jelvények jelennek meg.",
     "description": "SettingsTabBadge..ctor"
   },
   "DalamudSettingsBadgeCornerTopRight": {
-    "message": "Top right",
+    "message": "Jobb felső sarok",
     "description": "<>c.<.ctor>b__10_4"
   },
   "DalamudSettingsBadgeCornerTopLeft": {
-    "message": "Top left",
+    "message": "Bal felső sarok",
     "description": "<>c.<.ctor>b__10_4"
   },
   "DalamudSettingsBadgeCornerBottomRight": {
-    "message": "Bottom right",
+    "message": "Jobb alsó sarok",
     "description": "<>c.<.ctor>b__10_4"
   },
   "DalamudSettingsBadgeCornerBottomLeft": {
-    "message": "Bottom left",
+    "message": "Bal alsó sarok",
     "description": "<>c.<.ctor>b__10_4"
   },
   "DalamudSettingsServerInfoBar": {
@@ -1051,6 +1051,14 @@
     "message": "Fejlesztőknek szánt beállítások kezelése.",
     "description": "SettingsTabExperimental..ctor"
   },
+  "DalamudSettingEnableImGuiAssertsAtStartup": {
+    "message": "ImGui-helyességek mutatásának engedélyezése indításkor",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableImGuiAssertsAtStartupHint": {
+    "message": "Az ImGui-helyességek mutatásának automatikus engedélyezése minden indításkor.",
+    "description": "SettingsTabExperimental..ctor"
+  },
   "DalamudSettingsPluginTest": {
     "message": "Kísérleti bővítményfrissítések fogadása",
     "description": "SettingsTabExperimental..ctor"
@@ -1072,31 +1080,31 @@
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeDescription": {
-    "message": "Developer mode adds various features to Dalamud that are useful to plugin developers. This includes, but is not limited to:",
+    "message": "Fejlesztői módban számos olyan funkcióhoz hozzá lehet férni, amelyek egy bővítményfejlesztőnek hasznosak lehetnek, többek között:",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeDevPlugins": {
-    "message": "Loading plugins from local paths",
+    "message": "Bővítmények betöltése a helyi számítógépről",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeTitleMenu": {
-    "message": "A developer menu entry on the title screen",
+    "message": "Fejlesztői menü elérése a főcímképernyőről",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeAsserts": {
-    "message": "A window showing failed ImGui asserts",
+    "message": "Az ImGui érvényesítési hibáinak megtekintése",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeMainThread": {
-    "message": "Checks that plugins call game APIs in safe ways",
+    "message": "A játék-API-k biztonságos használatának ellenőrzése",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeHooks": {
-    "message": "Verification of plugin hooks",
+    "message": "Bővítménycsatlakoztatások ellenőrzése",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeDescriptionEnd": {
-    "message": "These can sometimes cause plugins to behave differently. If you are encountering issues, please try again with developer mode disabled.",
+    "message": "Bizonyos bővítmények máshogy viselkedhetnek fejlesztői módban. Ha problémákat tapasztalsz, akkor próbáld meg kikapcsolni a fejlesztői módot.",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableImGuiAsserts": {
@@ -1105,14 +1113,6 @@
   },
   "DalamudSettingEnableImGuiAssertsHint": {
     "message": "Ha ez be van kapcsolva miközben az ImGui egy belső helyességi feltétele meghiúsul, akkor ilyenkor egy további részleteket tartalmazó ablak fog megjelenni.\nA funkció használata bővítményfejlesztés közben ajánlott. Ez a beállítás nem tartós és a játék újraindításakor automatikusan letiltásra kerül.\nAz alábbi beállítással indításkor is engedélyezhető.",
-    "description": "SettingsTabExperimental..ctor"
-  },
-  "DalamudSettingEnableImGuiAssertsAtStartup": {
-    "message": "ImGui-helyességek mutatásának engedélyezése indításkor",
-    "description": "SettingsTabExperimental..ctor"
-  },
-  "DalamudSettingEnableImGuiAssertsAtStartupHint": {
-    "message": "Az ImGui-helyességek mutatásának automatikus engedélyezése minden indításkor.",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsReShadeHandlingMode": {
@@ -1184,7 +1184,7 @@
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingsSystemMenuMsgHint": {
-    "message": "Add buttons for Dalamud plugins and settings to the system menu. You may have to restart the game for this setting to take effect.",
+    "message": "Dalamud-bővítmények és menük elérése a rendszermenüből. Lehetséges, hogy a beállítás érvénybe léptetéséhez újra kell indítani a játékot.",
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingsUpdateDisabledPluginsOnManualUpdate": {
@@ -1244,11 +1244,11 @@
     "description": "SettingsTabLook.CreateGamepadGroup"
   },
   "DalamudSettingGamepadAutoExit": {
-    "message": "Return gamepad control to the game when the last window closes",
+    "message": "Vezérlős irányítás visszaadása a játéknak az utolsó ablak bezárása után",
     "description": "SettingsTabLook.CreateGamepadGroup"
   },
   "DalamudSettingGamepadAutoExitHint": {
-    "message": "Automatically disable gamepad mode when closing the last open Dalamud/plugin window.",
+    "message": "Vezérlős mód automatikus kikapcsolása, miután az utolsó Dalamud-/bővítményablakot bezárják.",
     "description": "SettingsTabLook.CreateGamepadGroup"
   },
   "DalamudSettingsOpenStyleEditor": {
@@ -1412,7 +1412,7 @@
     "description": "Locs.get_Filter_Installed"
   },
   "InstallerFilterUnverified": {
-    "message": "Custom Repository",
+    "message": "Egyéni tároló",
     "description": "Locs.get_Filter_Unverified"
   },
   "InstallerFilterIncompatible": {
@@ -1496,7 +1496,7 @@
     "description": "Locs.get_TabBody_NoPluginsIncompatible"
   },
   "InstallerNoPluginsFavorite": {
-    "message": "You don't have any favorite plugins.\nYou can mark plugins as favorite in the plugin context menu.",
+    "message": "Még egy bővítményt sem jelöltél kedvencnek.\nEzt a bővítmények helyi menüjéből teheted meg.",
     "description": "Locs.get_TabBody_NoPluginsFavorite"
   },
   "InstallerNoMatching": {
@@ -1588,7 +1588,7 @@
     "description": "Locs.get_PluginTitleMod_BannedError"
   },
   "InstallerOrphanedError": {
-    "message": " (ismeretlen adattár)",
+    "message": " (ismeretlen tároló)",
     "description": "Locs.get_PluginTitleMod_OrphanedError"
   },
   "InstallerScheduledForDeletion": {
@@ -1628,31 +1628,31 @@
     "description": "Locs.get_PluginContext_DeletePluginConfigReload"
   },
   "InstallerAddFavorite": {
-    "message": "Add to favorites",
+    "message": "Hozzáadás a kedvencekhez",
     "description": "Locs.get_PluginContext_AddFavorite"
   },
   "InstallerRemoveFavorite": {
-    "message": "Remove from favorites",
+    "message": "Eltávolítás a kedvencek közül",
     "description": "Locs.get_PluginContext_RemoveFavorite"
   },
   "InstallerPinPlugin": {
-    "message": "Pin to top",
+    "message": "Kitűzés felülre",
     "description": "Locs.get_PluginContext_PinPlugin"
   },
   "InstallerUnpinPlugin": {
-    "message": "Unpin from top",
+    "message": "Kitűzés megszüntetése",
     "description": "Locs.get_PluginContext_UnpinPlugin"
   },
   "InstallerOpenConfigFile": {
-    "message": "Open config file",
+    "message": "Konfigurációs fájl megnyitása",
     "description": "Locs.get_PluginContext_OpenConfigFile"
   },
   "InstallerOpenConfigFolder": {
-    "message": "Open config folder",
+    "message": "Konfigurációs mappa megnyitása",
     "description": "Locs.get_PluginContext_OpenConfigFolder"
   },
   "InstallerOpenPluginFolder": {
-    "message": "Open plugin folder",
+    "message": "Bővítmény mappájának megnyitása",
     "description": "Locs.get_PluginContext_OpenPluginFolder"
   },
   "InstallerAuthorWithoutDownloadCount": {
@@ -1680,11 +1680,11 @@
     "description": "Locs.PluginBody_DevPluginPath"
   },
   "InstallerPlugin3rdPartyRepo": {
-    "message": "Forrás: egyéni bővítmény-adattár – {0}",
+    "message": "Forrás: egyéni bővítménytároló – {0}",
     "description": "Locs.PluginBody_Plugin3rdPartyRepo"
   },
   "InstallerPluginMainRepo": {
-    "message": "From the official plugin repository",
+    "message": "A hivatalos bővítménytárolóból származik",
     "description": "Locs.PluginBody_PluginMainRepo"
   },
   "InstallerOutdatedPluginBody ": {
@@ -1704,7 +1704,7 @@
     "description": "Locs.get_PluginBody_Outdated_CanNowUpdate"
   },
   "InstallerOrphanedPluginBody ": {
-    "message": "A bővítmény forráskódjának adattára már nem elérhető. Lehetséges, hogy újra kell telepítened az adattárból vagy újra hozzáadni azt.",
+    "message": "A bővítmény forráskódjának tárolója már nem elérhető. Lehetséges, hogy újra kell telepítened a tárolóból vagy újra hozzáadni azt.",
     "description": "Locs.get_PluginBody_Orphaned"
   },
   "InstallerNoServiceOfficialPluginBody": {
@@ -1712,11 +1712,11 @@
     "description": "Locs.get_PluginBody_NoServiceOfficial"
   },
   "InstallerNoServiceThirdPluginBody": {
-    "message": "Ezt a bővítményt már nem szolgálja az adattára. Lehetséges, hogy egy másik adattárban találsz újabb verziót.",
+    "message": "Ezt a bővítményt már nem szolgálja a tárolója. Lehetséges, hogy egy másik tárolóban találsz újabb verziót.",
     "description": "Locs.get_PluginBody_NoServiceThird"
   },
   "InstallerNoServiceThirdCrossUpdatePluginBody": {
-    "message": "Ezt a bővítményt már nem szolgálja az adattára, viszont van elérhető frissítés a hivatalos adattárból.",
+    "message": "Ezt a bővítményt már nem szolgálja a tárolója, viszont van elérhető frissítés a hivatalos tárolóból.",
     "description": "Locs.get_PluginBody_NoServiceThirdCrossUpdate"
   },
   "InstallerLoadFailedPluginBody ": {
@@ -1848,11 +1848,11 @@
     "description": "Locs.PluginButtonToolTip_SingleProfileDoesNotWantActive"
   },
   "InstallerFavoriteTooltip": {
-    "message": "This plugin is in your favorites.",
+    "message": "Hozzáadva a kedvencekhez.",
     "description": "Locs.get_PluginIconToolTip_FavoriteIconTooltip"
   },
   "InstallerPinnedTooltip": {
-    "message": "This plugin is pinned to the top.",
+    "message": "A többi bővítmény felett megjelenítve.",
     "description": "Locs.get_PluginIconToolTip_PinnedIconTooltip"
   },
   "NotificationsPluginInstalledTitle": {
@@ -2136,7 +2136,7 @@
     "description": "Locs.get_VerifiedCheckmark_VerifiedTooltip"
   },
   "VerifiedCheckmarkUnverifiedTooltip": {
-    "message": "Ezt a bővítményt a Dalamud csapata nem vizsgálta felül.\nAz egyéni bővítményekért és adattárakért nem vállalunk felelősséget.\nCsak és kizárólag megbízható fejlesztőktől származó bővítményeket telepíts!\n\nAz egyéni adattárakból származó bővítményekhez nem nyújtunk támogatást a „XIVLauncher & Dalamud” szerveren.",
+    "message": "Ezt a bővítményt a Dalamud csapata nem vizsgálta felül.\nAz egyéni bővítményekért és tárolókért nem vállalunk felelősséget.\nCsak és kizárólag megbízható fejlesztőktől származó bővítményeket telepíts!\n\nAz egyéni tárolókból származó bővítményekhez nem nyújtunk támogatást a „XIVLauncher & Dalamud” szerveren.",
     "description": "Locs.get_VerifiedCheckmark_UnverifiedTooltip"
   },
   "ProfileManagerNoCharactersAdded": {
@@ -2368,11 +2368,11 @@
     "description": "NotificationConstants.ToTitle"
   },
   "NotificationPositionChooser.InstructionsGamepad": {
-    "message": "Drag your mouse or use the Left Stick to move notifications.\nLeft-click or press A/Cross to select the position.\nRight-click or press B/Circle to cancel.",
+    "message": "Az értesítések áthelyezéséhez használd az egeret vagy a vezérlő bal karját.\nBal egérgomb / A / X: kiválasztás.\nJobb egérgomb / B / O: mégse.",
     "description": "<>c.<.cctor>b__2_0"
   },
   "NotificationPositionChooser.InstructionMouse": {
-    "message": "Drag to move the notifications to where you would like them to appear.\nLeft-click to select the position.\nRight-click to close without making changes.",
+    "message": "Fogd és vidd az értesítéseket a kívánt helyre.\nBal egérgomb: kiválasztás.\nJobb egérgomb: módosítások elvetése és bezárás.",
     "description": "<>c.<.cctor>b__2_1"
   },
   "DalamudWelcome": {
@@ -2392,15 +2392,15 @@
     "description": "ChatHandlers.PrintWelcomeMessage"
   },
   "DalamudClickToViewChangelogs": {
-    "message": "Click here to view the changelog",
+    "message": "A változásnapló megtekintéséhez kattints ide",
     "description": "ChatHandlers.PrintWelcomeMessage"
   },
   "DeveloperModeEnabledWarning": {
-    "message": "Developer Mode is enabled.",
+    "message": "A fejlesztői mód be van kapcsolva.",
     "description": "ChatHandlers.PrintWelcomeMessage"
   },
   "DeveloperModeMoreInfoLink": {
-    "message": "Learn more here",
+    "message": "További információ",
     "description": "ChatHandlers.PrintWelcomeMessage"
   },
   "LoadingPluginsForCharacter": {
@@ -2416,15 +2416,15 @@
     "description": "SystemMenuIntegration.get_LocDalamudSettings"
   },
   "SystemMenuPluginsDescription": {
-    "message": "Opens the Dalamud Plugin Installer.",
+    "message": "A Dalamud-bővítménytelepítő megnyitása.",
     "description": "SystemMenuIntegration.get_LocDalamudPluginsDescription"
   },
   "SystemMenuSettingsDescription": {
-    "message": "Opens the Dalamud Settings.",
+    "message": "A Dalamud-beállítások megnyitása.",
     "description": "SystemMenuIntegration.get_LocDalamudSettingsDescription"
   },
   "CommandHandlerMacroBlocked": {
-    "message": "Command {0} cannot be run in a macro.",
+    "message": "A(z) {0} parancsot nem lehet makró részeként futtatni.",
     "description": "CommandManager.ProcessCommand"
   }
 }

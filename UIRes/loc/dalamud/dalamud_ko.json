@@ -1051,6 +1051,14 @@
     "message": "개발자 전용 설정을 표시합니다.",
     "description": "SettingsTabExperimental..ctor"
   },
+  "DalamudSettingEnableImGuiAssertsAtStartup": {
+    "message": "시작 시 항상 ImGui 어설션 활성화",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableImGuiAssertsAtStartupHint": {
+    "message": "게임이 시작될 때마다 ImGui 어설션이 항상 활성화됩니다.",
+    "description": "SettingsTabExperimental..ctor"
+  },
   "DalamudSettingsPluginTest": {
     "message": "플러그인의 테스트 빌드 가져오기",
     "description": "SettingsTabExperimental..ctor"
@@ -1105,14 +1113,6 @@
   },
   "DalamudSettingEnableImGuiAssertsHint": {
     "message": "이 설정을 활성화하면 ImGui의 내부 어설션이 실패할 때 자세한 내용이 포함된 창이 표시됩니다.\n플러그인을 개발할 때 이 설정을 활성화하는 것이 좋습니다. 이 설정은 유지되지 않으며 게임을 다시 시작하면 초기화됩니다.\n게임을 시작할 때 활성화하려면 아래 설정을 사용하세요.",
-    "description": "SettingsTabExperimental..ctor"
-  },
-  "DalamudSettingEnableImGuiAssertsAtStartup": {
-    "message": "시작 시 항상 ImGui 어설션 활성화",
-    "description": "SettingsTabExperimental..ctor"
-  },
-  "DalamudSettingEnableImGuiAssertsAtStartupHint": {
-    "message": "게임이 시작될 때마다 ImGui 어설션이 항상 활성화됩니다.",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsReShadeHandlingMode": {

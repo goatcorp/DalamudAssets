@@ -216,7 +216,7 @@
     "description": "Locs.get_NotificationContentUpdatesSuccessfulMinimized"
   },
   "AutoUpdateUpdatesFailedContent": {
-    "message": "Einige Plugins konnten nicht aktualisiert werden. Bitte überprüfe den Plugin Installer für weitere Informationen.",
+    "message": "Einige Plugins konnten nicht aktualisiert werden. Bitte überprüfe den Plugin-Installer für weitere Informationen.",
     "description": "Locs.get_NotificationContentUpdatesFailed"
   },
   "AutoUpdateUpdatesFailedContentMinimized": {
@@ -376,7 +376,7 @@
     "description": "DalamudCommands..ctor"
   },
   "DalamudDevMenuHelp": {
-    "message": "Öffne das dev-Menü DEBUG",
+    "message": "Öffne das Entwickler-Menü",
     "description": "DalamudCommands..ctor"
   },
   "DalamudPluginStats": {
@@ -436,7 +436,7 @@
     "description": "DalamudCommands.OnBadWordsListCommand"
   },
   "DalamudUnmuted": {
-    "message": "\"{0}\" freigegeben.",
+    "message": "\"{0}\" nicht mehr stummgeschaltet.",
     "description": "DalamudCommands.OnBadWordsRemoveCommand"
   },
   "DalamudNoLastLink": {
@@ -804,7 +804,7 @@
     "description": "DevPluginsSettingsEntry.AddDevPlugin"
   },
   "DalamudDevPluginInvalid": {
-    "message": "Der eingegebene Wert ist kein gültiger Pfad zu einem potenziellen Entwickler-Plugin.\nMeintest du stattdessen, ihn als benutzerdefiniertes Plugin-Repository in die Felder unten eingeben?",
+    "message": "Der eingegebene Wert ist kein gültiger Pfad zu einem potenziellen Entwickler-Plugin.\nMeintest du stattdessen, ihn als Drittanbieter-Quelle in die Felder unten eingeben?",
     "description": "DevPluginsSettingsEntry.AddDevPlugin"
   },
   "DalamudDevPluginLocationFileDoesNotExist": {
@@ -828,7 +828,7 @@
     "description": "ThirdRepoSettingsEntry.Draw"
   },
   "DalamudSettingCustomRepoHint": {
-    "message": "Hier kannst du Drittanbieter-Quellen hinzufügen.",
+    "message": "Hier kannst du Drittanbieter-Quellen (Custom Repositories) hinzufügen.",
     "description": "ThirdRepoSettingsEntry.Draw"
   },
   "DalamudSettingCustomRepoWarningReadThis": {
@@ -836,7 +836,7 @@
     "description": "ThirdRepoSettingsEntry.Draw"
   },
   "DalamudSettingCustomRepoWarning": {
-    "message": "Wir können keine Verantwortung für Plugins von Custom Repositories übernehmen.",
+    "message": "Wir können keine Verantwortung für Plugins von Drittanbieter-Quellen übernehmen.",
     "description": "ThirdRepoSettingsEntry.Draw"
   },
   "DalamudSettingCustomRepoWarning5": {
@@ -1051,6 +1051,14 @@
     "message": "Schaltet entwicklerspezifische Einstellungen frei.",
     "description": "SettingsTabExperimental..ctor"
   },
+  "DalamudSettingEnableImGuiAssertsAtStartup": {
+    "message": "ImGui-Assets beim Start immer aktivieren",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableImGuiAssertsAtStartupHint": {
+    "message": "Dies aktiviert ImGui-Asserts jedes Mal, wenn das Spiel startet.",
+    "description": "SettingsTabExperimental..ctor"
+  },
   "DalamudSettingsPluginTest": {
     "message": "Plugin-Testversionen erhalten",
     "description": "SettingsTabExperimental..ctor"
@@ -1104,15 +1112,7 @@
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableImGuiAssertsHint": {
-    "message": "Wenn diese Einstellung aktiviert ist, wird ein Fenster mit weiteren Details angezeigt, wenn eine internes Assert in ImGui fehlschlägt.\nWir empfehlen dies bei der Entwicklung von Plugins zu aktivieren. Diese Einstellung bleibt nicht bestehen und wird beim Neustart des Spiels zurückgesetzt.\nVerwende die unten stehende Einstellung, um sie beim Start zu aktivieren.",
-    "description": "SettingsTabExperimental..ctor"
-  },
-  "DalamudSettingEnableImGuiAssertsAtStartup": {
-    "message": "ImGui-Assets beim Start immer aktivieren",
-    "description": "SettingsTabExperimental..ctor"
-  },
-  "DalamudSettingEnableImGuiAssertsAtStartupHint": {
-    "message": "Dies aktiviert ImGui-Asserts jedes Mal, wenn das Spiel startet.",
+    "message": "Wenn diese Einstellung aktiviert ist, wird ein Fenster mit weiteren Details angezeigt, wenn ein internes ImGui-Assert fehlschlägt.\nWir empfehlen dies bei der Entwicklung von Plugins zu aktivieren. Diese Einstellung bleibt nicht bestehen und wird beim Neustart des Spiels zurückgesetzt.\nVerwende die unten stehende Einstellung, um sie beim Start zu aktivieren.",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsReShadeHandlingMode": {
@@ -1192,7 +1192,7 @@
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudUpdateDisabledPluginsOnManualUpdateHint": {
-    "message": "Deaktivierte Plugins beim manuellen Aktualisieren im Plugin Installer einschließen.",
+    "message": "Deaktivierte Plugins beim manuellen Aktualisieren im Plugin-Installer einschließen.",
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingDoMbCollect": {
@@ -2136,7 +2136,7 @@
     "description": "Locs.get_VerifiedCheckmark_VerifiedTooltip"
   },
   "VerifiedCheckmarkUnverifiedTooltip": {
-    "message": "Dieses Plugin wurde vom Dalamud-Team nicht überprüft.\nWir können keine Verantwortung für Drittanbieter-Plugins und Repositories übernehmen.\nBitte stelle sicher, dass du nur Plugins von Entwicklern installierst, denen du vertraust.\n\nDu wirst keine Unterstützung auf dem XIVLauncher & Dalamud Discord-Server für Plugins erhalten, die von Drittanbieter-Quellen installiert wurden.",
+    "message": "Dieses Plugin wurde vom Dalamud-Team nicht überprüft.\nWir können keine Verantwortung für Drittanbieter-Quellen und deren Plugins übernehmen.\nBitte stelle sicher, dass du nur Plugins von Entwicklern installierst, denen du vertraust.\n\nDu wirst keine Unterstützung auf dem XIVLauncher & Dalamud Discord-Server für Plugins erhalten, die von Drittanbieter-Quellen installiert wurden.",
     "description": "Locs.get_VerifiedCheckmark_UnverifiedTooltip"
   },
   "ProfileManagerNoCharactersAdded": {
@@ -2416,7 +2416,7 @@
     "description": "SystemMenuIntegration.get_LocDalamudSettings"
   },
   "SystemMenuPluginsDescription": {
-    "message": "Öffnet den Dalamud Plugin Installer.",
+    "message": "Öffnet den Dalamud Plugin-Installer.",
     "description": "SystemMenuIntegration.get_LocDalamudPluginsDescription"
   },
   "SystemMenuSettingsDescription": {
