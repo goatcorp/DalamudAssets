@@ -1051,6 +1051,14 @@
     "message": "解锁开发者专用设置。",
     "description": "SettingsTabExperimental..ctor"
   },
+  "DalamudSettingEnableImGuiAssertsAtStartup": {
+    "message": "启动时始终启用 ImGui 断言",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableImGuiAssertsAtStartupHint": {
+    "message": "将在每次游戏启动时启用 ImGui 断言。",
+    "description": "SettingsTabExperimental..ctor"
+  },
   "DalamudSettingsPluginTest": {
     "message": "获取插件测试版本",
     "description": "SettingsTabExperimental..ctor"
@@ -1105,14 +1113,6 @@
   },
   "DalamudSettingEnableImGuiAssertsHint": {
     "message": "启用此设置后，当 ImGui 内部断言失败时会弹出详细信息窗口。\n建议在开发插件时开启。该设置不会保存，重启游戏即恢复默认。\n如需启动时自动启用，请使用下方选项。",
-    "description": "SettingsTabExperimental..ctor"
-  },
-  "DalamudSettingEnableImGuiAssertsAtStartup": {
-    "message": "启动时始终启用 ImGui 断言",
-    "description": "SettingsTabExperimental..ctor"
-  },
-  "DalamudSettingEnableImGuiAssertsAtStartupHint": {
-    "message": "将在每次游戏启动时启用 ImGui 断言。",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsReShadeHandlingMode": {

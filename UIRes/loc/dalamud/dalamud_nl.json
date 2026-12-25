@@ -1051,6 +1051,14 @@
     "message": "Unlocks developer-specific settings.",
     "description": "SettingsTabExperimental..ctor"
   },
+  "DalamudSettingEnableImGuiAssertsAtStartup": {
+    "message": "Schakel ImGui altijd in bij het opstarten",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableImGuiAssertsAtStartupHint": {
+    "message": "Dit zal ImGui inschakelen elke keer dat het spel start.",
+    "description": "SettingsTabExperimental..ctor"
+  },
   "DalamudSettingsPluginTest": {
     "message": "Download plugin testing builds/versies",
     "description": "SettingsTabExperimental..ctor"
@@ -1105,14 +1113,6 @@
   },
   "DalamudSettingEnableImGuiAssertsHint": {
     "message": "Als deze instelling is ingeschakeld, wordt een venster met meer details weergegeven wanneer een interne assertie in ImGui mislukt.\nWe raden aan om dit in te schakelen als je plugins ontwikkelt. Deze instelling blijft niet bestaan en wordt gereset wanneer het spel opnieuw wordt opgestart.\nGebruik de onderstaande instelling om het in te schakelen bij het opstarten.",
-    "description": "SettingsTabExperimental..ctor"
-  },
-  "DalamudSettingEnableImGuiAssertsAtStartup": {
-    "message": "Schakel ImGui altijd in bij het opstarten",
-    "description": "SettingsTabExperimental..ctor"
-  },
-  "DalamudSettingEnableImGuiAssertsAtStartupHint": {
-    "message": "Dit zal ImGui inschakelen elke keer dat het spel start.",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsReShadeHandlingMode": {

@@ -1051,6 +1051,14 @@
     "message": "Déverrouiller les paramètres spécifiques aux développeurs.",
     "description": "SettingsTabExperimental..ctor"
   },
+  "DalamudSettingEnableImGuiAssertsAtStartup": {
+    "message": "Toujours activer les assertions ImGui au démarrage",
+    "description": "SettingsTabExperimental..ctor"
+  },
+  "DalamudSettingEnableImGuiAssertsAtStartupHint": {
+    "message": "Ceci activera les assertions ImGui à chaque démarrage du jeu.",
+    "description": "SettingsTabExperimental..ctor"
+  },
   "DalamudSettingsPluginTest": {
     "message": "Recevoir les versions de test de plugins",
     "description": "SettingsTabExperimental..ctor"
@@ -1105,14 +1113,6 @@
   },
   "DalamudSettingEnableImGuiAssertsHint": {
     "message": "Si ce paramètre est activé, une fenêtre contenant de plus amples détails sera montrée lorsqu'une assertion interne échoue dans ImGui.\nNous recommandons d'activer ceci pendant le développement d'un plugin. Ce paramètre n'est pas persistant et se réinitialisera au prochain démarrage du jeu.\nUtilisez le paramètre ci-dessous pour l'activer au démarrage.",
-    "description": "SettingsTabExperimental..ctor"
-  },
-  "DalamudSettingEnableImGuiAssertsAtStartup": {
-    "message": "Toujours activer les assertions ImGui au démarrage",
-    "description": "SettingsTabExperimental..ctor"
-  },
-  "DalamudSettingEnableImGuiAssertsAtStartupHint": {
-    "message": "Ceci activera les assertions ImGui à chaque démarrage du jeu.",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingsReShadeHandlingMode": {
