@@ -1383,6 +1383,18 @@
     "message": "When any of CJK IMEs is in use, the state of IME will be shown with the opacity specified here.",
     "description": "SettingsTabLook..ctor"
   },
+  "DalamudSettingsGameTooltips": {
+    "message": "Game Tooltips",
+    "description": "SettingsTabTooltips.get_Title"
+  },
+  "DalamudSettingGameTooltipsHint": {
+    "message": "Plugins can put additional information into your in-game tooltips.\nYou can reorder and disable these here.",
+    "description": "SettingsTabTooltips.Draw"
+  },
+  "DalamudSettingGameTooltipsNone": {
+    "message": "You have no plugins that use this feature.",
+    "description": "SettingsTabTooltips.Draw"
+  },
   "ChangelogNoText": {
     "message": "No changelog for this version.",
     "description": "PluginChangelogEntry..ctor"

@@ -1383,6 +1383,18 @@
     "message": "Kínai/japán/koreai írásbevivő használata mellett az állapotjelző az itt megadott átlátszatlansággal fog megjelenni.",
     "description": "SettingsTabLook..ctor"
   },
+  "DalamudSettingsGameTooltips": {
+    "message": "Játékbeli buboréksúgók",
+    "description": "SettingsTabTooltips.get_Title"
+  },
+  "DalamudSettingGameTooltipsHint": {
+    "message": "Olyan bővítmények, amelyek képesek további információval bővíteni a létező játékbeli buboréksúgókat.\nA megjelenési sorrend megváltoztatását és az engedélyezést/letiltást itt lehet elvégezni.",
+    "description": "SettingsTabTooltips.Draw"
+  },
+  "DalamudSettingGameTooltipsNone": {
+    "message": "Ezt a funkciót egy telepített bővítmény sem használja.",
+    "description": "SettingsTabTooltips.Draw"
+  },
   "ChangelogNoText": {
     "message": "Ehhez a verzióhoz nem tartozik változásnapló.",
     "description": "PluginChangelogEntry..ctor"

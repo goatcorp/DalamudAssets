@@ -1268,7 +1268,7 @@
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingsUseDarkMode": {
-    "message": "Windows im immersiven/dunklen Modus verwenden",
+    "message": "Immersiven/dunklen Modus von Windows verwenden",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingsUseDarkModeHint": {
@@ -1292,7 +1292,7 @@
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingToggleUiHideDuringCutscenesHint": {
-    "message": "Versteckt alle Plugin-Fenster, wenn eine Cutscene abgespielt wird.",
+    "message": "Versteckt alle Plugin-Fenster, wenn eine Videosequenz abgespielt wird.",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingToggleUiHideDuringGpose": {
@@ -1300,11 +1300,11 @@
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingToggleUiHideDuringGposeHint": {
-    "message": "Versteckt alle Plugin-Fenster, wenn der Gpose-Modus aktiv ist.",
+    "message": "Versteckt alle Plugin-Fenster, wenn der Gruppenfotomodus aktiv ist.",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingToggleFocusManagement": {
-    "message": "Escape nutzen, um Dalamud Fenster zu schließen",
+    "message": "Escape erlauben Dalamud Fenster zu schließen",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingToggleFocusManagementHint": {
@@ -1383,6 +1383,18 @@
     "message": "Wenn eines der CJK IMEs verwendet wird, wird der Zustand der IME mit der hier angegebenen Deckkraft angezeigt.",
     "description": "SettingsTabLook..ctor"
   },
+  "DalamudSettingsGameTooltips": {
+    "message": "Spiel-Tooltips",
+    "description": "SettingsTabTooltips.get_Title"
+  },
+  "DalamudSettingGameTooltipsHint": {
+    "message": "Plugins können zusätzliche Informationen in deine In-Game-Tooltips einfügen.\nDu kannst diese hier neu ordnen und deaktivieren.",
+    "description": "SettingsTabTooltips.Draw"
+  },
+  "DalamudSettingGameTooltipsNone": {
+    "message": "Du hast keine Plugins, die diese Funktion verwenden.",
+    "description": "SettingsTabTooltips.Draw"
+  },
   "ChangelogNoText": {
     "message": "Kein Changelog für diese Version.",
     "description": "PluginChangelogEntry..ctor"
@@ -1396,7 +1408,7 @@
     "description": "Locs.get_WindowTitleMod_Testing"
   },
   "InstallerHint": {
-    "message": "Dieses Fenster erlaubt es dir, Plugins zu installieren.\nSie werden von der Community entwickelt.",
+    "message": "Dieses Fenster erlaubt es dir Plugins zu installieren.\nSie werden von der Community entwickelt.",
     "description": "Locs.get_Header_Hint"
   },
   "InstallerSearch": {
@@ -1540,7 +1552,7 @@
     "description": "Locs.get_PluginTitleMod_Unloaded"
   },
   "InstallerHasUpdate": {
-    "message": " (hat Update)",
+    "message": " (Update verfügbar)",
     "description": "Locs.get_PluginTitleMod_HasUpdate"
   },
   "InstallerUpdated": {
