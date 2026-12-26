@@ -1383,6 +1383,18 @@
     "message": "Wanneer een van de CJK-IME's in gebruik is, wordt de status van IME weergegeven met de hier opgegeven dekking.",
     "description": "SettingsTabLook..ctor"
   },
+  "DalamudSettingsGameTooltips": {
+    "message": "Game Tooltips",
+    "description": "SettingsTabTooltips.get_Title"
+  },
+  "DalamudSettingGameTooltipsHint": {
+    "message": "Plugins can put additional information into your in-game tooltips.\nYou can reorder and disable these here.",
+    "description": "SettingsTabTooltips.Draw"
+  },
+  "DalamudSettingGameTooltipsNone": {
+    "message": "You have no plugins that use this feature.",
+    "description": "SettingsTabTooltips.Draw"
+  },
   "ChangelogNoText": {
     "message": "Geen wijzigingenoverzicht voor deze versie.",
     "description": "PluginChangelogEntry..ctor"

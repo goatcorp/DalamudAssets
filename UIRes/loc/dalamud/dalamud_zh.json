@@ -1383,6 +1383,18 @@
     "message": "当输入法正在使用时，输入法指示器将以这里指定的不透明度显示。",
     "description": "SettingsTabLook..ctor"
   },
+  "DalamudSettingsGameTooltips": {
+    "message": "Game Tooltips",
+    "description": "SettingsTabTooltips.get_Title"
+  },
+  "DalamudSettingGameTooltipsHint": {
+    "message": "Plugins can put additional information into your in-game tooltips.\nYou can reorder and disable these here.",
+    "description": "SettingsTabTooltips.Draw"
+  },
+  "DalamudSettingGameTooltipsNone": {
+    "message": "You have no plugins that use this feature.",
+    "description": "SettingsTabTooltips.Draw"
+  },
   "ChangelogNoText": {
     "message": "这个版本没有更新日志。",
     "description": "PluginChangelogEntry..ctor"

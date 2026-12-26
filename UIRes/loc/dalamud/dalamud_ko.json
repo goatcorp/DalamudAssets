@@ -28,11 +28,11 @@
     "description": "LoadingDialog.ThreadStart"
   },
   "LoadingDialogShowLatestLogs": {
-    "message": "진행 상황 보이기",
+    "message": "최근 로그 보기",
     "description": "LoadingDialog.ThreadStart"
   },
   "LoadingDialogHideLatestLogs": {
-    "message": "진행 상황 숨기기",
+    "message": "최근 로그 숨기기",
     "description": "LoadingDialog.ThreadStart"
   },
   "DateTimeSpanExtensions.RelativeFormatStringsLong": {
@@ -44,11 +44,11 @@
     "description": "DateTimeSpanExtensions.LocRelativePastShort"
   },
   "DalamudPluginUpdateSuccessful": {
-    "message": "    》 {0} v{1}로 업데이트했습니다.",
+    "message": "    》 {0}: v{1} 버전으로 업데이트했습니다.",
     "description": "Locs.DalamudPluginUpdateSuccessful"
   },
   "DalamudPluginUpdateFailed": {
-    "message": "    》 {0} v{1}로 업데이트하지 못했습니다({2}).",
+    "message": "    》 {0}: v{1} 버전으로 업데이트하지 못했습니다 ({2}).",
     "description": "Locs.DalamudPluginUpdateFailed"
   },
   "DalamudInstallerPluginChangelogHelp": {
@@ -100,15 +100,15 @@
     "description": "PluginManagementCommandHandler..ctor"
   },
   "PluginCommandsEnableTempHint": {
-    "message": "Enable a plugin temporarily. Will reset once the game is restarted or the plugin's state is changed in the installer. Usage: /xlenableplugintemp \"Plugin Name\"",
+    "message": "플러그인을 일시적으로 활성화합니다. 게임을 다시 시작하거나 인스톨러에서 플러그인 상태를 변경하면 초기화됩니다. 사용법: /xlenableplugintemp \"플러그인 이름\"",
     "description": "PluginManagementCommandHandler..ctor"
   },
   "PluginCommandsDisableTempHint": {
-    "message": "Disable a plugin. Will reset once the game is restarted or the plugin's state is changed in the installer. Usage: /xldisableplugintemp \"Plugin Name\"",
+    "message": "플러그인을 일시적으로 비활성화합니다. 게임을 다시 시작하거나 인스톨러에서 플러그인 상태를 변경하면 초기화됩니다. 사용법: /xldisableplugintemp \"플러그인 이름\"",
     "description": "PluginManagementCommandHandler..ctor"
   },
   "PluginCommandsToggleTempHint": {
-    "message": "Toggle a plugin. Will reset once the game is restarted or the plugin's state is changed in the installer. Usage: /xltoggleplugintemp \"Plugin Name\"",
+    "message": "플러그인을 일시적으로 켜거나 끕니다. 게임을 다시 시작하거나 인스톨러에서 플러그인 상태를 변경하면 초기화됩니다. 사용법: /xltoggleplugintemp \"플러그인 이름\"",
     "description": "PluginManagementCommandHandler..ctor"
   },
   "ProfileCommandsDisabling": {
@@ -120,7 +120,7 @@
     "description": "PluginManagementCommandHandler.HandleProfileOperation"
   },
   "PluginCommandsFailed": {
-    "message": "플러그인 “{0}”: 이전에 로드/언로드에 실패하여 계속할 수 없습니다.",
+    "message": "\"{0}\" 플러그인은 이전에 로드/언로드에 실패하여 계속할 수 없습니다.",
     "description": "PluginManagementCommandHandler.HandlePluginOperation"
   },
   "PluginCommandsAlreadyEnabled": {
@@ -132,11 +132,11 @@
     "description": "PluginManagementCommandHandler.HandlePluginOperation"
   },
   "PluginCommandsEnabling": {
-    "message": "플러그인 \"{0}\" 활성화 중...",
+    "message": "\"{0}\" 플러그인 활성화 중...",
     "description": "PluginManagementCommandHandler.HandlePluginOperation"
   },
   "PluginCommandsDisabling": {
-    "message": "플러그인 \"{0}\" 비활성화 중...",
+    "message": "\"{0}\" 플러그인 비활성화 중...",
     "description": "PluginManagementCommandHandler.HandlePluginOperation"
   },
   "ProfileCommandsNotFound": {
@@ -148,7 +148,7 @@
     "description": "PluginManagementCommandHandler.ValidatePluginName"
   },
   "PluginCommandsNotInDefaultProfile": {
-    "message": "플러그인 \"{0}\"은 단일 컬렉션에만 속해 있지 않아 개별적으로 전환할 수 없습니다. 대신 컬렉션을 관리하세요.",
+    "message": "\"{0}\" 플러그인은 단일 컬렉션에 속해 있지 않아 개별적으로 켜거나 끌 수 없습니다. 대신 컬렉션을 관리하세요.",
     "description": "PluginManagementCommandHandler.ValidatePluginName"
   },
   "ProfileCommandsApplyFailed": {
@@ -160,19 +160,19 @@
     "description": "<>c__DisplayClass21_0.<HandleProfileOperation>b__5"
   },
   "PluginCommandsEnableSuccess": {
-    "message": "플러그인 \"{0}\"을 활성화했습니다.",
+    "message": "\"{0}\" 플러그인을 활성화했습니다.",
     "description": "<>c__DisplayClass22_0.<HandlePluginOperation>b__4"
   },
   "PluginCommandsEnableFailed": {
-    "message": "플러그인 \"{0}\"을 활성화하지 못했습니다. 콘솔에서 오류를 확인하세요.",
+    "message": "\"{0}\" 플러그인을 활성화하지 못했습니다. 콘솔에서 오류를 확인하세요.",
     "description": "<>c__DisplayClass22_0.<HandlePluginOperation>b__4"
   },
   "PluginCommandsDisableSuccess": {
-    "message": "플러그인 \"{0}\"을 비활성화했습니다.",
+    "message": "\"{0}\" 플러그인을 비활성화했습니다.",
     "description": "<>c__DisplayClass22_0.<HandlePluginOperation>b__6"
   },
   "PluginCommandsDisableFailed": {
-    "message": "플러그인 \"{0}\"을 비활성화하지 못했습니다. 콘솔에서 오류를 확인하세요.",
+    "message": "\"{0}\" 플러그인을 비활성화하지 못했습니다. 콘솔에서 오류를 확인하세요.",
     "description": "<>c__DisplayClass22_0.<HandlePluginOperation>b__6"
   },
   "PluginProfilesNewProfile": {
@@ -180,7 +180,7 @@
     "description": "ProfileManager.AddNewProfile"
   },
   "DalamudInstallerHelp": {
-    "message": "플러그인 인스톨러를 엽니다.",
+    "message": "플러그인 인스톨러 열기",
     "description": "AutoUpdateManager.NotifyUpdatesAreAvailable"
   },
   "AutoUpdateOpenPluginInstaller": {
@@ -272,7 +272,7 @@
     "description": "UiBuilder.DrawErrorWindow"
   },
   "UiBuilderReloadSuccess": {
-    "message": "플러그인 '{0}'을 다시 로드했습니다.",
+    "message": "'{0}' 플러그인을 다시 로드했습니다.",
     "description": "<>c__DisplayClass143_0.<DrawErrorWindow>b__2"
   },
   "UiBuilderReloadSuccessTitle": {
@@ -280,7 +280,7 @@
     "description": "<>c__DisplayClass143_0.<DrawErrorWindow>b__2"
   },
   "UiBuilderReloadFailure": {
-    "message": "플러그인 '{0}'을 다시 로드할 수 없습니다.",
+    "message": "'{0}' 플러그인을 다시 로드하지 못했습니다.",
     "description": "<>c__DisplayClass143_0.<DrawErrorWindow>b__2"
   },
   "UiBuilderReloadFailureTitle": {
@@ -300,7 +300,7 @@
     "description": "WindowHost.DrawInternal"
   },
   "WindowSystemContextActionClickthroughHint": {
-    "message": "클릭 통과 상태인 창은 마우스 입력을 받지 않으며 이동하거나 크기를 조정할 수 없습니다. 아무 동작도 하지 않습니다.",
+    "message": "클릭 통과 상태인 창은 마우스 입력을 받지 않으며 이동하거나 크기를 조정할 수 없습니다. 마우스 조작에 전혀 반응하지 않습니다.",
     "description": "WindowHost.DrawInternal"
   },
   "WindowSystemContextActionTopMost": {
@@ -328,7 +328,7 @@
     "description": "WindowHost.DrawInternal"
   },
   "WindowSystemContextActionClickthroughDisclaimer": {
-    "message": "클릭 통과를 비활성화하려면 대시 세 개 버튼을 클릭해 이 메뉴를 다시 여세요.",
+    "message": "클릭 통과를 비활성화하려면 제목 표시줄의 줄 세 개(≡) 버튼을 클릭해 이 메뉴를 다시 여세요.",
     "description": "WindowHost.DrawInternal"
   },
   "WindowSystemContextActionPrintWindow": {
@@ -364,7 +364,7 @@
     "description": "DalamudCommands..ctor"
   },
   "DalamudUnmuteHelp": {
-    "message": "단어나 문장의 뮤트를 해제합니다. 사용법: /xlunmute <단어나 문장>",
+    "message": "단어나 문장의 뮤트를 해제합니다. 사용법: /xlunmute <단어 또는 문장>",
     "description": "DalamudCommands..ctor"
   },
   "DalamudLastLinkHelp": {
@@ -404,7 +404,7 @@
     "description": "DalamudCommands..ctor"
   },
   "DalamudUiModeHelp": {
-    "message": "Dalamud UI 표시 모드를 전환합니다. 기본 UI도 영향을 받을 수 있지만 플러그인에 따라 다릅니다.",
+    "message": "Dalamud UI 표시 모드를 전환합니다. 플러그인이 수정한 게임 기본 UI도 영향을 받을 수 있지만, 플러그인에 따라 다릅니다.",
     "description": "DalamudCommands..ctor"
   },
   "DalamudProfilerHelp": {
@@ -412,7 +412,7 @@
     "description": "DalamudCommands..ctor"
   },
   "DalamudCopyLogHelp": {
-    "message": "dalamud.log 파일을 클립보드로 복사합니다.",
+    "message": "dalamud.log 파일을 클립보드에 복사합니다.",
     "description": "DalamudCommands..ctor"
   },
   "DalamudToggleMultiMonitorHelp": {
@@ -448,15 +448,15 @@
     "description": "DalamudCommands.OnLastLinkCommand"
   },
   "DalamudLanguageSetTo": {
-    "message": "언어를 {0}로 설정했습니다.",
+    "message": "표시 언어를 '{0}' 값으로 설정했습니다.",
     "description": "DalamudCommands.OnSetLanguageCommand"
   },
   "DalamudLogCopyFailure": {
-    "message": "로그 파일을 클립보드로 복사하지 못했습니다.",
+    "message": "로그 파일을 클립보드에 복사하지 못했습니다.",
     "description": "DalamudCommands.OnCopyLogCommand"
   },
   "DalamudLogCopySuccess": {
-    "message": "로그 파일이 클립보드로 복사되었습니다.",
+    "message": "로그 파일이 클립보드에 복사되었습니다.",
     "description": "DalamudCommands.OnCopyLogCommand"
   },
   "DalamudMultiMonitorEnabled": {
@@ -484,7 +484,7 @@
     "description": "DalamudInterface.DrawInternalErrorWindow"
   },
   "DalamudBadgeArtist": {
-    "message": "Art by {0}",
+    "message": "아트워크: {0}",
     "description": "DalamudInterface.DrawTitleScreenBadges"
   },
   "TSMDalamudPlugins": {
@@ -500,11 +500,11 @@
     "description": "<>c__DisplayClass30_0.<.ctor>b__0"
   },
   "DalamudGamepadModeNotifierTitle": {
-    "message": "Gamepad Mode On",
+    "message": "게임패드 모드 켜짐",
     "description": "GamepadModeNotifier.Draw"
   },
   "DalamudGamepadModeNotifierText": {
-    "message": "Dalamud is sending gamepad inputs to plugin windows.\nPress {0}+{1} to deactivate or press {2} to toggle the plugin installer.\nHold {3} to select windows.",
+    "message": "Dalamud가 게임패드 입력을 플러그인 창으로 전달하고 있습니다.\n비활성화하려면 {0}+{1} 버튼을, 플러그인 인스톨러를 여닫으려면 {2} 버튼을 누르세요.\n창을 선택하려면 {3} 버튼을 길게 누르세요.",
     "description": "GamepadModeNotifier.Draw"
   },
   "ImGuiClipboardFunctionProviderClipboardInUse": {
@@ -588,7 +588,7 @@
     "description": "Locs.get_Category_IncompatiblePlugins"
   },
   "InstallerCategoryFavoritePlugins": {
-    "message": "Favorites",
+    "message": "즐겨찾기",
     "description": "Locs.get_Category_FavoritePlugins"
   },
   "InstallerCategoryOther": {
@@ -644,7 +644,7 @@
     "description": "ChangelogWindow.Draw"
   },
   "RenameStyleModalTitle": {
-    "message": "스타일의 이름 변경",
+    "message": "스타일 이름 변경",
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorChooseStyle": {
@@ -660,7 +660,7 @@
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorRenameStyle": {
-    "message": "스타일의 이름 변경",
+    "message": "스타일 이름 변경",
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorCopy": {
@@ -668,7 +668,7 @@
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorImport": {
-    "message": "클립보드로부터 스타일 불러오기",
+    "message": "클립보드에서 스타일 가져오기",
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorApplying": {
@@ -688,7 +688,7 @@
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorWindowBgBlur": {
-    "message": "Background Blur strength",
+    "message": "배경 흐림 강도",
     "description": "StyleEditorWindow.Draw"
   },
   "DalamudSettingBackgroundBlurHint": {
@@ -696,27 +696,27 @@
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorWindowBgBlurTint": {
-    "message": "Background Blur Tint",
+    "message": "배경 흐림 색조",
     "description": "StyleEditorWindow.Draw"
   },
   "DalamudSettingBackgroundBlurTintHint": {
-    "message": "This will allow you to tint the background blur for inactive windows.",
+    "message": "비활성 창의 배경 흐림 효과에 색조를 입힙니다.",
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorWindowBgBlurTintActive": {
-    "message": "Background Blur Tint (Active Window)",
+    "message": "배경 흐림 색조 (활성 창)",
     "description": "StyleEditorWindow.Draw"
   },
   "DalamudSettingBackgroundBlurTintActiveHint": {
-    "message": "This will allow you to tint the background blur for active windows.",
+    "message": "활성 창의 배경 흐림 효과에 색조를 입힙니다.",
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorWindowBgBlurLuminosity": {
-    "message": "Background Blur Luminosity",
+    "message": "배경 흐림 광도",
     "description": "StyleEditorWindow.Draw"
   },
   "DalamudSettingBackgroundBlurLuminosityHint": {
-    "message": "Luminosity target color (RGB) and luminosity blend strength (Alpha).\nReduces contrast of the blurred background by replacing the blurred image's lightness with the target colors' lightness (keeping the blurred background's hue and saturation).",
+    "message": "광도 대상 색상(RGB) 및 광도 혼합 강도(Alpha)를 설정합니다.\n흐려진 배경의 색상과 채도는 유지한 채 명도를 대상 색상의 명도로 대체하여 배경의 대비를 낮춥니다.",
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorCharacterAssignments": {
@@ -740,7 +740,7 @@
     "description": "StyleEditorWindow.DrawCharacterAssignmentsTab"
   },
   "StyleEditorNoCharacterAssignments": {
-    "message": "아직 스타일을 지정한 캐릭터가 없습니다. 아래 버튼으로 현재 캐릭터를 추가하세요",
+    "message": "아직 스타일을 지정한 캐릭터가 없습니다. 아래 버튼으로 현재 캐릭터를 추가하세요.",
     "description": "StyleEditorWindow.DrawCharacterAssignmentsTab"
   },
   "StyleEditorRemoveCharacterAssignment": {
@@ -808,11 +808,11 @@
     "description": "DevPluginsSettingsEntry.AddDevPlugin"
   },
   "DalamudDevPluginLocationFileDoesNotExist": {
-    "message": "File does not exist.",
+    "message": "파일이 존재하지 않습니다.",
     "description": "DevPluginsSettingsEntry.TryGetError"
   },
   "DalamudDevPluginLocationManifestDoesNotExist": {
-    "message": "Manifest does not exist.",
+    "message": "매니페스트가 존재하지 않습니다.",
     "description": "DevPluginsSettingsEntry.TryGetError"
   },
   "DalamudSettingsLanguage": {
@@ -860,7 +860,7 @@
     "description": "ThirdRepoSettingsEntry.Draw"
   },
   "DalamudSettingCustomRepoWarningIReadIt": {
-    "message": "좋습니다, 이 경고를 읽고 이해했습니다.",
+    "message": "네, 위 경고를 읽고 이해했습니다",
     "description": "ThirdRepoSettingsEntry.Draw"
   },
   "DalamudThirdRepoExists": {
@@ -872,11 +872,11 @@
     "description": "ThirdRepoSettingsEntry.Draw"
   },
   "DalamudAbout": {
-    "message": "소개",
+    "message": "정보",
     "description": "SettingsTabAbout.get_Title"
   },
   "DalamudSettingsAutoUpdates": {
-    "message": "플러그인 자동 업데이트",
+    "message": "자동 업데이트",
     "description": "SettingsTabAutoUpdates.get_Title"
   },
   "DalamudSettingsAutoUpdateBehavior": {
@@ -916,7 +916,7 @@
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdatePeriodicallyHint": {
-    "message": "게임 시작 후에는 플러그인이 자동으로 업데이트되지 않으며, 활동적으로 플레이 중이 아닐 때 알림만 받습니다.",
+    "message": "게임 시작 후에는 플러그인이 자동으로 업데이트되지 않으며, 조작 중이 아닐 때(유휴 상태) 알림만 받습니다.",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateOptedIn": {
@@ -956,7 +956,7 @@
     "description": "SettingsTabBadge.get_Title"
   },
   "DalamudSettingBadgesHint": {
-    "message": "이 탭에서는 타이틀 화면에 표시할 작은 배지를 해금할 수 있습니다.\n배지 코드는 보통 커뮤니티 이벤트나 컨테스트에서 받을 수 있습니다.",
+    "message": "이 탭에서는 타이틀 화면에 표시할 작은 배지를 해금할 수 있습니다.\n배지 코드는 보통 커뮤니티 이벤트나 콘테스트에서 받을 수 있습니다.",
     "description": "SettingsTabBadge.Draw"
   },
   "DalamudSettingsBadgesUnlock": {
@@ -992,27 +992,27 @@
     "description": "SettingsTabBadge..ctor"
   },
   "DalamudSettingsBadgeCorner": {
-    "message": "Badge position",
+    "message": "배지 표시 위치",
     "description": "SettingsTabBadge..ctor"
   },
   "DalamudSettingsBadgeCornerHint": {
-    "message": "The corner of the title screen your badges are shown from.",
+    "message": "타이틀 화면에서 배지를 표시할 모서리 위치를 선택합니다.",
     "description": "SettingsTabBadge..ctor"
   },
   "DalamudSettingsBadgeCornerTopRight": {
-    "message": "Top right",
+    "message": "우측 상단",
     "description": "<>c.<.ctor>b__10_4"
   },
   "DalamudSettingsBadgeCornerTopLeft": {
-    "message": "Top left",
+    "message": "좌측 상단",
     "description": "<>c.<.ctor>b__10_4"
   },
   "DalamudSettingsBadgeCornerBottomRight": {
-    "message": "Bottom right",
+    "message": "우측 하단",
     "description": "<>c.<.ctor>b__10_4"
   },
   "DalamudSettingsBadgeCornerBottomLeft": {
-    "message": "Bottom left",
+    "message": "좌측 하단",
     "description": "<>c.<.ctor>b__10_4"
   },
   "DalamudSettingsServerInfoBar": {
@@ -1080,31 +1080,31 @@
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeDescription": {
-    "message": "Developer mode adds various features to Dalamud that are useful to plugin developers. This includes, but is not limited to:",
+    "message": "개발자 모드는 플러그인 개발자에게 유용한 여러 기능을 Dalamud에 추가합니다. 주요 기능은 다음과 같습니다:",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeDevPlugins": {
-    "message": "Loading plugins from local paths",
+    "message": "로컬 경로에서 플러그인 로드",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeTitleMenu": {
-    "message": "A developer menu entry on the title screen",
+    "message": "타이틀 화면의 개발자 메뉴 항목",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeAsserts": {
-    "message": "A window showing failed ImGui asserts",
+    "message": "실패한 ImGui 어설션을 표시하는 창",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeMainThread": {
-    "message": "Checks that plugins call game APIs in safe ways",
+    "message": "플러그인이 게임 API를 안전하게 호출하는지 검사",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeHooks": {
-    "message": "Verification of plugin hooks",
+    "message": "플러그인 후크 검증",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeDescriptionEnd": {
-    "message": "These can sometimes cause plugins to behave differently. If you are encountering issues, please try again with developer mode disabled.",
+    "message": "이 기능들로 인해 플러그인이 평소와 다르게 동작할 수 있습니다. 문제가 발생하면 개발자 모드를 비활성화한 뒤 다시 시도해 보세요.",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableImGuiAsserts": {
@@ -1156,7 +1156,7 @@
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingsDutyFinderMessage": {
-    "message": "매칭 시의 채팅로그 메시지",
+    "message": "매칭 시 채팅창에 메시지 표시",
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingsDutyFinderMessageHint": {
@@ -1172,7 +1172,7 @@
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingsPrintPluginsWelcomeMsg": {
-    "message": "환영 메시지에 로드된 플러그인을 표시",
+    "message": "환영 메시지에 로드된 플러그인 표시",
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingsPrintPluginsWelcomeMsgHint": {
@@ -1180,11 +1180,11 @@
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingsSystemMenu": {
-    "message": "시스템 메뉴에 Dalamud 버튼을 표시",
+    "message": "시스템 메뉴에 Dalamud 버튼 표시",
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingsSystemMenuMsgHint": {
-    "message": "Add buttons for Dalamud plugins and settings to the system menu. You may have to restart the game for this setting to take effect.",
+    "message": "시스템 메뉴에 Dalamud 플러그인 및 설정 버튼을 추가합니다. 설정을 적용하려면 게임을 다시 시작해야 할 수 있습니다.",
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingsUpdateDisabledPluginsOnManualUpdate": {
@@ -1244,11 +1244,11 @@
     "description": "SettingsTabLook.CreateGamepadGroup"
   },
   "DalamudSettingGamepadAutoExit": {
-    "message": "Return gamepad control to the game when the last window closes",
+    "message": "마지막 창을 닫을 때 게임패드 조작을 게임으로 전환",
     "description": "SettingsTabLook.CreateGamepadGroup"
   },
   "DalamudSettingGamepadAutoExitHint": {
-    "message": "Automatically disable gamepad mode when closing the last open Dalamud/plugin window.",
+    "message": "열려 있는 마지막 Dalamud/플러그인 창을 닫으면 게임패드 모드를 자동으로 비활성화합니다.",
     "description": "SettingsTabLook.CreateGamepadGroup"
   },
   "DalamudSettingsOpenStyleEditor": {
@@ -1280,7 +1280,7 @@
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingToggleUiHide": {
-    "message": "게임 UI가 숨겨지면 플러그인 UI도 숨깁니다",
+    "message": "게임 UI를 숨길 때 플러그인 UI도 숨기기",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingToggleUiHideHint": {
@@ -1344,7 +1344,7 @@
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingToggleTsm": {
-    "message": "타이틀 화면에 메뉴를 표시",
+    "message": "타이틀 화면에 메뉴 표시",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingToggleTsmHint": {
@@ -1372,7 +1372,7 @@
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingAllowSeasonalEventHint": {
-    "message": "Dalamud가 만우절과 같은 특정 시즈널 이벤트를 활성화 하도록 허용합니다.\n이 설정이 비활성화된 경우 플러그인은 시즈널 이벤트 기간 동안 특정 컨텐츠를 숨길 수도 있지만, 일부 플러그인은 이 설정을 따르지 않을 수 있습니다.",
+    "message": "Dalamud가 만우절과 같은 특정 시즈널 이벤트를 진행하도록 허용합니다.\n이 설정이 비활성화된 경우 플러그인은 시즈널 이벤트 기간 동안 특정 콘텐츠를 숨길 수도 있지만, 일부 플러그인은 이 설정을 따르지 않을 수 있습니다.",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingImeStateIndicatorOpacity": {
@@ -1382,6 +1382,18 @@
   "DalamudSettingImeStateIndicatorOpacityHint": {
     "message": "한국어/중국어/일본어 입력기를 사용할 때 현재 입력 언어를 입력 상자 위에 표시합니다. 이 옵션으로 입력 언어 표시 창의 불투명도를 조정할 수 있습니다.",
     "description": "SettingsTabLook..ctor"
+  },
+  "DalamudSettingsGameTooltips": {
+    "message": "게임 툴팁",
+    "description": "SettingsTabTooltips.get_Title"
+  },
+  "DalamudSettingGameTooltipsHint": {
+    "message": "플러그인이 게임 내 툴팁에 정보를 추가할 수 있습니다.\n여기에서 항목 순서를 바꾸거나 숨길 수 있습니다.",
+    "description": "SettingsTabTooltips.Draw"
+  },
+  "DalamudSettingGameTooltipsNone": {
+    "message": "이 기능을 사용하는 플러그인이 없습니다.",
+    "description": "SettingsTabTooltips.Draw"
   },
   "ChangelogNoText": {
     "message": "이 버전의 업데이트 로그가 없습니다.",
@@ -1412,7 +1424,7 @@
     "description": "Locs.get_Filter_Installed"
   },
   "InstallerFilterUnverified": {
-    "message": "Custom Repository",
+    "message": "커스텀 저장소",
     "description": "Locs.get_Filter_Unverified"
   },
   "InstallerFilterIncompatible": {
@@ -1424,7 +1436,7 @@
     "description": "Locs.get_SortBy_SearchScore"
   },
   "InstallerAlphabetical": {
-    "message": "이름 순",
+    "message": "이름순",
     "description": "Locs.get_SortBy_Alphabetical"
   },
   "InstallerDownloadCount": {
@@ -1444,7 +1456,7 @@
     "description": "Locs.get_SortBy_EnabledDisabled"
   },
   "InstallerProfileOrNot": {
-    "message": "컬렉션 포함",
+    "message": "컬렉션 포함 여부",
     "description": "Locs.get_SortBy_ProfileOrNot"
   },
   "InstallerSortBy": {
@@ -1496,7 +1508,7 @@
     "description": "Locs.get_TabBody_NoPluginsIncompatible"
   },
   "InstallerNoPluginsFavorite": {
-    "message": "You don't have any favorite plugins.\nYou can mark plugins as favorite in the plugin context menu.",
+    "message": "즐겨찾기에 추가한 플러그인이 없습니다.\n플러그인을 우클릭하여 즐겨찾기에 추가할 수 있습니다.",
     "description": "Locs.get_TabBody_NoPluginsFavorite"
   },
   "InstallerNoMatching": {
@@ -1628,31 +1640,31 @@
     "description": "Locs.get_PluginContext_DeletePluginConfigReload"
   },
   "InstallerAddFavorite": {
-    "message": "Add to favorites",
+    "message": "즐겨찾기에 추가",
     "description": "Locs.get_PluginContext_AddFavorite"
   },
   "InstallerRemoveFavorite": {
-    "message": "Remove from favorites",
+    "message": "즐겨찾기에서 제거",
     "description": "Locs.get_PluginContext_RemoveFavorite"
   },
   "InstallerPinPlugin": {
-    "message": "Pin to top",
+    "message": "상단에 고정",
     "description": "Locs.get_PluginContext_PinPlugin"
   },
   "InstallerUnpinPlugin": {
-    "message": "Unpin from top",
+    "message": "상단 고정 해제",
     "description": "Locs.get_PluginContext_UnpinPlugin"
   },
   "InstallerOpenConfigFile": {
-    "message": "Open config file",
+    "message": "설정 파일 열기",
     "description": "Locs.get_PluginContext_OpenConfigFile"
   },
   "InstallerOpenConfigFolder": {
-    "message": "Open config folder",
+    "message": "설정 폴더 열기",
     "description": "Locs.get_PluginContext_OpenConfigFolder"
   },
   "InstallerOpenPluginFolder": {
-    "message": "Open plugin folder",
+    "message": "플러그인 폴더 열기",
     "description": "Locs.get_PluginContext_OpenPluginFolder"
   },
   "InstallerAuthorWithoutDownloadCount": {
@@ -1672,7 +1684,7 @@
     "description": "Locs.PluginBody_CurrentChangeLog"
   },
   "InstallerUpdateChangeLog": {
-    "message": "확인 가능한 업데이트 로그 (v{0})",
+    "message": "새 업데이트 로그 (v{0})",
     "description": "Locs.PluginBody_UpdateChangeLog"
   },
   "InstallerDevPluginPath": {
@@ -1684,7 +1696,7 @@
     "description": "Locs.PluginBody_Plugin3rdPartyRepo"
   },
   "InstallerPluginMainRepo": {
-    "message": "From the official plugin repository",
+    "message": "공식 플러그인 저장소에서 제공됨",
     "description": "Locs.PluginBody_PluginMainRepo"
   },
   "InstallerOutdatedPluginBody ": {
@@ -1792,7 +1804,7 @@
     "description": "Locs.get_PluginButtonToolTip_AutomaticReloading"
   },
   "InstallerNotifyForErrors": {
-    "message": "이 플러그인이 오류를 생성할 때 Dalamud 알림 표시",
+    "message": "이 플러그인에서 오류가 발생할 때 Dalamud 알림 표시",
     "description": "Locs.get_PluginButtonToolTip_NotifyForErrors"
   },
   "InstallerDeletePlugin ": {
@@ -1820,7 +1832,7 @@
     "description": "Locs.get_PluginButtonToolTip_VisitPluginUrl"
   },
   "InstallerUpdateSingle": {
-    "message": "{0}로 업데이트",
+    "message": "v{0} 버전으로 업데이트",
     "description": "Locs.PluginButtonToolTip_UpdateSingle"
   },
   "InstallerLoadUnloadFailedTooltip": {
@@ -1844,15 +1856,15 @@
     "description": "Locs.PluginButtonToolTip_SingleProfileDisabled"
   },
   "InstallerSingleProfileDoesNotWantActive": {
-    "message": "이 플러그인이 포함된 컬렉션 '{0}'은 활성화되어 있지만, 이 캐릭터에서는 활성화되도록 설정되어 있지 않습니다.\n플러그인을 개별적으로 켜거나 끄려면 컬렉션 설정을 변경하거나 해당 컬렉션에서 플러그인을 제거하세요.",
+    "message": "이 플러그인이 포함된 '{0}' 컬렉션은 활성화되어 있지만, 이 캐릭터에서는 활성화되도록 설정되어 있지 않습니다.\n플러그인을 개별적으로 켜거나 끄려면 컬렉션 설정을 변경하거나 해당 컬렉션에서 플러그인을 제거하세요.",
     "description": "Locs.PluginButtonToolTip_SingleProfileDoesNotWantActive"
   },
   "InstallerFavoriteTooltip": {
-    "message": "This plugin is in your favorites.",
+    "message": "즐겨찾기에 추가된 플러그인입니다.",
     "description": "Locs.get_PluginIconToolTip_FavoriteIconTooltip"
   },
   "InstallerPinnedTooltip": {
-    "message": "This plugin is pinned to the top.",
+    "message": "상단에 고정된 플러그인입니다.",
     "description": "Locs.get_PluginIconToolTip_PinnedIconTooltip"
   },
   "NotificationsPluginInstalledTitle": {
@@ -1876,7 +1888,7 @@
     "description": "Locs.get_Notifications_NoUpdatesFoundTitle"
   },
   "NotificationsNoUpdatesFound": {
-    "message": "업데이트가 발견되지 않았습니다.",
+    "message": "새로운 업데이트가 없습니다.",
     "description": "Locs.get_Notifications_NoUpdatesFound"
   },
   "NotificationsUpdatesInstalledTitle": {
@@ -1892,7 +1904,7 @@
     "description": "Locs.get_Notifications_PluginDisabledTitle"
   },
   "NotificationsPluginDisabled": {
-    "message": "'{0}' 비활성화되었습니다.",
+    "message": "'{0}' 플러그인이 비활성화되었습니다.",
     "description": "Locs.Notifications_PluginDisabled"
   },
   "NotificationsPluginEnabledTitle": {
@@ -1900,7 +1912,7 @@
     "description": "Locs.get_Notifications_PluginEnabledTitle"
   },
   "NotificationsPluginEnabled": {
-    "message": "'{0}' 활성화되었습니다.",
+    "message": "'{0}' 플러그인이 활성화되었습니다.",
     "description": "Locs.Notifications_PluginEnabled"
   },
   "InstallerUpdatePlugins": {
@@ -1940,7 +1952,7 @@
     "description": "Locs.get_UpdateModal_Title"
   },
   "UpdateModalUpdateAvailable": {
-    "message": "\"{0}\" 업데이트가 있습니다.\n활성화하기 전에 업데이트하시겠습니까?\n업데이트하면 버그 및 비호환성이 수정되고 새 기능이 추가될 수 있습니다.",
+    "message": "\"{0}\" 업데이트가 있습니다.\n활성화하기 전에 업데이트하시겠습니까?\n업데이트하면 버그 및 호환성 문제가 해결되고 새 기능이 추가될 수 있습니다.",
     "description": "Locs.UpdateModal_UpdateAvailable"
   },
   "UpdateModalYes": {
@@ -2188,7 +2200,7 @@
     "description": "Locs.get_CopyToClipboardHint"
   },
   "ProfileManagerCopyToClipboardHint": {
-    "message": "클립보드에 복사되었습니다",
+    "message": "클립보드에 복사되었습니다!",
     "description": "Locs.get_CopyToClipboardNotification"
   },
   "ProfileManagerBackToOverview": {
@@ -2288,7 +2300,7 @@
     "description": "Locs.get_Choice2"
   },
   "ProfileManagerChoiceConfirmation": {
-    "message": "예, 플러그인 컬렉션을 활성화합니다.",
+    "message": "예, 플러그인 컬렉션 활성화",
     "description": "Locs.get_ChoiceConfirmation"
   },
   "ProfileManagerPickerInOneCollection": {
@@ -2368,15 +2380,15 @@
     "description": "NotificationConstants.ToTitle"
   },
   "NotificationPositionChooser.InstructionsGamepad": {
-    "message": "Drag your mouse or use the Left Stick to move notifications.\nLeft-click or press A/Cross to select the position.\nRight-click or press B/Circle to cancel.",
+    "message": "마우스로 드래그하거나 왼쪽 스틱을 사용해 알림을 이동하세요.\n위치를 선택하려면 좌클릭하거나 A/× 버튼을 누르세요.\n취소하려면 우클릭하거나 B/○ 버튼을 누르세요.",
     "description": "<>c.<.cctor>b__2_0"
   },
   "NotificationPositionChooser.InstructionMouse": {
-    "message": "Drag to move the notifications to where you would like them to appear.\nLeft-click to select the position.\nRight-click to close without making changes.",
+    "message": "알림을 표시할 곳으로 드래그하여 이동하세요.\n위치를 선택하려면 좌클릭하세요.\n변경하지 않고 닫으려면 우클릭하세요.",
     "description": "<>c.<.cctor>b__2_1"
   },
   "DalamudWelcome": {
-    "message": "Dalamud {0} 준비됨.",
+    "message": "Dalamud {0} 버전이 로드되었습니다.",
     "description": "ChatHandlers.PrintWelcomeMessage"
   },
   "PluginsWelcome": {
@@ -2392,15 +2404,15 @@
     "description": "ChatHandlers.PrintWelcomeMessage"
   },
   "DalamudClickToViewChangelogs": {
-    "message": "Click here to view the changelog",
+    "message": "여기를 클릭해 업데이트 로그 보기",
     "description": "ChatHandlers.PrintWelcomeMessage"
   },
   "DeveloperModeEnabledWarning": {
-    "message": "Developer Mode is enabled.",
+    "message": "개발자 모드가 활성화되어 있습니다.",
     "description": "ChatHandlers.PrintWelcomeMessage"
   },
   "DeveloperModeMoreInfoLink": {
-    "message": "Learn more here",
+    "message": "자세히 알아보기",
     "description": "ChatHandlers.PrintWelcomeMessage"
   },
   "LoadingPluginsForCharacter": {
@@ -2416,15 +2428,15 @@
     "description": "SystemMenuIntegration.get_LocDalamudSettings"
   },
   "SystemMenuPluginsDescription": {
-    "message": "Opens the Dalamud Plugin Installer.",
+    "message": "Dalamud 플러그인 인스톨러를 엽니다.",
     "description": "SystemMenuIntegration.get_LocDalamudPluginsDescription"
   },
   "SystemMenuSettingsDescription": {
-    "message": "Opens the Dalamud Settings.",
+    "message": "Dalamud 설정 창을 엽니다.",
     "description": "SystemMenuIntegration.get_LocDalamudSettingsDescription"
   },
   "CommandHandlerMacroBlocked": {
-    "message": "Command {0} cannot be run in a macro.",
+    "message": "{0} 명령어는 매크로에서 실행할 수 없습니다.",
     "description": "CommandManager.ProcessCommand"
   }
 }
