@@ -432,7 +432,7 @@
     "description": "DalamudCommands.OnBadWordsAddCommand"
   },
   "DalamudNoneMuted": {
-    "message": "Keine stummgeschalteten Wörte oder Sätze.",
+    "message": "Keine stummgeschalteten Wörter oder Sätze.",
     "description": "DalamudCommands.OnBadWordsListCommand"
   },
   "DalamudUnmuted": {
@@ -472,7 +472,7 @@
     "description": "DalamudInterface.DrawInternalErrorWindow"
   },
   "DalamudInternalDrawError": {
-    "message": "Beim Rendern der Dalamud-Oberfläche ist ein Fehler aufgetreten. Einige Funktionen sind möglicherweise nicht verfügbar. Du musst dein Spiel neu starten, um Plugins weiter zu verwenden.\nBitte kontaktiere uns über Discord oder GitHub.",
+    "message": "Beim Rendern der Dalamud-Oberfläche ist ein Fehler aufgetreten. Einige Funktionen sind möglicherweise nicht verfügbar. Du musst dein Spiel neu starten, um Plugins weiterzuverwenden.\nBitte kontaktiere uns über Discord oder GitHub.",
     "description": "DalamudInterface.DrawInternalErrorWindow"
   },
   "DalamudInternalDrawErrorRecoverButton": {
@@ -643,6 +643,102 @@
     "message": "Dalamud wird dich nur über Aktualisierungen informieren, solange du inaktiv bist.",
     "description": "ChangelogWindow.Draw"
   },
+  "ChangelogWindowTitle": {
+    "message": "Was gibt es Neues in Dalamud?",
+    "description": "Locs.get_Title"
+  },
+  "ChangelogWindowStateExplainerIntro": {
+    "message": "Neu und verbessert",
+    "description": "Locs.get_StateExplainerIntro"
+  },
+  "ChangelogWindowStateExplainerApiBump": {
+    "message": "Plugin-Updates",
+    "description": "Locs.get_StateExplainerApiBump"
+  },
+  "ChangelogWindowStateAskAutoUpdate": {
+    "message": "Automatische Updates",
+    "description": "Locs.get_StateAskAutoUpdate"
+  },
+  "ChangelogWindowStateLinks": {
+    "message": "Viel Spaß!",
+    "description": "Locs.get_StateLinks"
+  },
+  "ChangelogWindowActionNext": {
+    "message": "Weiter",
+    "description": "Locs.get_ActionNext"
+  },
+  "ChangelogWindowExplainerIntroTitle": {
+    "message": "Willkommen bei Dalamud v{0}!",
+    "description": "Locs.get_ExplainerIntroTitle"
+  },
+  "ChangelogWindowExplainerIntroLine1": {
+    "message": "Dieses Änderungsprotokoll ist ein kurzer Überblick über die wichtigsten Änderungen in dieser Version.",
+    "description": "Locs.get_ExplainerIntroLine1"
+  },
+  "ChangelogWindowExplainerIntroLine2": {
+    "message": "Bitte klicke Weiter, um eine kurze Anleitung zum Aktualisieren deiner Plugins zu sehen.",
+    "description": "Locs.get_ExplainerIntroLine2"
+  },
+  "ChangelogWindowExplainerApiBumpLine1": {
+    "message": "Achtung! Aufgrund von Änderungen in diesem Patch müssen alle Plugins aktualisiert werden und wurden automatisch deaktiviert.",
+    "description": "Locs.get_ExplainerApiBumpLine1"
+  },
+  "ChangelogWindowExplainerApiBumpLine2": {
+    "message": "Dies ist normal und erforderlich für große Spiel-Updates.",
+    "description": "Locs.get_ExplainerApiBumpLine2"
+  },
+  "ChangelogWindowExplainerApiBumpLine3": {
+    "message": "Um deine Plugins zu aktualisieren, öffne den Plugin-Installer und klicke auf \"Plugins aktualisieren\". Plugins, für die Updates verfügbar sind, werden aktualisiert und aktivieren sich dann wieder.",
+    "description": "Locs.get_ExplainerApiBumpLine3"
+  },
+  "ChangelogWindowExplainerApiBumpLine4": {
+    "message": "Bitte beachte, dass noch nicht alle Plugins für die neue Version aktualisiert sein könnten.",
+    "description": "Locs.get_ExplainerApiBumpLine4"
+  },
+  "ChangelogWindowExplainerApiBumpLine5": {
+    "message": "Wenn einige Plugins im Reiter \"Installierte Plugins\" mit einem roten Kreuz angezeigt werden, sind sie möglicherweise noch nicht verfügbar.",
+    "description": "Locs.get_ExplainerApiBumpLine5"
+  },
+  "ChangelogWindowActionEnableAutoUpdates": {
+    "message": "Automatische Updates aktivieren",
+    "description": "Locs.get_ActionEnableAutoUpdates"
+  },
+  "ChangelogWindowActionDisableAutoUpdates": {
+    "message": "Automatische Updates deaktivieren",
+    "description": "Locs.get_ActionDisableAutoUpdates"
+  },
+  "ChangelogWindowLinksLine1": {
+    "message": "Falls Probleme auftreten oder du Hilfe brauchst, schau bitte in die FAQ oder meld dich gerne auf unserem Discord (Support nur auf Englisch).",
+    "description": "Locs.get_LinksLine1"
+  },
+  "ChangelogWindowLinksLine2": {
+    "message": "Genieße deine Zeit mit dem Spiel und Dalamud!",
+    "description": "Locs.get_LinksLine2"
+  },
+  "ChangelogWindowActionOpenPluginInstaller": {
+    "message": "Plugin-Installer öffnen",
+    "description": "Locs.get_ActionOpenPluginInstaller"
+  },
+  "ChangelogWindowActionLinkFaq": {
+    "message": "FAQ ansehen",
+    "description": "Locs.get_ActionLinkFaq"
+  },
+  "ChangelogWindowActionLinkDiscord": {
+    "message": "Tritt unserem Discord-Server bei",
+    "description": "Locs.get_ActionLinkDiscord"
+  },
+  "ChangelogWindowActionLinkSupport": {
+    "message": "Unterstütze, was uns am Herzen liegt",
+    "description": "Locs.get_ActionLinkSupport"
+  },
+  "ChangelogWindowActionClose": {
+    "message": "Schließen",
+    "description": "Locs.get_ActionClose"
+  },
+  "ChangelogWindowActionCloseHint": {
+    "message": "Ist mir egal",
+    "description": "Locs.get_ActionCloseHint"
+  },
   "RenameStyleModalTitle": {
     "message": "Stil umbenennen",
     "description": "StyleEditorWindow.Draw"
@@ -692,7 +788,7 @@
     "description": "StyleEditorWindow.Draw"
   },
   "DalamudSettingBackgroundBlurHint": {
-    "message": "Dies erlaubt dir die Stärke des Unschärfeeffekts für Plugin-Fenster zu setzen.\nSetze sie auf 0%, um den Unschärfeeffekt zu deaktivieren. Dies wird möglicherweise nicht von allen Plugins unterstützt. Wende dich an den Plugin-Autor, falls diese Funktion unterstützt werden soll.",
+    "message": "Dies erlaubt dir die Stärke des Unschärfeeffekts für Plugin-Fenster zu setzen.\nSetze sie auf 0 %, um den Unschärfeeffekt zu deaktivieren. Dies wird möglicherweise nicht von allen Plugins unterstützt. Wende dich an den Plugin-Autor, falls diese Funktion unterstützt werden soll.",
     "description": "StyleEditorWindow.Draw"
   },
   "StyleEditorWindowBgBlurTint": {
@@ -848,7 +944,7 @@
     "description": "ThirdRepoSettingsEntry.Draw"
   },
   "DalamudSettingCustomRepoWarning4": {
-    "message": "Sie können deinen Charakter löschen, deine FC oder deinen Discord-Account stehlen und dein Haus niederbrennen.",
+    "message": "Sie können deinen Charakter löschen, deine FG oder deinen Discord-Account stehlen und dein Haus niederbrennen.",
     "description": "ThirdRepoSettingsEntry.Draw"
   },
   "DalamudSettingCustomRepoWarning3": {
@@ -916,7 +1012,7 @@
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdatePeriodicallyHint": {
-    "message": "Plugins werden nach dem Start nicht automatisch aktualisiert. Du erhälst nur eine Benachrichtigung, solange du nicht aktiv spielst.",
+    "message": "Plugins werden nach dem Start nicht automatisch aktualisiert. Du erhältst nur eine Benachrichtigung, solange du nicht aktiv spielst.",
     "description": "SettingsTabAutoUpdates.Draw"
   },
   "DalamudSettingsAutoUpdateOptedIn": {
@@ -1016,11 +1112,11 @@
     "description": "<>c.<.ctor>b__10_4"
   },
   "DalamudSettingsServerInfoBar": {
-    "message": "Server-Infoleiste",
+    "message": "Server Info-Leiste",
     "description": "SettingsTabDtr.get_Title"
   },
   "DalamudSettingServerInfoBarHint": {
-    "message": "Plugins können zusätzliche Informationen in die Server-Informationsleiste einfügen (da, wo deine Welt & Zeit sichtbar sind).\nDu kannst diese hier neu ordnen und deaktivieren.",
+    "message": "Plugins können zusätzliche Informationen in die Server Info-Leiste einfügen (da, wo deine Welt & Zeit sichtbar sind).\nDu kannst diese hier neu ordnen und deaktivieren.",
     "description": "SettingsTabDtr.Draw"
   },
   "DalamudSettingServerInfoBarDidNone": {
@@ -1032,15 +1128,15 @@
     "description": "SettingsTabDtr.Draw"
   },
   "DalamudSettingServerInfoBarSpacingHint": {
-    "message": "Konfiguriere hier den Abstand zwischen den Einträgen in der Server-Infoleiste.",
+    "message": "Konfiguriere hier den Abstand zwischen den Einträgen in der Server Info-Leiste.",
     "description": "SettingsTabDtr.Draw"
   },
   "DalamudSettingServerInfoBarDirection": {
-    "message": "Richtung der Server-Infoleiste",
+    "message": "Richtung der Server Info-Leiste",
     "description": "SettingsTabDtr.Draw"
   },
   "DalamudSettingServerInfoBarDirectionHint": {
-    "message": "Wenn aktiviert, werden die Elemente der Server Info Bar nach rechts anstatt nach links erweitert.",
+    "message": "Wenn aktiviert, werden die Elemente der Server Info-Leiste nach rechts anstatt nach links erweitert.",
     "description": "SettingsTabDtr.Draw"
   },
   "DalamudSettingEnableDeveloperMode": {
@@ -1080,7 +1176,7 @@
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeDescription": {
-    "message": "Der Entwicklermodus fügt Dalamud verschiedene Funktionen hinzu, die für Plugin-Entwickler nützlich sind. Unter Anderem beinhaltet dies:",
+    "message": "Der Entwicklermodus fügt Dalamud verschiedene Funktionen hinzu, die für Plugin-Entwickler nützlich sind. Unter anderem beinhaltet dies:",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeDevPlugins": {
@@ -1092,7 +1188,7 @@
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeAsserts": {
-    "message": "Ein Fenster mit fehlgeschlagenen ImGui Asserts",
+    "message": "Ein Fenster mit fehlgeschlagenen ImGui-Asserts",
     "description": "SettingsTabExperimental..ctor"
   },
   "DalamudSettingEnableDeveloperModeMainThread": {
@@ -1126,6 +1222,18 @@
   "DalamudSettingsExperimental": {
     "message": "Experimentell",
     "description": "SettingsTabExperimental.get_Title"
+  },
+  "DalamudSettingsExperimentalTotalMemoryUsed": {
+    "message": "Gesamter verbrauchter Arbeitsspeicher von Dalamud & Plugins:  {0}",
+    "description": "SettingsTabExperimental.Draw"
+  },
+  "ReShadeHandlingModeDefault": {
+    "message": "Standard",
+    "description": "<>c.<.ctor>b__1_16"
+  },
+  "ReShadeHandlingModeNone": {
+    "message": "Nicht handhaben",
+    "description": "<>c.<.ctor>b__1_16"
   },
   "DalamudSettingsGeneral": {
     "message": "Allgemein",
@@ -1200,7 +1308,7 @@
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingDoMbCollectHint": {
-    "message": "Universalis liefert beim durchstöbern des Marktbretts anonym Daten über die Ingame-Ökonomie. Diese Daten können in keiner Weise an dich gebunden werden und alle profitieren davon!",
+    "message": "Universalis liefert beim Durchstöbern des Marktbretts anonym Daten über die Ingame-Ökonomie. Diese Daten können in keiner Weise an dich gebunden werden und alle profitieren davon!",
     "description": "SettingsTabGeneral..ctor"
   },
   "DalamudSettingsChannelNone": {
@@ -1288,7 +1396,7 @@
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingToggleUiHideDuringCutscenes": {
-    "message": "Plugin-Fenster während Cutscenes verstecken",
+    "message": "Plugin-Fenster während Videosequenzen verstecken",
     "description": "SettingsTabLook..ctor"
   },
   "DalamudSettingToggleUiHideDuringCutscenesHint": {
@@ -1463,6 +1571,66 @@
     "message": "Sortiere nach",
     "description": "Locs.get_SortBy_Label"
   },
+  "InstallerLoadingIndicatorUnknown": {
+    "message": "Mach was, keine Ahnung was!",
+    "description": "Locs.get_LoadingIndicator_Unknown"
+  },
+  "InstallerLoadingIndicatorEnablingSingle": {
+    "message": "Plugin wird aktiviert...",
+    "description": "Locs.get_LoadingIndicator_EnablingSingle"
+  },
+  "InstallerLoadingIndicatorDisablingSingle": {
+    "message": "Plugin wird deaktiviert...",
+    "description": "Locs.get_LoadingIndicator_DisablingSingle"
+  },
+  "InstallerLoadingIndicatorUpdatingSingle": {
+    "message": "Plugin wird aktualisiert...",
+    "description": "Locs.get_LoadingIndicator_UpdatingSingle"
+  },
+  "InstallerLoadingIndicatorUpdatingAll": {
+    "message": "Plugins werden aktualisiert...",
+    "description": "Locs.get_LoadingIndicator_UpdatingAll"
+  },
+  "InstallerLoadingIndicatorInstalling": {
+    "message": "Plugin wird installiert...",
+    "description": "Locs.get_LoadingIndicator_Installing"
+  },
+  "InstallerLoadingIndicatorManagerLoadingRepositoriesTitle": {
+    "message": "Quellen werden geladen...",
+    "description": "Locs.get_LoadingIndicator_ManagerLoadingRepositoriesTitle"
+  },
+  "InstallerLoadingIndicatorManagerLoadingUrl": {
+    "message": "Lade {0}",
+    "description": "Locs.get_LoadingIndicator_ManagerLoadingUrl"
+  },
+  "InstallerLoadingIndicatorManagerLoadingPluginsTitle": {
+    "message": "Installierte Plugins werden geladen...",
+    "description": "Locs.get_LoadingIndicator_ManagerLoadingPluginsTitle"
+  },
+  "InstallerLoadingIndicatorManagerLoadingPlugin": {
+    "message": "Lade {0}",
+    "description": "Locs.get_LoadingIndicator_ManagerLoadingPlugin"
+  },
+  "InstallerLoadingIndicatorManagerLoadingBothTitle": {
+    "message": "Lade Quellen und Plugins...",
+    "description": "Locs.get_LoadingIndicator_ManagerLoadingBothTitle"
+  },
+  "InstallerLoadingIndicatorProfilesLoading": {
+    "message": "Sammlungen werden angewendet...",
+    "description": "Locs.get_LoadingIndicator_ProfilesLoading"
+  },
+  "InstallerLoadingIndicatorStillLoadingLine1": {
+    "message": "Eines deiner Plugins könnte den Installer blockieren.",
+    "description": "Locs.get_LoadingIndicator_StillLoadingLine1"
+  },
+  "InstallerLoadingIndicatorStillLoadingLine2": {
+    "message": "Du kannst versuchen im sicheren Modus neu zu starten und das Plugin zu löschen.",
+    "description": "Locs.get_LoadingIndicator_StillLoadingLine2"
+  },
+  "InstallerLoadingIndicatorActionRestartInSafeMode": {
+    "message": "Im sicheren Modus neu starten",
+    "description": "Locs.get_LoadingIndicator_ActionRestartInSafeMode"
+  },
   "InstallerLoading": {
     "message": "Plugins werden geladen...",
     "description": "Locs.get_TabBody_LoadingPlugins"
@@ -1472,7 +1640,7 @@
     "description": "Locs.get_TabBody_DownloadFailed"
   },
   "InstallerSafeMode": {
-    "message": "Dalamud läuft im Sicheren Modus, starte das Spiel neu um Plugins zu aktivieren.",
+    "message": "Dalamud läuft im sicheren Modus, starte das Spiel neu um Plugins zu aktivieren.",
     "description": "Locs.get_TabBody_SafeMode"
   },
   "InstallerNoPluginsTesting": {
@@ -1800,7 +1968,7 @@
     "description": "Locs.get_PluginButtonToolTip_StartOnBoot"
   },
   "InstallerAutomaticReloading": {
-    "message": "Automatisches neuladen",
+    "message": "Automatisches neu laden",
     "description": "Locs.get_PluginButtonToolTip_AutomaticReloading"
   },
   "InstallerNotifyForErrors": {
@@ -1956,7 +2124,7 @@
     "description": "Locs.UpdateModal_UpdateAvailable"
   },
   "UpdateModalYes": {
-    "message": "Plugin updaten",
+    "message": "Plugin aktualisieren",
     "description": "Locs.get_UpdateModal_Yes"
   },
   "UpdateModalNo": {
@@ -2072,7 +2240,7 @@
     "description": "Locs.get_FeedbackModal_IncludeLastError"
   },
   "InstallerFeedbackIncludeLastErrorHint": {
-    "message": "Diese Option kann dem Plugin-Entwickler helfen, herauszufinden, was genau schief gelaufen ist.",
+    "message": "Diese Option kann dem Plugin-Entwickler helfen, herauszufinden, was genau schiefgelaufen ist.",
     "description": "Locs.get_FeedbackModal_IncludeLastErrorHint"
   },
   "InstallerFeedbackHint": {
@@ -2387,6 +2555,162 @@
     "message": "Ziehe die Benachrichtigungen an die Stelle, an der sie erscheinen sollen.\nLinksklick, um die Position auszuwählen.\nRechtsklick, um ohne Änderungen zu schließen.",
     "description": "<>c.<.cctor>b__2_1"
   },
+  "SingleFontChooserDialogTitle": {
+    "message": "Schriftart wählen...",
+    "description": "Locs.get_Title"
+  },
+  "SingleFontChooserDialogActionOK": {
+    "message": "OK",
+    "description": "Locs.get_ActionOK"
+  },
+  "SingleFontChooserDialogActionCancel": {
+    "message": "Abbrechen",
+    "description": "Locs.get_ActionCancel"
+  },
+  "SingleFontChooserDialogActionRefresh": {
+    "message": "Neu laden",
+    "description": "Locs.get_ActionRefresh"
+  },
+  "SingleFontChooserDialogActionReset": {
+    "message": "Zurücksetzen",
+    "description": "Locs.get_ActionReset"
+  },
+  "SingleFontChooserDialogLabelFont": {
+    "message": "Schriftart:",
+    "description": "Locs.get_LabelFont"
+  },
+  "SingleFontChooserDialogLabelStyle": {
+    "message": "Stil:",
+    "description": "Locs.get_LabelStyle"
+  },
+  "SingleFontChooserDialogLabelSize": {
+    "message": "Größe:",
+    "description": "Locs.get_LabelSize"
+  },
+  "SingleFontChooserDialogLabelLetterSpacing": {
+    "message": "Buchstabenabstand:",
+    "description": "Locs.get_LabelLetterSpacing"
+  },
+  "SingleFontChooserDialogLabelOffset": {
+    "message": "Versatz:",
+    "description": "Locs.get_LabelOffset"
+  },
+  "SingleFontChooserDialogLabelLineHeight": {
+    "message": "Zeilenhöhe:",
+    "description": "Locs.get_LabelLineHeight"
+  },
+  "SingleFontChooserDialogShowAdvancedOptions": {
+    "message": "Erweiterte Optionen anzeigen",
+    "description": "Locs.get_ShowAdvancedOptions"
+  },
+  "SingleFontChooserDialogSelectAFont": {
+    "message": "Schriftart auswählen.",
+    "description": "Locs.get_SelectAFont"
+  },
+  "SingleFontChooserDialogLoadingFont": {
+    "message": "Schrift wird geladen...",
+    "description": "Locs.get_LoadingFont"
+  },
+  "SingleFontChooserDialogLoading": {
+    "message": "Lade...",
+    "description": "Locs.get_Loading"
+  },
+  "SingleFontChooserDialogError": {
+    "message": "Fehler: {0}",
+    "description": "Locs.Error"
+  },
+  "FileDialogActionOK": {
+    "message": "OK",
+    "description": "Locs.get_ActionOK"
+  },
+  "FileDialogActionCancel": {
+    "message": "Abbrechen",
+    "description": "Locs.get_ActionCancel"
+  },
+  "FileDialogActionConfirm": {
+    "message": "Bestätigen",
+    "description": "Locs.get_ActionConfirm"
+  },
+  "FileDialogColumnFileName": {
+    "message": "Dateiname",
+    "description": "Locs.get_ColumnFileName"
+  },
+  "FileDialogColumnType": {
+    "message": "Typ",
+    "description": "Locs.get_ColumnType"
+  },
+  "FileDialogColumnSize": {
+    "message": "Größe",
+    "description": "Locs.get_ColumnSize"
+  },
+  "FileDialogColumnDate": {
+    "message": "Datum",
+    "description": "Locs.get_ColumnDate"
+  },
+  "FileDialogDialogOverrideTitle": {
+    "message": "Die Datei existiert bereits!",
+    "description": "Locs.get_DialogOverrideTitle"
+  },
+  "FileDialogDialogOverrideText": {
+    "message": "Soll die Datei überschrieben werden?",
+    "description": "Locs.get_DialogOverrideText"
+  },
+  "FileDialogHintResetPath": {
+    "message": "Auf aktuelles Verzeichnis zurücksetzen",
+    "description": "Locs.get_HintResetPath"
+  },
+  "FileDialogHintCreateDirectory": {
+    "message": "Verzeichnis erstellen",
+    "description": "Locs.get_HintCreateDirectory"
+  },
+  "FileDialogLabelSearch": {
+    "message": "Suchen:",
+    "description": "Locs.get_LabelSearch"
+  },
+  "FileDialogLabelNewDirectoryName": {
+    "message": "Neuer Verzeichnisname:",
+    "description": "Locs.get_LabelNewDirectoryName"
+  },
+  "FileDialogLabelDirectoryPath": {
+    "message": "Verzeichnispfad:",
+    "description": "Locs.get_LabelDirectoryPath"
+  },
+  "FileDialogLabelFileName": {
+    "message": "Dateiname:",
+    "description": "Locs.get_LabelFileName"
+  },
+  "FileDialogQuickAccessDesktop": {
+    "message": "Desktop",
+    "description": "Locs.get_QuickAccessDesktop"
+  },
+  "FileDialogQuickAccessDocuments": {
+    "message": "Dokumente",
+    "description": "Locs.get_QuickAccessDocuments"
+  },
+  "FileDialogQuickAccessDownloads": {
+    "message": "Downloads",
+    "description": "Locs.get_QuickAccessDownloads"
+  },
+  "FileDialogQuickAccessFavorites": {
+    "message": "Favoriten",
+    "description": "Locs.get_QuickAccessFavorites"
+  },
+  "FileDialogQuickAccessMusic": {
+    "message": "Musik",
+    "description": "Locs.get_QuickAccessMusic"
+  },
+  "FileDialogQuickAccessPictures": {
+    "message": "Bilder",
+    "description": "Locs.get_QuickAccessPictures"
+  },
+  "FileDialogQuickAccessVideos": {
+    "message": "Videos",
+    "description": "Locs.get_QuickAccessVideos"
+  },
+  "FileDialogFilesSelectedCount": {
+    "message": "{0} Dateien ausgewählt",
+    "description": "Locs.FilesSelectedCount"
+  },
   "DalamudWelcome": {
     "message": "Dalamud {0} geladen.",
     "description": "ChatHandlers.PrintWelcomeMessage"
@@ -2434,6 +2758,18 @@
   "SystemMenuSettingsDescription": {
     "message": "Öffnet die Dalamud-Einstellungen.",
     "description": "SystemMenuIntegration.get_LocDalamudSettingsDescription"
+  },
+  "TitleScreenVersionInfoSafeModeTag": {
+    "message": "[SICHER MODUS]",
+    "description": "Locs.get_SafeModeTag"
+  },
+  "TitleScreenVersionInfoOne": {
+    "message": "Dalamud: {0} - 1 Plugin geladen",
+    "description": "Locs.VersionInfo"
+  },
+  "TitleScreenVersionInfoOther": {
+    "message": "Dalamud: {0} - {1} Plugins geladen",
+    "description": "Locs.VersionInfo"
   },
   "CommandHandlerMacroBlocked": {
     "message": "Befehl {0} kann nicht in einem Makro ausgeführt werden.",
