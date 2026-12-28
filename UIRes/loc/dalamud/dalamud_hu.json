@@ -643,6 +643,102 @@
     "message": "A Dalamud csak akkor értesít a bővítmények frissítéseiről, ha éppen tétlen vagy.",
     "description": "ChangelogWindow.Draw"
   },
+  "ChangelogWindowTitle": {
+    "message": "A Dalamud újdonságai",
+    "description": "Locs.get_Title"
+  },
+  "ChangelogWindowStateExplainerIntro": {
+    "message": "Újdonságok és javítások",
+    "description": "Locs.get_StateExplainerIntro"
+  },
+  "ChangelogWindowStateExplainerApiBump": {
+    "message": "Bővítményfrissítések",
+    "description": "Locs.get_StateExplainerApiBump"
+  },
+  "ChangelogWindowStateAskAutoUpdate": {
+    "message": "Automatikus frissítések",
+    "description": "Locs.get_StateAskAutoUpdate"
+  },
+  "ChangelogWindowStateLinks": {
+    "message": "Jó szórakozást!",
+    "description": "Locs.get_StateLinks"
+  },
+  "ChangelogWindowActionNext": {
+    "message": "Tovább",
+    "description": "Locs.get_ActionNext"
+  },
+  "ChangelogWindowExplainerIntroTitle": {
+    "message": "Üdvözöl a Dalamud legújabb kiadása (v{0})!",
+    "description": "Locs.get_ExplainerIntroTitle"
+  },
+  "ChangelogWindowExplainerIntroLine1": {
+    "message": "Ez a változásnapló gyors áttekintést nyújt a legújabb kiadás legfontosabb változtatásairól.",
+    "description": "Locs.get_ExplainerIntroLine1"
+  },
+  "ChangelogWindowExplainerIntroLine2": {
+    "message": "Kattints a Tovább gombra a bővítményfrissítési útmutató megtekintéséhez.",
+    "description": "Locs.get_ExplainerIntroLine2"
+  },
+  "ChangelogWindowExplainerApiBumpLine1": {
+    "message": "Figyelem! A legújabb javítócsomagban intézett változtatások miatt minden bővítmény frissítésre szorul és automatikusan letiltásra kerültek.",
+    "description": "Locs.get_ExplainerApiBumpLine1"
+  },
+  "ChangelogWindowExplainerApiBumpLine2": {
+    "message": "Ez a fő játékfrissítésekhez tartozó szokásos eljárás része.",
+    "description": "Locs.get_ExplainerApiBumpLine2"
+  },
+  "ChangelogWindowExplainerApiBumpLine3": {
+    "message": "A telepített bővítmények frissítéséhez nyisd meg a bővítménytelepítőt és kattints a „Bővítmények frissítése” gombra. A frissíthető bővítmények automatikusan újra engedélyezve lesznek.",
+    "description": "Locs.get_ExplainerApiBumpLine3"
+  },
+  "ChangelogWindowExplainerApiBumpLine4": {
+    "message": "Lehetséges, hogy még nem minden bővítmény alkalmazkodott a legújabb kiadáshoz.",
+    "description": "Locs.get_ExplainerApiBumpLine4"
+  },
+  "ChangelogWindowExplainerApiBumpLine5": {
+    "message": "Ha vörös X-et látsz egy bővítmény ikonján a „Telepített bővítmények” fülön, akkor még várni kell a frissítésére.",
+    "description": "Locs.get_ExplainerApiBumpLine5"
+  },
+  "ChangelogWindowActionEnableAutoUpdates": {
+    "message": "Automatikus frissítések engedélyezése",
+    "description": "Locs.get_ActionEnableAutoUpdates"
+  },
+  "ChangelogWindowActionDisableAutoUpdates": {
+    "message": "Automatikus frissítések letiltása",
+    "description": "Locs.get_ActionDisableAutoUpdates"
+  },
+  "ChangelogWindowLinksLine1": {
+    "message": "Ha hibát tapasztalsz vagy segítségre van szükséged, akkor tekintsd át a GYIK-et. Ha a probléma továbbra is fennáll, akkor keress fel bennünket a Discord-szerverünkön.",
+    "description": "Locs.get_LinksLine1"
+  },
+  "ChangelogWindowLinksLine2": {
+    "message": "Kellemes időtöltést kíván a játékhoz a Dalamud csapata!",
+    "description": "Locs.get_LinksLine2"
+  },
+  "ChangelogWindowActionOpenPluginInstaller": {
+    "message": "Bővítménytelepítő megnyitása",
+    "description": "Locs.get_ActionOpenPluginInstaller"
+  },
+  "ChangelogWindowActionLinkFaq": {
+    "message": "GYIK megtekintése",
+    "description": "Locs.get_ActionLinkFaq"
+  },
+  "ChangelogWindowActionLinkDiscord": {
+    "message": "Csatlakozás a Discord-szerverünkhöz",
+    "description": "Locs.get_ActionLinkDiscord"
+  },
+  "ChangelogWindowActionLinkSupport": {
+    "message": "Támogatás",
+    "description": "Locs.get_ActionLinkSupport"
+  },
+  "ChangelogWindowActionClose": {
+    "message": "Bezárás",
+    "description": "Locs.get_ActionClose"
+  },
+  "ChangelogWindowActionCloseHint": {
+    "message": "Üzenet elrejtése",
+    "description": "Locs.get_ActionCloseHint"
+  },
   "RenameStyleModalTitle": {
     "message": "Stílus átnevezése",
     "description": "StyleEditorWindow.Draw"
@@ -1127,6 +1223,18 @@
     "message": "Kísérleti",
     "description": "SettingsTabExperimental.get_Title"
   },
+  "DalamudSettingsExperimentalTotalMemoryUsed": {
+    "message": "A Dalamud és minden bővítménye által használt teljes memória: {0}",
+    "description": "SettingsTabExperimental.Draw"
+  },
+  "ReShadeHandlingModeDefault": {
+    "message": "Alapértelmezett",
+    "description": "<>c.<.ctor>b__1_16"
+  },
+  "ReShadeHandlingModeNone": {
+    "message": "Ne kezelje",
+    "description": "<>c.<.ctor>b__1_16"
+  },
   "DalamudSettingsGeneral": {
     "message": "Általános",
     "description": "SettingsTabGeneral.get_Title"
@@ -1212,27 +1320,27 @@
     "description": "SettingsTabLook.get_Title"
   },
   "DalamudSettingsGlobalUiScale": {
-    "message": "Globális betűtípus-méretarány",
+    "message": "Globális betűkészlet-méretarány",
     "description": "SettingsTabLook.Draw"
   },
   "DalamudSettingsFontBuildInProgressWithEndingThreeDots": {
-    "message": "Betűtípusok fordítása folyamatban...",
+    "message": "Betűkészletek fordítása folyamatban...",
     "description": "SettingsTabLook.Draw"
   },
   "DalamudSettingsGlobalUiScaleHint": {
-    "message": "Betűtípusok méretezése a XIVLauncherben és a kezelőfelületen – hasznos, ha 4K-s kijelzőt használsz.",
+    "message": "Betűkészletek méretezése a XIVLauncherben és a kezelőfelületen – hasznos, ha 4K-s kijelzőt használsz.",
     "description": "SettingsTabLook.Draw"
   },
   "DalamudSettingsFontBuildFaulted": {
-    "message": "A kért betűtípusok betöltése meghiúsult.",
+    "message": "A kért betűkészletek betöltése meghiúsult.",
     "description": "SettingsTabLook.Draw"
   },
   "DalamudSettingChooseDefaultFont": {
-    "message": "Alapértelmezett betűtípus",
+    "message": "Alapértelmezett betűkészlet",
     "description": "SettingsTabLook.Draw"
   },
   "DalamudSettingResetDefaultFont": {
-    "message": "Alapértelmezett betűtípus alaphelyzetbe állítása",
+    "message": "Alapértelmezett betűkészlet alaphelyzetbe állítása",
     "description": "SettingsTabLook.Draw"
   },
   "DalamudSettingToggleGamepadNavigation": {
@@ -1462,6 +1570,66 @@
   "InstallerSortBy": {
     "message": "Rendezés...",
     "description": "Locs.get_SortBy_Label"
+  },
+  "InstallerLoadingIndicatorUnknown": {
+    "message": "Valami történik!",
+    "description": "Locs.get_LoadingIndicator_Unknown"
+  },
+  "InstallerLoadingIndicatorEnablingSingle": {
+    "message": "Bővítmény engedélyezése…",
+    "description": "Locs.get_LoadingIndicator_EnablingSingle"
+  },
+  "InstallerLoadingIndicatorDisablingSingle": {
+    "message": "Bővítmény letiltása…",
+    "description": "Locs.get_LoadingIndicator_DisablingSingle"
+  },
+  "InstallerLoadingIndicatorUpdatingSingle": {
+    "message": "Bővítmény frissítése...",
+    "description": "Locs.get_LoadingIndicator_UpdatingSingle"
+  },
+  "InstallerLoadingIndicatorUpdatingAll": {
+    "message": "Bővítmények frissítése...",
+    "description": "Locs.get_LoadingIndicator_UpdatingAll"
+  },
+  "InstallerLoadingIndicatorInstalling": {
+    "message": "Bővítmény telepítése…",
+    "description": "Locs.get_LoadingIndicator_Installing"
+  },
+  "InstallerLoadingIndicatorManagerLoadingRepositoriesTitle": {
+    "message": "Tárolók betöltése…",
+    "description": "Locs.get_LoadingIndicator_ManagerLoadingRepositoriesTitle"
+  },
+  "InstallerLoadingIndicatorManagerLoadingUrl": {
+    "message": "A(z) {0} betöltése…",
+    "description": "Locs.get_LoadingIndicator_ManagerLoadingUrl"
+  },
+  "InstallerLoadingIndicatorManagerLoadingPluginsTitle": {
+    "message": "Telepített bővítmények betöltése…",
+    "description": "Locs.get_LoadingIndicator_ManagerLoadingPluginsTitle"
+  },
+  "InstallerLoadingIndicatorManagerLoadingPlugin": {
+    "message": "A(z) {0} betöltése…",
+    "description": "Locs.get_LoadingIndicator_ManagerLoadingPlugin"
+  },
+  "InstallerLoadingIndicatorManagerLoadingBothTitle": {
+    "message": "Tárolók és bővítmények betöltése…",
+    "description": "Locs.get_LoadingIndicator_ManagerLoadingBothTitle"
+  },
+  "InstallerLoadingIndicatorProfilesLoading": {
+    "message": "Gyűjtemények beállításainak feldolgozása…",
+    "description": "Locs.get_LoadingIndicator_ProfilesLoading"
+  },
+  "InstallerLoadingIndicatorStillLoadingLine1": {
+    "message": "Lehetséges, hogy egy bővítmény akadályozza a telepítőt.",
+    "description": "Locs.get_LoadingIndicator_StillLoadingLine1"
+  },
+  "InstallerLoadingIndicatorStillLoadingLine2": {
+    "message": "Próbáld meg újraindítani a játékot csökkentett módban és a bővítmény törlését.",
+    "description": "Locs.get_LoadingIndicator_StillLoadingLine2"
+  },
+  "InstallerLoadingIndicatorActionRestartInSafeMode": {
+    "message": "Újraindítás csökkentett módban",
+    "description": "Locs.get_LoadingIndicator_ActionRestartInSafeMode"
   },
   "InstallerLoading": {
     "message": "Bővítmények betöltése folyamatban...",
@@ -2387,6 +2555,162 @@
     "message": "Fogd és vidd az értesítéseket a kívánt helyre.\nBal egérgomb: kiválasztás.\nJobb egérgomb: módosítások elvetése és bezárás.",
     "description": "<>c.<.cctor>b__2_1"
   },
+  "SingleFontChooserDialogTitle": {
+    "message": "Betűkészlet kiválasztása…",
+    "description": "Locs.get_Title"
+  },
+  "SingleFontChooserDialogActionOK": {
+    "message": "OK",
+    "description": "Locs.get_ActionOK"
+  },
+  "SingleFontChooserDialogActionCancel": {
+    "message": "Mégse",
+    "description": "Locs.get_ActionCancel"
+  },
+  "SingleFontChooserDialogActionRefresh": {
+    "message": "Frissítés",
+    "description": "Locs.get_ActionRefresh"
+  },
+  "SingleFontChooserDialogActionReset": {
+    "message": "Alaphelyzet",
+    "description": "Locs.get_ActionReset"
+  },
+  "SingleFontChooserDialogLabelFont": {
+    "message": "Betűkészlet:",
+    "description": "Locs.get_LabelFont"
+  },
+  "SingleFontChooserDialogLabelStyle": {
+    "message": "Betűstílus:",
+    "description": "Locs.get_LabelStyle"
+  },
+  "SingleFontChooserDialogLabelSize": {
+    "message": "Betűméret:",
+    "description": "Locs.get_LabelSize"
+  },
+  "SingleFontChooserDialogLabelLetterSpacing": {
+    "message": "Betűköz:",
+    "description": "Locs.get_LabelLetterSpacing"
+  },
+  "SingleFontChooserDialogLabelOffset": {
+    "message": "Eltolás:",
+    "description": "Locs.get_LabelOffset"
+  },
+  "SingleFontChooserDialogLabelLineHeight": {
+    "message": "Sormagasság:",
+    "description": "Locs.get_LabelLineHeight"
+  },
+  "SingleFontChooserDialogShowAdvancedOptions": {
+    "message": "Haladó beállítások megjelenítése",
+    "description": "Locs.get_ShowAdvancedOptions"
+  },
+  "SingleFontChooserDialogSelectAFont": {
+    "message": "Válassz ki egy betűkészletet.",
+    "description": "Locs.get_SelectAFont"
+  },
+  "SingleFontChooserDialogLoadingFont": {
+    "message": "Betűkészlet betöltése…",
+    "description": "Locs.get_LoadingFont"
+  },
+  "SingleFontChooserDialogLoading": {
+    "message": "Betöltés folyamatban…",
+    "description": "Locs.get_Loading"
+  },
+  "SingleFontChooserDialogError": {
+    "message": "Hiba: {0}",
+    "description": "Locs.Error"
+  },
+  "FileDialogActionOK": {
+    "message": "OK",
+    "description": "Locs.get_ActionOK"
+  },
+  "FileDialogActionCancel": {
+    "message": "Mégse",
+    "description": "Locs.get_ActionCancel"
+  },
+  "FileDialogActionConfirm": {
+    "message": "Megerősítés",
+    "description": "Locs.get_ActionConfirm"
+  },
+  "FileDialogColumnFileName": {
+    "message": "Fájlnév",
+    "description": "Locs.get_ColumnFileName"
+  },
+  "FileDialogColumnType": {
+    "message": "Típus",
+    "description": "Locs.get_ColumnType"
+  },
+  "FileDialogColumnSize": {
+    "message": "Méret",
+    "description": "Locs.get_ColumnSize"
+  },
+  "FileDialogColumnDate": {
+    "message": "Dátum",
+    "description": "Locs.get_ColumnDate"
+  },
+  "FileDialogDialogOverrideTitle": {
+    "message": "Ez a fájl már létezik.",
+    "description": "Locs.get_DialogOverrideTitle"
+  },
+  "FileDialogDialogOverrideText": {
+    "message": "Szeretnéd felülírni?",
+    "description": "Locs.get_DialogOverrideText"
+  },
+  "FileDialogHintResetPath": {
+    "message": "Visszaállítás a jelenlegi könyvtárra",
+    "description": "Locs.get_HintResetPath"
+  },
+  "FileDialogHintCreateDirectory": {
+    "message": "Könyvtár létrehozása",
+    "description": "Locs.get_HintCreateDirectory"
+  },
+  "FileDialogLabelSearch": {
+    "message": "Keresés:",
+    "description": "Locs.get_LabelSearch"
+  },
+  "FileDialogLabelNewDirectoryName": {
+    "message": "Könyvtár neve:",
+    "description": "Locs.get_LabelNewDirectoryName"
+  },
+  "FileDialogLabelDirectoryPath": {
+    "message": "Könyvtár elérési útvonala:",
+    "description": "Locs.get_LabelDirectoryPath"
+  },
+  "FileDialogLabelFileName": {
+    "message": "Fájlnév:",
+    "description": "Locs.get_LabelFileName"
+  },
+  "FileDialogQuickAccessDesktop": {
+    "message": "Asztal",
+    "description": "Locs.get_QuickAccessDesktop"
+  },
+  "FileDialogQuickAccessDocuments": {
+    "message": "Dokumentumok",
+    "description": "Locs.get_QuickAccessDocuments"
+  },
+  "FileDialogQuickAccessDownloads": {
+    "message": "Letöltések",
+    "description": "Locs.get_QuickAccessDownloads"
+  },
+  "FileDialogQuickAccessFavorites": {
+    "message": "Kedvencek",
+    "description": "Locs.get_QuickAccessFavorites"
+  },
+  "FileDialogQuickAccessMusic": {
+    "message": "Zene",
+    "description": "Locs.get_QuickAccessMusic"
+  },
+  "FileDialogQuickAccessPictures": {
+    "message": "Képek",
+    "description": "Locs.get_QuickAccessPictures"
+  },
+  "FileDialogQuickAccessVideos": {
+    "message": "Videók",
+    "description": "Locs.get_QuickAccessVideos"
+  },
+  "FileDialogFilesSelectedCount": {
+    "message": "{0} fájl kijelölve",
+    "description": "Locs.FilesSelectedCount"
+  },
   "DalamudWelcome": {
     "message": "A Dalamud {0} betöltése sikeresen befejeződött.",
     "description": "ChatHandlers.PrintWelcomeMessage"
@@ -2434,6 +2758,18 @@
   "SystemMenuSettingsDescription": {
     "message": "A Dalamud-beállítások megnyitása.",
     "description": "SystemMenuIntegration.get_LocDalamudSettingsDescription"
+  },
+  "TitleScreenVersionInfoSafeModeTag": {
+    "message": "[CSÖKKENTETT MÓD]",
+    "description": "Locs.get_SafeModeTag"
+  },
+  "TitleScreenVersionInfoOne": {
+    "message": "Dalamud: {0} – 1 bővítmény betöltve",
+    "description": "Locs.VersionInfo"
+  },
+  "TitleScreenVersionInfoOther": {
+    "message": "Dalamud: {0} – {1} bővítmény betöltve",
+    "description": "Locs.VersionInfo"
   },
   "CommandHandlerMacroBlocked": {
     "message": "A(z) {0} parancsot nem lehet makró részeként futtatni.",

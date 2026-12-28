@@ -643,6 +643,102 @@
     "message": "Dalamud brengt u alleen op de hoogte van updates als u niet actief bent.",
     "description": "ChangelogWindow.Draw"
   },
+  "ChangelogWindowTitle": {
+    "message": "What's new in Dalamud?",
+    "description": "Locs.get_Title"
+  },
+  "ChangelogWindowStateExplainerIntro": {
+    "message": "New And Improved",
+    "description": "Locs.get_StateExplainerIntro"
+  },
+  "ChangelogWindowStateExplainerApiBump": {
+    "message": "Plugin Updates",
+    "description": "Locs.get_StateExplainerApiBump"
+  },
+  "ChangelogWindowStateAskAutoUpdate": {
+    "message": "Auto-Updates",
+    "description": "Locs.get_StateAskAutoUpdate"
+  },
+  "ChangelogWindowStateLinks": {
+    "message": "Enjoy!",
+    "description": "Locs.get_StateLinks"
+  },
+  "ChangelogWindowActionNext": {
+    "message": "Next",
+    "description": "Locs.get_ActionNext"
+  },
+  "ChangelogWindowExplainerIntroTitle": {
+    "message": "Welcome to Dalamud v{0}!",
+    "description": "Locs.get_ExplainerIntroTitle"
+  },
+  "ChangelogWindowExplainerIntroLine1": {
+    "message": "This changelog is a quick overview of the most important changes in this version.",
+    "description": "Locs.get_ExplainerIntroLine1"
+  },
+  "ChangelogWindowExplainerIntroLine2": {
+    "message": "Please click next to see a quick guide to updating your plugins.",
+    "description": "Locs.get_ExplainerIntroLine2"
+  },
+  "ChangelogWindowExplainerApiBumpLine1": {
+    "message": "Take care! Due to changes in this patch, all of your plugins need to be updated and were disabled automatically.",
+    "description": "Locs.get_ExplainerApiBumpLine1"
+  },
+  "ChangelogWindowExplainerApiBumpLine2": {
+    "message": "This is normal and required for major game updates.",
+    "description": "Locs.get_ExplainerApiBumpLine2"
+  },
+  "ChangelogWindowExplainerApiBumpLine3": {
+    "message": "To update your plugins, open the plugin installer and click 'update plugins'. Updated plugins should update and then re-enable themselves.",
+    "description": "Locs.get_ExplainerApiBumpLine3"
+  },
+  "ChangelogWindowExplainerApiBumpLine4": {
+    "message": "Please keep in mind that not all of your plugins may already be updated for the new version.",
+    "description": "Locs.get_ExplainerApiBumpLine4"
+  },
+  "ChangelogWindowExplainerApiBumpLine5": {
+    "message": "If some plugins are displayed with a red cross in the 'Installed Plugins' tab, they may not yet be available.",
+    "description": "Locs.get_ExplainerApiBumpLine5"
+  },
+  "ChangelogWindowActionEnableAutoUpdates": {
+    "message": "Enable auto-updates",
+    "description": "Locs.get_ActionEnableAutoUpdates"
+  },
+  "ChangelogWindowActionDisableAutoUpdates": {
+    "message": "Disable auto-updates",
+    "description": "Locs.get_ActionDisableAutoUpdates"
+  },
+  "ChangelogWindowLinksLine1": {
+    "message": "If you note any issues or need help, please check the FAQ, and reach out on our Discord if you need help.",
+    "description": "Locs.get_LinksLine1"
+  },
+  "ChangelogWindowLinksLine2": {
+    "message": "Enjoy your time with the game and Dalamud!",
+    "description": "Locs.get_LinksLine2"
+  },
+  "ChangelogWindowActionOpenPluginInstaller": {
+    "message": "Open Plugin Installer",
+    "description": "Locs.get_ActionOpenPluginInstaller"
+  },
+  "ChangelogWindowActionLinkFaq": {
+    "message": "See the FAQ",
+    "description": "Locs.get_ActionLinkFaq"
+  },
+  "ChangelogWindowActionLinkDiscord": {
+    "message": "Join our Discord server",
+    "description": "Locs.get_ActionLinkDiscord"
+  },
+  "ChangelogWindowActionLinkSupport": {
+    "message": "Support what we care about",
+    "description": "Locs.get_ActionLinkSupport"
+  },
+  "ChangelogWindowActionClose": {
+    "message": "Close",
+    "description": "Locs.get_ActionClose"
+  },
+  "ChangelogWindowActionCloseHint": {
+    "message": "I don't care about this",
+    "description": "Locs.get_ActionCloseHint"
+  },
   "RenameStyleModalTitle": {
     "message": "Stijl hernoemen",
     "description": "StyleEditorWindow.Draw"
@@ -1127,6 +1223,18 @@
     "message": "Experimenteel",
     "description": "SettingsTabExperimental.get_Title"
   },
+  "DalamudSettingsExperimentalTotalMemoryUsed": {
+    "message": "Total memory used by Dalamud & Plugins:  {0}",
+    "description": "SettingsTabExperimental.Draw"
+  },
+  "ReShadeHandlingModeDefault": {
+    "message": "Default",
+    "description": "<>c.<.ctor>b__1_16"
+  },
+  "ReShadeHandlingModeNone": {
+    "message": "Do not handle",
+    "description": "<>c.<.ctor>b__1_16"
+  },
   "DalamudSettingsGeneral": {
     "message": "Algemeen",
     "description": "SettingsTabGeneral.get_Title"
@@ -1462,6 +1570,66 @@
   "InstallerSortBy": {
     "message": "Sorteren op",
     "description": "Locs.get_SortBy_Label"
+  },
+  "InstallerLoadingIndicatorUnknown": {
+    "message": "Doing something, not sure what!",
+    "description": "Locs.get_LoadingIndicator_Unknown"
+  },
+  "InstallerLoadingIndicatorEnablingSingle": {
+    "message": "Enabling plugin...",
+    "description": "Locs.get_LoadingIndicator_EnablingSingle"
+  },
+  "InstallerLoadingIndicatorDisablingSingle": {
+    "message": "Disabling plugin...",
+    "description": "Locs.get_LoadingIndicator_DisablingSingle"
+  },
+  "InstallerLoadingIndicatorUpdatingSingle": {
+    "message": "Updating plugin...",
+    "description": "Locs.get_LoadingIndicator_UpdatingSingle"
+  },
+  "InstallerLoadingIndicatorUpdatingAll": {
+    "message": "Updating plugins...",
+    "description": "Locs.get_LoadingIndicator_UpdatingAll"
+  },
+  "InstallerLoadingIndicatorInstalling": {
+    "message": "Installing plugin...",
+    "description": "Locs.get_LoadingIndicator_Installing"
+  },
+  "InstallerLoadingIndicatorManagerLoadingRepositoriesTitle": {
+    "message": "Loading repositories...",
+    "description": "Locs.get_LoadingIndicator_ManagerLoadingRepositoriesTitle"
+  },
+  "InstallerLoadingIndicatorManagerLoadingUrl": {
+    "message": "Loading {0}",
+    "description": "Locs.get_LoadingIndicator_ManagerLoadingUrl"
+  },
+  "InstallerLoadingIndicatorManagerLoadingPluginsTitle": {
+    "message": "Loading installed plugins...",
+    "description": "Locs.get_LoadingIndicator_ManagerLoadingPluginsTitle"
+  },
+  "InstallerLoadingIndicatorManagerLoadingPlugin": {
+    "message": "Loading {0}",
+    "description": "Locs.get_LoadingIndicator_ManagerLoadingPlugin"
+  },
+  "InstallerLoadingIndicatorManagerLoadingBothTitle": {
+    "message": "Loading repositories and plugins...",
+    "description": "Locs.get_LoadingIndicator_ManagerLoadingBothTitle"
+  },
+  "InstallerLoadingIndicatorProfilesLoading": {
+    "message": "Collections are being applied...",
+    "description": "Locs.get_LoadingIndicator_ProfilesLoading"
+  },
+  "InstallerLoadingIndicatorStillLoadingLine1": {
+    "message": "One of your plugins may be blocking the installer.",
+    "description": "Locs.get_LoadingIndicator_StillLoadingLine1"
+  },
+  "InstallerLoadingIndicatorStillLoadingLine2": {
+    "message": "You can try restarting in safe mode, and deleting the plugin.",
+    "description": "Locs.get_LoadingIndicator_StillLoadingLine2"
+  },
+  "InstallerLoadingIndicatorActionRestartInSafeMode": {
+    "message": "Restart in Safe Mode",
+    "description": "Locs.get_LoadingIndicator_ActionRestartInSafeMode"
   },
   "InstallerLoading": {
     "message": "Plugins laden...",
@@ -2387,6 +2555,162 @@
     "message": "Drag to move the notifications to where you would like them to appear.\nLeft-click to select the position.\nRight-click to close without making changes.",
     "description": "<>c.<.cctor>b__2_1"
   },
+  "SingleFontChooserDialogTitle": {
+    "message": "Choose a font...",
+    "description": "Locs.get_Title"
+  },
+  "SingleFontChooserDialogActionOK": {
+    "message": "OK",
+    "description": "Locs.get_ActionOK"
+  },
+  "SingleFontChooserDialogActionCancel": {
+    "message": "Cancel",
+    "description": "Locs.get_ActionCancel"
+  },
+  "SingleFontChooserDialogActionRefresh": {
+    "message": "Refresh",
+    "description": "Locs.get_ActionRefresh"
+  },
+  "SingleFontChooserDialogActionReset": {
+    "message": "Reset",
+    "description": "Locs.get_ActionReset"
+  },
+  "SingleFontChooserDialogLabelFont": {
+    "message": "Font:",
+    "description": "Locs.get_LabelFont"
+  },
+  "SingleFontChooserDialogLabelStyle": {
+    "message": "Style:",
+    "description": "Locs.get_LabelStyle"
+  },
+  "SingleFontChooserDialogLabelSize": {
+    "message": "Size:",
+    "description": "Locs.get_LabelSize"
+  },
+  "SingleFontChooserDialogLabelLetterSpacing": {
+    "message": "Letter Spacing:",
+    "description": "Locs.get_LabelLetterSpacing"
+  },
+  "SingleFontChooserDialogLabelOffset": {
+    "message": "Offset:",
+    "description": "Locs.get_LabelOffset"
+  },
+  "SingleFontChooserDialogLabelLineHeight": {
+    "message": "Line Height:",
+    "description": "Locs.get_LabelLineHeight"
+  },
+  "SingleFontChooserDialogShowAdvancedOptions": {
+    "message": "Show advanced options",
+    "description": "Locs.get_ShowAdvancedOptions"
+  },
+  "SingleFontChooserDialogSelectAFont": {
+    "message": "Select a font.",
+    "description": "Locs.get_SelectAFont"
+  },
+  "SingleFontChooserDialogLoadingFont": {
+    "message": "Loading font...",
+    "description": "Locs.get_LoadingFont"
+  },
+  "SingleFontChooserDialogLoading": {
+    "message": "Loading...",
+    "description": "Locs.get_Loading"
+  },
+  "SingleFontChooserDialogError": {
+    "message": "Error: {0}",
+    "description": "Locs.Error"
+  },
+  "FileDialogActionOK": {
+    "message": "OK",
+    "description": "Locs.get_ActionOK"
+  },
+  "FileDialogActionCancel": {
+    "message": "Cancel",
+    "description": "Locs.get_ActionCancel"
+  },
+  "FileDialogActionConfirm": {
+    "message": "Confirm",
+    "description": "Locs.get_ActionConfirm"
+  },
+  "FileDialogColumnFileName": {
+    "message": "File Name",
+    "description": "Locs.get_ColumnFileName"
+  },
+  "FileDialogColumnType": {
+    "message": "Type",
+    "description": "Locs.get_ColumnType"
+  },
+  "FileDialogColumnSize": {
+    "message": "Size",
+    "description": "Locs.get_ColumnSize"
+  },
+  "FileDialogColumnDate": {
+    "message": "Date",
+    "description": "Locs.get_ColumnDate"
+  },
+  "FileDialogDialogOverrideTitle": {
+    "message": "The file already exists!",
+    "description": "Locs.get_DialogOverrideTitle"
+  },
+  "FileDialogDialogOverrideText": {
+    "message": "Would you like to overwrite it?",
+    "description": "Locs.get_DialogOverrideText"
+  },
+  "FileDialogHintResetPath": {
+    "message": "Reset to current directory",
+    "description": "Locs.get_HintResetPath"
+  },
+  "FileDialogHintCreateDirectory": {
+    "message": "Create Directory",
+    "description": "Locs.get_HintCreateDirectory"
+  },
+  "FileDialogLabelSearch": {
+    "message": "Search:",
+    "description": "Locs.get_LabelSearch"
+  },
+  "FileDialogLabelNewDirectoryName": {
+    "message": "New Directory Name:",
+    "description": "Locs.get_LabelNewDirectoryName"
+  },
+  "FileDialogLabelDirectoryPath": {
+    "message": "Directory Path:",
+    "description": "Locs.get_LabelDirectoryPath"
+  },
+  "FileDialogLabelFileName": {
+    "message": "File Name:",
+    "description": "Locs.get_LabelFileName"
+  },
+  "FileDialogQuickAccessDesktop": {
+    "message": "Desktop",
+    "description": "Locs.get_QuickAccessDesktop"
+  },
+  "FileDialogQuickAccessDocuments": {
+    "message": "Documents",
+    "description": "Locs.get_QuickAccessDocuments"
+  },
+  "FileDialogQuickAccessDownloads": {
+    "message": "Downloads",
+    "description": "Locs.get_QuickAccessDownloads"
+  },
+  "FileDialogQuickAccessFavorites": {
+    "message": "Favorites",
+    "description": "Locs.get_QuickAccessFavorites"
+  },
+  "FileDialogQuickAccessMusic": {
+    "message": "Music",
+    "description": "Locs.get_QuickAccessMusic"
+  },
+  "FileDialogQuickAccessPictures": {
+    "message": "Pictures",
+    "description": "Locs.get_QuickAccessPictures"
+  },
+  "FileDialogQuickAccessVideos": {
+    "message": "Videos",
+    "description": "Locs.get_QuickAccessVideos"
+  },
+  "FileDialogFilesSelectedCount": {
+    "message": "{0} files selected",
+    "description": "Locs.FilesSelectedCount"
+  },
   "DalamudWelcome": {
     "message": "Dalamud {0} geladen.",
     "description": "ChatHandlers.PrintWelcomeMessage"
@@ -2434,6 +2758,18 @@
   "SystemMenuSettingsDescription": {
     "message": "Opens the Dalamud Settings.",
     "description": "SystemMenuIntegration.get_LocDalamudSettingsDescription"
+  },
+  "TitleScreenVersionInfoSafeModeTag": {
+    "message": "[SAFE MODE]",
+    "description": "Locs.get_SafeModeTag"
+  },
+  "TitleScreenVersionInfoOne": {
+    "message": "Dalamud: {0} - 1 plugin loaded",
+    "description": "Locs.VersionInfo"
+  },
+  "TitleScreenVersionInfoOther": {
+    "message": "Dalamud: {0} - {1} plugins loaded",
+    "description": "Locs.VersionInfo"
   },
   "CommandHandlerMacroBlocked": {
     "message": "Command {0} cannot be run in a macro.",
