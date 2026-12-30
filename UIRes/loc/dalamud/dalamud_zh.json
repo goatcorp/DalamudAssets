@@ -971,6 +971,46 @@
     "message": "关于",
     "description": "SettingsTabAbout.get_Title"
   },
+  "DalamudSettingsAudio": {
+    "message": "Sound",
+    "description": "SettingsTabAudio.get_Title"
+  },
+  "DalamudSettingsAudioHint": {
+    "message": "Here, you can change the volume of plugins or mute them. This applies on top of the game's sound settings, set up in the System Configuration window.",
+    "description": "SettingsTabAudio.Draw"
+  },
+  "DalamudSettingsAudioDisclaimer": {
+    "message": "Plugins appear here once they play sound using Dalamud. You can also add them yourself.",
+    "description": "SettingsTabAudio.Draw"
+  },
+  "DalamudSettingsAudioDisclaimer2": {
+    "message": "Some plugins may play sound via other means, which may not be reflected here.",
+    "description": "SettingsTabAudio.Draw"
+  },
+  "DalamudSettingsAudioEmpty": {
+    "message": "No plugin has played sound through Dalamud yet.",
+    "description": "SettingsTabAudio.DrawEmptyHint"
+  },
+  "DalamudSettingsAudioUnknownPlugin": {
+    "message": "Unknown plugin",
+    "description": "SettingsTabAudio.GetPluginName"
+  },
+  "DalamudSettingsAudioRemove": {
+    "message": "Remove this override",
+    "description": "SettingsTabAudio.DrawRows"
+  },
+  "DalamudSettingsAudioMute": {
+    "message": "Mute this plugin",
+    "description": "SettingsTabAudio.DrawMute"
+  },
+  "DalamudSettingsAudioUnmute": {
+    "message": "Unmute this plugin",
+    "description": "SettingsTabAudio.DrawMute"
+  },
+  "DalamudSettingsAudioAdd": {
+    "message": "Add new override",
+    "description": "SettingsTabAudio.DrawAddButton"
+  },
   "DalamudSettingsAutoUpdates": {
     "message": "自动更新",
     "description": "SettingsTabAutoUpdates.get_Title"

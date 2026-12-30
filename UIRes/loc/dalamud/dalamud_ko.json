@@ -644,99 +644,99 @@
     "description": "ChangelogWindow.Draw"
   },
   "ChangelogWindowTitle": {
-    "message": "What's new in Dalamud?",
+    "message": "Dalamud의 새로운 소식",
     "description": "Locs.get_Title"
   },
   "ChangelogWindowStateExplainerIntro": {
-    "message": "New And Improved",
+    "message": "새롭게 개선된 기능",
     "description": "Locs.get_StateExplainerIntro"
   },
   "ChangelogWindowStateExplainerApiBump": {
-    "message": "Plugin Updates",
+    "message": "플러그인 업데이트",
     "description": "Locs.get_StateExplainerApiBump"
   },
   "ChangelogWindowStateAskAutoUpdate": {
-    "message": "Auto-Updates",
+    "message": "자동 업데이트",
     "description": "Locs.get_StateAskAutoUpdate"
   },
   "ChangelogWindowStateLinks": {
-    "message": "Enjoy!",
+    "message": "즐거운 시간 되세요!",
     "description": "Locs.get_StateLinks"
   },
   "ChangelogWindowActionNext": {
-    "message": "Next",
+    "message": "다음",
     "description": "Locs.get_ActionNext"
   },
   "ChangelogWindowExplainerIntroTitle": {
-    "message": "Welcome to Dalamud v{0}!",
+    "message": "Dalamud v{0}에 오신 것을 환영합니다!",
     "description": "Locs.get_ExplainerIntroTitle"
   },
   "ChangelogWindowExplainerIntroLine1": {
-    "message": "This changelog is a quick overview of the most important changes in this version.",
+    "message": "이 업데이트 로그는 이번 버전의 가장 중요한 변경 사항을 간략히 정리한 것입니다.",
     "description": "Locs.get_ExplainerIntroLine1"
   },
   "ChangelogWindowExplainerIntroLine2": {
-    "message": "Please click next to see a quick guide to updating your plugins.",
+    "message": "플러그인 업데이트에 관한 간단한 안내를 보려면 '다음'을 클릭하세요.",
     "description": "Locs.get_ExplainerIntroLine2"
   },
   "ChangelogWindowExplainerApiBumpLine1": {
-    "message": "Take care! Due to changes in this patch, all of your plugins need to be updated and were disabled automatically.",
+    "message": "주의하세요! 이번 패치의 변경 사항으로 인해 모든 플러그인을 업데이트해야 하며, 자동으로 비활성화되었습니다.",
     "description": "Locs.get_ExplainerApiBumpLine1"
   },
   "ChangelogWindowExplainerApiBumpLine2": {
-    "message": "This is normal and required for major game updates.",
+    "message": "이는 대규모 게임 업데이트 시 필요한 정상적인 절차입니다.",
     "description": "Locs.get_ExplainerApiBumpLine2"
   },
   "ChangelogWindowExplainerApiBumpLine3": {
-    "message": "To update your plugins, open the plugin installer and click 'update plugins'. Updated plugins should update and then re-enable themselves.",
+    "message": "플러그인을 업데이트하려면 플러그인 인스톨러를 열고 '플러그인 업데이트'를 클릭하세요. 업데이트가 준비된 플러그인은 업데이트 후 자동으로 다시 활성화됩니다.",
     "description": "Locs.get_ExplainerApiBumpLine3"
   },
   "ChangelogWindowExplainerApiBumpLine4": {
-    "message": "Please keep in mind that not all of your plugins may already be updated for the new version.",
+    "message": "모든 플러그인이 아직 새 버전에 맞게 업데이트되지 않았을 수 있으니 유의해 주세요.",
     "description": "Locs.get_ExplainerApiBumpLine4"
   },
   "ChangelogWindowExplainerApiBumpLine5": {
-    "message": "If some plugins are displayed with a red cross in the 'Installed Plugins' tab, they may not yet be available.",
+    "message": "'설치된 플러그인' 탭에서 빨간색 X 표시가 나타나는 플러그인은 아직 사용할 수 없을 수 있습니다.",
     "description": "Locs.get_ExplainerApiBumpLine5"
   },
   "ChangelogWindowActionEnableAutoUpdates": {
-    "message": "Enable auto-updates",
+    "message": "자동 업데이트 사용",
     "description": "Locs.get_ActionEnableAutoUpdates"
   },
   "ChangelogWindowActionDisableAutoUpdates": {
-    "message": "Disable auto-updates",
+    "message": "자동 업데이트 사용 안 함",
     "description": "Locs.get_ActionDisableAutoUpdates"
   },
   "ChangelogWindowLinksLine1": {
-    "message": "If you note any issues or need help, please check the FAQ, and reach out on our Discord if you need help.",
+    "message": "문제를 발견하거나 도움이 필요하면 먼저 FAQ를 확인해 주시고, 추가 지원이 필요하면 Discord로 문의해 주세요.",
     "description": "Locs.get_LinksLine1"
   },
   "ChangelogWindowLinksLine2": {
-    "message": "Enjoy your time with the game and Dalamud!",
+    "message": "게임과 Dalamud로 즐거운 시간 보내세요!",
     "description": "Locs.get_LinksLine2"
   },
   "ChangelogWindowActionOpenPluginInstaller": {
-    "message": "Open Plugin Installer",
+    "message": "플러그인 인스톨러 열기",
     "description": "Locs.get_ActionOpenPluginInstaller"
   },
   "ChangelogWindowActionLinkFaq": {
-    "message": "See the FAQ",
+    "message": "FAQ 보기",
     "description": "Locs.get_ActionLinkFaq"
   },
   "ChangelogWindowActionLinkDiscord": {
-    "message": "Join our Discord server",
+    "message": "Discord 서버에 참가",
     "description": "Locs.get_ActionLinkDiscord"
   },
   "ChangelogWindowActionLinkSupport": {
-    "message": "Support what we care about",
+    "message": "우리가 지지하는 곳에 후원하기",
     "description": "Locs.get_ActionLinkSupport"
   },
   "ChangelogWindowActionClose": {
-    "message": "Close",
+    "message": "닫기",
     "description": "Locs.get_ActionClose"
   },
   "ChangelogWindowActionCloseHint": {
-    "message": "I don't care about this",
+    "message": "관심 없어요",
     "description": "Locs.get_ActionCloseHint"
   },
   "RenameStyleModalTitle": {
@@ -970,6 +970,46 @@
   "DalamudAbout": {
     "message": "정보",
     "description": "SettingsTabAbout.get_Title"
+  },
+  "DalamudSettingsAudio": {
+    "message": "Sound",
+    "description": "SettingsTabAudio.get_Title"
+  },
+  "DalamudSettingsAudioHint": {
+    "message": "Here, you can change the volume of plugins or mute them. This applies on top of the game's sound settings, set up in the System Configuration window.",
+    "description": "SettingsTabAudio.Draw"
+  },
+  "DalamudSettingsAudioDisclaimer": {
+    "message": "Plugins appear here once they play sound using Dalamud. You can also add them yourself.",
+    "description": "SettingsTabAudio.Draw"
+  },
+  "DalamudSettingsAudioDisclaimer2": {
+    "message": "Some plugins may play sound via other means, which may not be reflected here.",
+    "description": "SettingsTabAudio.Draw"
+  },
+  "DalamudSettingsAudioEmpty": {
+    "message": "No plugin has played sound through Dalamud yet.",
+    "description": "SettingsTabAudio.DrawEmptyHint"
+  },
+  "DalamudSettingsAudioUnknownPlugin": {
+    "message": "Unknown plugin",
+    "description": "SettingsTabAudio.GetPluginName"
+  },
+  "DalamudSettingsAudioRemove": {
+    "message": "Remove this override",
+    "description": "SettingsTabAudio.DrawRows"
+  },
+  "DalamudSettingsAudioMute": {
+    "message": "Mute this plugin",
+    "description": "SettingsTabAudio.DrawMute"
+  },
+  "DalamudSettingsAudioUnmute": {
+    "message": "Unmute this plugin",
+    "description": "SettingsTabAudio.DrawMute"
+  },
+  "DalamudSettingsAudioAdd": {
+    "message": "Add new override",
+    "description": "SettingsTabAudio.DrawAddButton"
   },
   "DalamudSettingsAutoUpdates": {
     "message": "자동 업데이트",
@@ -1224,15 +1264,15 @@
     "description": "SettingsTabExperimental.get_Title"
   },
   "DalamudSettingsExperimentalTotalMemoryUsed": {
-    "message": "Total memory used by Dalamud & Plugins:  {0}",
+    "message": "Dalamud 및 플러그인 총 메모리 사용량: {0}",
     "description": "SettingsTabExperimental.Draw"
   },
   "ReShadeHandlingModeDefault": {
-    "message": "Default",
+    "message": "기본값",
     "description": "<>c.<.ctor>b__1_16"
   },
   "ReShadeHandlingModeNone": {
-    "message": "Do not handle",
+    "message": "처리 안 함",
     "description": "<>c.<.ctor>b__1_16"
   },
   "DalamudSettingsGeneral": {
@@ -1572,63 +1612,63 @@
     "description": "Locs.get_SortBy_Label"
   },
   "InstallerLoadingIndicatorUnknown": {
-    "message": "Doing something, not sure what!",
+    "message": "무언가 작업 중이지만, 정확히 무엇인지는 모르겠습니다!",
     "description": "Locs.get_LoadingIndicator_Unknown"
   },
   "InstallerLoadingIndicatorEnablingSingle": {
-    "message": "Enabling plugin...",
+    "message": "플러그인 활성화 중...",
     "description": "Locs.get_LoadingIndicator_EnablingSingle"
   },
   "InstallerLoadingIndicatorDisablingSingle": {
-    "message": "Disabling plugin...",
+    "message": "플러그인 비활성화 중...",
     "description": "Locs.get_LoadingIndicator_DisablingSingle"
   },
   "InstallerLoadingIndicatorUpdatingSingle": {
-    "message": "Updating plugin...",
+    "message": "플러그인 업데이트 중...",
     "description": "Locs.get_LoadingIndicator_UpdatingSingle"
   },
   "InstallerLoadingIndicatorUpdatingAll": {
-    "message": "Updating plugins...",
+    "message": "플러그인 업데이트 중...",
     "description": "Locs.get_LoadingIndicator_UpdatingAll"
   },
   "InstallerLoadingIndicatorInstalling": {
-    "message": "Installing plugin...",
+    "message": "플러그인 설치 중...",
     "description": "Locs.get_LoadingIndicator_Installing"
   },
   "InstallerLoadingIndicatorManagerLoadingRepositoriesTitle": {
-    "message": "Loading repositories...",
+    "message": "저장소 로드 중...",
     "description": "Locs.get_LoadingIndicator_ManagerLoadingRepositoriesTitle"
   },
   "InstallerLoadingIndicatorManagerLoadingUrl": {
-    "message": "Loading {0}",
+    "message": "로드 중: {0}",
     "description": "Locs.get_LoadingIndicator_ManagerLoadingUrl"
   },
   "InstallerLoadingIndicatorManagerLoadingPluginsTitle": {
-    "message": "Loading installed plugins...",
+    "message": "설치된 플러그인 로드 중...",
     "description": "Locs.get_LoadingIndicator_ManagerLoadingPluginsTitle"
   },
   "InstallerLoadingIndicatorManagerLoadingPlugin": {
-    "message": "Loading {0}",
+    "message": "로드 중: {0}",
     "description": "Locs.get_LoadingIndicator_ManagerLoadingPlugin"
   },
   "InstallerLoadingIndicatorManagerLoadingBothTitle": {
-    "message": "Loading repositories and plugins...",
+    "message": "저장소 및 플러그인 로드 중...",
     "description": "Locs.get_LoadingIndicator_ManagerLoadingBothTitle"
   },
   "InstallerLoadingIndicatorProfilesLoading": {
-    "message": "Collections are being applied...",
+    "message": "컬렉션 적용 중...",
     "description": "Locs.get_LoadingIndicator_ProfilesLoading"
   },
   "InstallerLoadingIndicatorStillLoadingLine1": {
-    "message": "One of your plugins may be blocking the installer.",
+    "message": "설치된 플러그인 중 하나가 인스톨러를 막고 있을 수 있습니다.",
     "description": "Locs.get_LoadingIndicator_StillLoadingLine1"
   },
   "InstallerLoadingIndicatorStillLoadingLine2": {
-    "message": "You can try restarting in safe mode, and deleting the plugin.",
+    "message": "안전 모드로 다시 시작해 해당 플러그인을 삭제해 보세요.",
     "description": "Locs.get_LoadingIndicator_StillLoadingLine2"
   },
   "InstallerLoadingIndicatorActionRestartInSafeMode": {
-    "message": "Restart in Safe Mode",
+    "message": "안전 모드로 다시 시작",
     "description": "Locs.get_LoadingIndicator_ActionRestartInSafeMode"
   },
   "InstallerLoading": {
@@ -2556,159 +2596,159 @@
     "description": "<>c.<.cctor>b__2_1"
   },
   "SingleFontChooserDialogTitle": {
-    "message": "Choose a font...",
+    "message": "폰트 선택...",
     "description": "Locs.get_Title"
   },
   "SingleFontChooserDialogActionOK": {
-    "message": "OK",
+    "message": "확인",
     "description": "Locs.get_ActionOK"
   },
   "SingleFontChooserDialogActionCancel": {
-    "message": "Cancel",
+    "message": "취소",
     "description": "Locs.get_ActionCancel"
   },
   "SingleFontChooserDialogActionRefresh": {
-    "message": "Refresh",
+    "message": "새로 고침",
     "description": "Locs.get_ActionRefresh"
   },
   "SingleFontChooserDialogActionReset": {
-    "message": "Reset",
+    "message": "초기화",
     "description": "Locs.get_ActionReset"
   },
   "SingleFontChooserDialogLabelFont": {
-    "message": "Font:",
+    "message": "폰트:",
     "description": "Locs.get_LabelFont"
   },
   "SingleFontChooserDialogLabelStyle": {
-    "message": "Style:",
+    "message": "스타일:",
     "description": "Locs.get_LabelStyle"
   },
   "SingleFontChooserDialogLabelSize": {
-    "message": "Size:",
+    "message": "크기:",
     "description": "Locs.get_LabelSize"
   },
   "SingleFontChooserDialogLabelLetterSpacing": {
-    "message": "Letter Spacing:",
+    "message": "자간:",
     "description": "Locs.get_LabelLetterSpacing"
   },
   "SingleFontChooserDialogLabelOffset": {
-    "message": "Offset:",
+    "message": "오프셋:",
     "description": "Locs.get_LabelOffset"
   },
   "SingleFontChooserDialogLabelLineHeight": {
-    "message": "Line Height:",
+    "message": "줄 간격:",
     "description": "Locs.get_LabelLineHeight"
   },
   "SingleFontChooserDialogShowAdvancedOptions": {
-    "message": "Show advanced options",
+    "message": "고급 옵션 표시",
     "description": "Locs.get_ShowAdvancedOptions"
   },
   "SingleFontChooserDialogSelectAFont": {
-    "message": "Select a font.",
+    "message": "폰트를 선택하세요.",
     "description": "Locs.get_SelectAFont"
   },
   "SingleFontChooserDialogLoadingFont": {
-    "message": "Loading font...",
+    "message": "폰트 불러오는 중...",
     "description": "Locs.get_LoadingFont"
   },
   "SingleFontChooserDialogLoading": {
-    "message": "Loading...",
+    "message": "불러오는 중...",
     "description": "Locs.get_Loading"
   },
   "SingleFontChooserDialogError": {
-    "message": "Error: {0}",
+    "message": "오류: {0}",
     "description": "Locs.Error"
   },
   "FileDialogActionOK": {
-    "message": "OK",
+    "message": "확인",
     "description": "Locs.get_ActionOK"
   },
   "FileDialogActionCancel": {
-    "message": "Cancel",
+    "message": "취소",
     "description": "Locs.get_ActionCancel"
   },
   "FileDialogActionConfirm": {
-    "message": "Confirm",
+    "message": "확인",
     "description": "Locs.get_ActionConfirm"
   },
   "FileDialogColumnFileName": {
-    "message": "File Name",
+    "message": "파일 이름",
     "description": "Locs.get_ColumnFileName"
   },
   "FileDialogColumnType": {
-    "message": "Type",
+    "message": "유형",
     "description": "Locs.get_ColumnType"
   },
   "FileDialogColumnSize": {
-    "message": "Size",
+    "message": "크기",
     "description": "Locs.get_ColumnSize"
   },
   "FileDialogColumnDate": {
-    "message": "Date",
+    "message": "날짜",
     "description": "Locs.get_ColumnDate"
   },
   "FileDialogDialogOverrideTitle": {
-    "message": "The file already exists!",
+    "message": "파일이 이미 존재합니다!",
     "description": "Locs.get_DialogOverrideTitle"
   },
   "FileDialogDialogOverrideText": {
-    "message": "Would you like to overwrite it?",
+    "message": "덮어쓰시겠습니까?",
     "description": "Locs.get_DialogOverrideText"
   },
   "FileDialogHintResetPath": {
-    "message": "Reset to current directory",
+    "message": "현재 폴더로 초기화",
     "description": "Locs.get_HintResetPath"
   },
   "FileDialogHintCreateDirectory": {
-    "message": "Create Directory",
+    "message": "새 폴더 만들기",
     "description": "Locs.get_HintCreateDirectory"
   },
   "FileDialogLabelSearch": {
-    "message": "Search:",
+    "message": "검색:",
     "description": "Locs.get_LabelSearch"
   },
   "FileDialogLabelNewDirectoryName": {
-    "message": "New Directory Name:",
+    "message": "새 폴더 이름:",
     "description": "Locs.get_LabelNewDirectoryName"
   },
   "FileDialogLabelDirectoryPath": {
-    "message": "Directory Path:",
+    "message": "폴더 경로:",
     "description": "Locs.get_LabelDirectoryPath"
   },
   "FileDialogLabelFileName": {
-    "message": "File Name:",
+    "message": "파일 이름:",
     "description": "Locs.get_LabelFileName"
   },
   "FileDialogQuickAccessDesktop": {
-    "message": "Desktop",
+    "message": "바탕 화면",
     "description": "Locs.get_QuickAccessDesktop"
   },
   "FileDialogQuickAccessDocuments": {
-    "message": "Documents",
+    "message": "문서",
     "description": "Locs.get_QuickAccessDocuments"
   },
   "FileDialogQuickAccessDownloads": {
-    "message": "Downloads",
+    "message": "다운로드",
     "description": "Locs.get_QuickAccessDownloads"
   },
   "FileDialogQuickAccessFavorites": {
-    "message": "Favorites",
+    "message": "즐겨찾기",
     "description": "Locs.get_QuickAccessFavorites"
   },
   "FileDialogQuickAccessMusic": {
-    "message": "Music",
+    "message": "음악",
     "description": "Locs.get_QuickAccessMusic"
   },
   "FileDialogQuickAccessPictures": {
-    "message": "Pictures",
+    "message": "사진",
     "description": "Locs.get_QuickAccessPictures"
   },
   "FileDialogQuickAccessVideos": {
-    "message": "Videos",
+    "message": "동영상",
     "description": "Locs.get_QuickAccessVideos"
   },
   "FileDialogFilesSelectedCount": {
-    "message": "{0} files selected",
+    "message": "{0}개 파일 선택됨",
     "description": "Locs.FilesSelectedCount"
   },
   "DalamudWelcome": {
@@ -2760,15 +2800,15 @@
     "description": "SystemMenuIntegration.get_LocDalamudSettingsDescription"
   },
   "TitleScreenVersionInfoSafeModeTag": {
-    "message": "[SAFE MODE]",
+    "message": "[안전 모드]",
     "description": "Locs.get_SafeModeTag"
   },
   "TitleScreenVersionInfoOne": {
-    "message": "Dalamud: {0} - 1 plugin loaded",
+    "message": "Dalamud: {0} - 플러그인 1개 로드됨",
     "description": "Locs.VersionInfo"
   },
   "TitleScreenVersionInfoOther": {
-    "message": "Dalamud: {0} - {1} plugins loaded",
+    "message": "Dalamud: {0} - 플러그인 {1}개 로드됨",
     "description": "Locs.VersionInfo"
   },
   "CommandHandlerMacroBlocked": {

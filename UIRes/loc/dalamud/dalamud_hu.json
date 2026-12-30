@@ -971,6 +971,46 @@
     "message": "Névjegy",
     "description": "SettingsTabAbout.get_Title"
   },
+  "DalamudSettingsAudio": {
+    "message": "Hang",
+    "description": "SettingsTabAudio.get_Title"
+  },
+  "DalamudSettingsAudioHint": {
+    "message": "Bővítmények hangerejének módosítása vagy elnémítása. Ezek a beállítások a játék hangerő-beállításaira halmozódnak, amelyet a System Configuration („rendszerkonfiguráció”) ablakban lehet személyre szabni.",
+    "description": "SettingsTabAudio.Draw"
+  },
+  "DalamudSettingsAudioDisclaimer": {
+    "message": "Csak azon bővítmények jelennek meg ebben a listában, amelyek korábban már játszottak le hangot a Dalamudon keresztül, vagy amelyeket kézileg felvettek rá.",
+    "description": "SettingsTabAudio.Draw"
+  },
+  "DalamudSettingsAudioDisclaimer2": {
+    "message": "Lehetséges, hogy bizonyos bővítmények nem szabványos módon játszanak le hangokat – ezen hangokat nem feltétlenül lehet itt beállítani.",
+    "description": "SettingsTabAudio.Draw"
+  },
+  "DalamudSettingsAudioEmpty": {
+    "message": "Még egy bővítmény sem játszott le hangot a Dalamud használatával.",
+    "description": "SettingsTabAudio.DrawEmptyHint"
+  },
+  "DalamudSettingsAudioUnknownPlugin": {
+    "message": "Ismeretlen bővítmény",
+    "description": "SettingsTabAudio.GetPluginName"
+  },
+  "DalamudSettingsAudioRemove": {
+    "message": "Felülbírálási szabály eltávolítása",
+    "description": "SettingsTabAudio.DrawRows"
+  },
+  "DalamudSettingsAudioMute": {
+    "message": "Bővítmény némítása",
+    "description": "SettingsTabAudio.DrawMute"
+  },
+  "DalamudSettingsAudioUnmute": {
+    "message": "Bővítmény némításának feloldása",
+    "description": "SettingsTabAudio.DrawMute"
+  },
+  "DalamudSettingsAudioAdd": {
+    "message": "Új felülbírálási szabály",
+    "description": "SettingsTabAudio.DrawAddButton"
+  },
   "DalamudSettingsAutoUpdates": {
     "message": "Automatikus frissítések",
     "description": "SettingsTabAutoUpdates.get_Title"
