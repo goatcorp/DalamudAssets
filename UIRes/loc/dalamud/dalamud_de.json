@@ -971,6 +971,46 @@
     "message": "Über Dalamud",
     "description": "SettingsTabAbout.get_Title"
   },
+  "DalamudSettingsAudio": {
+    "message": "Sound",
+    "description": "SettingsTabAudio.get_Title"
+  },
+  "DalamudSettingsAudioHint": {
+    "message": "Hier kannst du die Lautstärke der Plugins ändern oder stummschalten. Dies gilt zusätzlich zu den Soundeinstellungen des Spiels, die im Fenster Systemkonfiguration eingerichtet wurden.",
+    "description": "SettingsTabAudio.Draw"
+  },
+  "DalamudSettingsAudioDisclaimer": {
+    "message": "Plugins erscheinen hier, sobald sie über Dalamud Sound abspielen. Du kannst sie aber auch selbst hinzufügen.",
+    "description": "SettingsTabAudio.Draw"
+  },
+  "DalamudSettingsAudioDisclaimer2": {
+    "message": "Einige Plugins können Sound auf andere Weise abspielen, weshalb sie hier nicht angezeigt werden.",
+    "description": "SettingsTabAudio.Draw"
+  },
+  "DalamudSettingsAudioEmpty": {
+    "message": "Bisher hat kein Plugin Sound durch Dalamud abgespielt.",
+    "description": "SettingsTabAudio.DrawEmptyHint"
+  },
+  "DalamudSettingsAudioUnknownPlugin": {
+    "message": "Unbekanntes Plugin",
+    "description": "SettingsTabAudio.GetPluginName"
+  },
+  "DalamudSettingsAudioRemove": {
+    "message": "Diese Überschreibung entfernen",
+    "description": "SettingsTabAudio.DrawRows"
+  },
+  "DalamudSettingsAudioMute": {
+    "message": "Dieses Plugin stummschalten",
+    "description": "SettingsTabAudio.DrawMute"
+  },
+  "DalamudSettingsAudioUnmute": {
+    "message": "Dieses Plugin nicht mehr stummschalten",
+    "description": "SettingsTabAudio.DrawMute"
+  },
+  "DalamudSettingsAudioAdd": {
+    "message": "Neue Überschreibung hinzufügen",
+    "description": "SettingsTabAudio.DrawAddButton"
+  },
   "DalamudSettingsAutoUpdates": {
     "message": "Automatische Updates",
     "description": "SettingsTabAutoUpdates.get_Title"
