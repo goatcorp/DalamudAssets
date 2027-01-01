@@ -972,43 +972,43 @@
     "description": "SettingsTabAbout.get_Title"
   },
   "DalamudSettingsAudio": {
-    "message": "Sound",
+    "message": "사운드",
     "description": "SettingsTabAudio.get_Title"
   },
   "DalamudSettingsAudioHint": {
-    "message": "Here, you can change the volume of plugins or mute them. This applies on top of the game's sound settings, set up in the System Configuration window.",
+    "message": "플러그인의 볼륨을 조절하거나 음소거할 수 있습니다. 이 설정은 게임의 시스템 환경 설정 창에 지정된 사운드 설정과 함께 적용됩니다.",
     "description": "SettingsTabAudio.Draw"
   },
   "DalamudSettingsAudioDisclaimer": {
-    "message": "Plugins appear here once they play sound using Dalamud. You can also add them yourself.",
+    "message": "플러그인이 Dalamud를 통해 소리를 재생하면 여기에 표시됩니다. 직접 추가할 수도 있습니다.",
     "description": "SettingsTabAudio.Draw"
   },
   "DalamudSettingsAudioDisclaimer2": {
-    "message": "Some plugins may play sound via other means, which may not be reflected here.",
+    "message": "일부 플러그인은 다른 방식으로 소리를 재생할 수 있으며, 이러한 소리는 여기에 반영되지 않을 수 있습니다.",
     "description": "SettingsTabAudio.Draw"
   },
   "DalamudSettingsAudioEmpty": {
-    "message": "No plugin has played sound through Dalamud yet.",
+    "message": "아직 Dalamud를 통해 소리를 재생한 플러그인이 없습니다.",
     "description": "SettingsTabAudio.DrawEmptyHint"
   },
   "DalamudSettingsAudioUnknownPlugin": {
-    "message": "Unknown plugin",
+    "message": "알 수 없는 플러그인",
     "description": "SettingsTabAudio.GetPluginName"
   },
   "DalamudSettingsAudioRemove": {
-    "message": "Remove this override",
+    "message": "개별 설정 제거",
     "description": "SettingsTabAudio.DrawRows"
   },
   "DalamudSettingsAudioMute": {
-    "message": "Mute this plugin",
+    "message": "이 플러그인 음소거",
     "description": "SettingsTabAudio.DrawMute"
   },
   "DalamudSettingsAudioUnmute": {
-    "message": "Unmute this plugin",
+    "message": "이 플러그인 음소거 해제",
     "description": "SettingsTabAudio.DrawMute"
   },
   "DalamudSettingsAudioAdd": {
-    "message": "Add new override",
+    "message": "개별 설정 추가",
     "description": "SettingsTabAudio.DrawAddButton"
   },
   "DalamudSettingsAutoUpdates": {
