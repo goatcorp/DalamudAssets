@@ -53,7 +53,7 @@
   },
   "DalamudInstallerPluginChangelogHelp": {
     "message": "查閲插件更新日誌",
-    "description": "<>c__DisplayClass65_0.<PrintUpdatedPlugins>b__0"
+    "description": "<>c__DisplayClass80_0.<PrintUpdatedPlugins>b__0"
   },
   "InstallerUpdateStatusPending": {
     "message": "擱置中",
@@ -69,6 +69,10 @@
   },
   "InstallerUpdateStatusFailedLoad": {
     "message": "載入失敗",
+    "description": "PluginUpdateStatus.LocalizeUpdateStatusKind"
+  },
+  "InstallerUpdateStatusBusy": {
+    "message": "Still loading or unloading",
     "description": "PluginUpdateStatus.LocalizeUpdateStatusKind"
   },
   "InstallerUpdateStatusSuccess": {
@@ -119,6 +123,10 @@
     "message": "正在啟用合集「{0}」...",
     "description": "PluginManagementCommandHandler.HandleProfileOperation"
   },
+  "ProfileCommandsWaitingForBoot": {
+    "message": "Some plugins are still loading. This command may not run right-away.",
+    "description": "PluginManagementCommandHandler.HandleProfileOperation"
+  },
   "PluginCommandsFailed": {
     "message": "插件「{0}」先前曾載入/卸載失敗，因此不會繼續執行。",
     "description": "PluginManagementCommandHandler.HandlePluginOperation"
@@ -138,6 +146,22 @@
   "PluginCommandsDisabling": {
     "message": "正在停用插件「{0}」……",
     "description": "PluginManagementCommandHandler.HandlePluginOperation"
+  },
+  "PluginCommandsDeferred": {
+    "message": "Plugin \"{0}\" is still loading or unloading. {1}",
+    "description": "PluginManagementCommandHandler.PrintIfDeferred"
+  },
+  "PluginCommandsDeferredEnable": {
+    "message": "It will be enabled after the process completes.",
+    "description": "PluginManagementCommandHandler.OnEnablePlugin"
+  },
+  "PluginCommandsDeferredDisable": {
+    "message": "It will be disabled after the process completes.",
+    "description": "PluginManagementCommandHandler.OnDisablePlugin"
+  },
+  "PluginCommandsDeferredToggle": {
+    "message": "It will be toggled after the process completes.",
+    "description": "PluginManagementCommandHandler.OnTogglePlugin"
   },
   "ProfileCommandsNotFound": {
     "message": "找不到合集「{0}」。",
@@ -855,17 +879,17 @@
     "message": "Dalamud 設置",
     "description": "SettingsWindow.get_Title"
   },
-  "DalamudSettingsSearchPlaceholder": {
-    "message": "搜尋設置……",
-    "description": "SettingsWindow.Draw"
-  },
   "DalamudSettingsSaveBlocked": {
     "message": "Some settings have invalid values and cannot be saved.",
     "description": "SettingsWindow.Draw"
   },
+  "DalamudSettingsSearchPlaceholder": {
+    "message": "搜尋設置……",
+    "description": "SettingsWindow.DrawSearchBox"
+  },
   "DalamudSettingsSearchResults": {
     "message": "搜尋結果",
-    "description": "SettingsWindow.DrawSearchResults"
+    "description": "SettingsWindow.DrawHeader"
   },
   "DalamudSettingsNoSearchResultsFound": {
     "message": "未找到結果……",
@@ -1081,11 +1105,11 @@
   },
   "DalamudSettingsAutoUpdateOptInNeverUpdate": {
     "message": "永遠停用更新",
-    "description": "SettingsTabAutoUpdates.<Draw>g__OptKindToString|13_5"
+    "description": "SettingsTabAutoUpdates.<Draw>g__OptKindToString|15_5"
   },
   "DalamudSettingsAutoUpdateOptInAlwaysUpdate": {
     "message": "始終保持更新",
-    "description": "SettingsTabAutoUpdates.<Draw>g__OptKindToString|13_5"
+    "description": "SettingsTabAutoUpdates.<Draw>g__OptKindToString|15_5"
   },
   "DalamudSettingsBadge": {
     "message": "徽章",
@@ -1137,26 +1161,26 @@
   },
   "DalamudSettingsBadgeCornerTopRight": {
     "message": "Top right",
-    "description": "<>c.<.ctor>b__10_4"
+    "description": "<>c.<.ctor>b__12_4"
   },
   "DalamudSettingsBadgeCornerTopLeft": {
     "message": "Top left",
-    "description": "<>c.<.ctor>b__10_4"
+    "description": "<>c.<.ctor>b__12_4"
   },
   "DalamudSettingsBadgeCornerBottomRight": {
     "message": "Bottom right",
-    "description": "<>c.<.ctor>b__10_4"
+    "description": "<>c.<.ctor>b__12_4"
   },
   "DalamudSettingsBadgeCornerBottomLeft": {
     "message": "Bottom left",
-    "description": "<>c.<.ctor>b__10_4"
+    "description": "<>c.<.ctor>b__12_4"
   },
   "DalamudSettingsServerInfoBar": {
     "message": "伺服器資訊欄",
     "description": "SettingsTabDtr.get_Title"
   },
   "DalamudSettingServerInfoBarHint": {
-    "message": "外掛程式可以把額外的資訊放到你的伺服器資訊欄裡(可以看到世界和時間)。\n你可以在這裡重新排序和停用這些資訊。",
+    "message": "Plugins can put additional information into your server information bar (where world & time can be seen).\nYou can reorder and disable these here.",
     "description": "SettingsTabDtr.Draw"
   },
   "DalamudSettingServerInfoBarDidNone": {
@@ -1177,6 +1201,10 @@
   },
   "DalamudSettingServerInfoBarDirectionHint": {
     "message": "如果啟用了此選項，伺服器資訊欄的元件將會向右擴展而不是向左擴展。",
+    "description": "SettingsTabDtr.Draw"
+  },
+  "DalamudSettingServerInfoBarDirectionCheckboxLabel": {
+    "message": "Swap Direction",
     "description": "SettingsTabDtr.Draw"
   },
   "DalamudSettingEnableDeveloperMode": {
@@ -1353,7 +1381,7 @@
   },
   "DalamudSettingsChannelNone": {
     "message": "請勿選擇「無」。",
-    "description": "<>c.<.ctor>b__7_2"
+    "description": "<>c.<.ctor>b__9_2"
   },
   "DalamudSettingsVisual": {
     "message": "界面外觀",
@@ -1615,14 +1643,6 @@
     "message": "Doing something, not sure what!",
     "description": "Locs.get_LoadingIndicator_Unknown"
   },
-  "InstallerLoadingIndicatorEnablingSingle": {
-    "message": "Enabling plugin...",
-    "description": "Locs.get_LoadingIndicator_EnablingSingle"
-  },
-  "InstallerLoadingIndicatorDisablingSingle": {
-    "message": "Disabling plugin...",
-    "description": "Locs.get_LoadingIndicator_DisablingSingle"
-  },
   "InstallerLoadingIndicatorUpdatingSingle": {
     "message": "Updating plugin...",
     "description": "Locs.get_LoadingIndicator_UpdatingSingle"
@@ -1639,29 +1659,17 @@
     "message": "Loading repositories...",
     "description": "Locs.get_LoadingIndicator_ManagerLoadingRepositoriesTitle"
   },
-  "InstallerLoadingIndicatorManagerLoadingUrl": {
-    "message": "Loading {0}",
-    "description": "Locs.get_LoadingIndicator_ManagerLoadingUrl"
-  },
   "InstallerLoadingIndicatorManagerLoadingPluginsTitle": {
     "message": "Loading installed plugins...",
     "description": "Locs.get_LoadingIndicator_ManagerLoadingPluginsTitle"
-  },
-  "InstallerLoadingIndicatorManagerLoadingPlugin": {
-    "message": "Loading {0}",
-    "description": "Locs.get_LoadingIndicator_ManagerLoadingPlugin"
-  },
-  "InstallerLoadingIndicatorManagerLoadingBothTitle": {
-    "message": "Loading repositories and plugins...",
-    "description": "Locs.get_LoadingIndicator_ManagerLoadingBothTitle"
   },
   "InstallerLoadingIndicatorProfilesLoading": {
     "message": "Collections are being applied...",
     "description": "Locs.get_LoadingIndicator_ProfilesLoading"
   },
-  "InstallerLoadingIndicatorStillLoadingLine1": {
-    "message": "One of your plugins may be blocking the installer.",
-    "description": "Locs.get_LoadingIndicator_StillLoadingLine1"
+  "InstallerLoadingIndicatorSlowBootLine1": {
+    "message": "One of your plugins is taking a long time to load.",
+    "description": "Locs.get_LoadingIndicator_SlowBootLine1"
   },
   "InstallerLoadingIndicatorStillLoadingLine2": {
     "message": "You can try restarting in safe mode, and deleting the plugin.",
@@ -1678,6 +1686,14 @@
   "InstallerDownloadFailed": {
     "message": "下載失敗。",
     "description": "Locs.get_TabBody_DownloadFailed"
+  },
+  "InstallerUnreadablePlugins": {
+    "message": "Some installed plugins could not be read.\nPlease check the logs for errors or reach out for help.",
+    "description": "Locs.get_TabBody_UnreadablePlugins"
+  },
+  "InstallerBannerDismiss": {
+    "message": "Dismiss",
+    "description": "Locs.get_Banner_Dismiss"
   },
   "InstallerSafeMode": {
     "message": "Dalamud 目前處於安全模式，請重新啟動以啟用插件。",
@@ -1746,6 +1762,10 @@
   "InstallerInstalled": {
     "message": " （已安裝）",
     "description": "Locs.get_PluginTitleMod_Installed"
+  },
+  "InstallerPluginLoading": {
+    "message": " (loading)",
+    "description": "Locs.get_PluginTitleMod_Loading"
   },
   "InstallerDisabled": {
     "message": " （已停用）",
@@ -1943,13 +1963,21 @@
     "message": "插件加载失敗。請聯絡開發者以取得更多資訊。",
     "description": "Locs.get_PluginBody_LoadFailed"
   },
+  "InstallerUnloadFailedPluginBody": {
+    "message": "This plugin failed to unload. You may have to restart the game before it can be loaded again.",
+    "description": "Locs.get_PluginBody_UnloadFailed"
+  },
   "InstallerBannedPluginBody ": {
     "message": "此插件由於不相容性而被自動停用，且不再可用。",
     "description": "Locs.get_PluginBody_Banned"
   },
-  "InstallerPolicyPluginBody ": {
-    "message": "此類型插件的載入已被手動停用。",
-    "description": "Locs.get_PluginBody_Policy"
+  "InstallerPolicyNotLoadedPluginBody": {
+    "message": "This plugin was not loaded, as plugins of this type are currently blocked from loading.",
+    "description": "Locs.get_PluginBody_PolicyNotLoaded"
+  },
+  "InstallerPolicyCannotEnablePluginBody": {
+    "message": "This plugin cannot be enabled, as plugins of this type are currently blocked from loading.",
+    "description": "Locs.get_PluginBody_PolicyCannotEnable"
   },
   "InstallerBannedPluginBodyReason ": {
     "message": "此外掛程式已被自動停用： {0}",
@@ -2058,6 +2086,26 @@
   "InstallerButtonSafeModeTooltip": {
     "message": "無法在安全模式下啟用插件。",
     "description": "Locs.get_PluginButtonToolTip_SafeMode"
+  },
+  "InstallerButtonPolicyTooltip": {
+    "message": "Plugins of this type are currently blocked from loading.",
+    "description": "Locs.get_PluginButtonToolTip_Policy"
+  },
+  "InstallerButtonWaitingForBootTooltip": {
+    "message": "Please wait until all plugins have finished loading.",
+    "description": "Locs.get_PluginButtonToolTip_WaitingForBoot"
+  },
+  "InstallerButtonStillLoadingTooltip": {
+    "message": "This plugin is still loading.",
+    "description": "Locs.get_PluginButtonToolTip_StillLoading"
+  },
+  "InstallerButtonBusyTooltip": {
+    "message": "This plugin is still loading or unloading.",
+    "description": "Locs.get_PluginButtonToolTip_Busy"
+  },
+  "InstallerButtonWaitingForToggleTooltip": {
+    "message": "Please wait until all plugins have been enabled or disabled.",
+    "description": "Locs.get_PluginButtonToolTip_WaitingForToggle"
   },
   "InstallerSingleProfileDisabled": {
     "message": "包含此插件的合集「{0}」已停用。\n請在合集管理頁中啟用合集以單獨切換此插件。",
@@ -2296,7 +2344,7 @@
     "description": "Locs.get_FeedbackModal_NotificationError"
   },
   "InstallerTestingWarning": {
-    "message": "Warning###InstallerTestingWarning",
+    "message": "Warning",
     "description": "Locs.get_TestingWarningModal_Title"
   },
   "InstallerTestingWarningDowngradeBody": {
@@ -2304,7 +2352,7 @@
     "description": "Locs.get_TestingWarningModal_DowngradeBody"
   },
   "InstallerDeletePluginConfigWarning": {
-    "message": "Warning###InstallerDeletePluginConfigWarning",
+    "message": "Warning",
     "description": "Locs.get_DeletePluginConfigWarningModal_Title"
   },
   "InstallerDeletePluginConfigWarningExplainTesting": {
@@ -2518,6 +2566,10 @@
   "ProfileManagerNotInstalled": {
     "message": "{0} (未安裝)",
     "description": "Locs.NotInstalled"
+  },
+  "ProfileManagerStillLoading": {
+    "message": "{0} (Loading)",
+    "description": "Locs.StillLoading"
   },
   "ProfileManagerPickerInNCollections": {
     "message": "(in {0} other collections)",

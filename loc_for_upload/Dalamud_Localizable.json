@@ -53,7 +53,7 @@
   },
   "DalamudInstallerPluginChangelogHelp": {
     "message": "Open plugin changelogs",
-    "description": "<>c__DisplayClass65_0.<PrintUpdatedPlugins>b__0"
+    "description": "<>c__DisplayClass80_0.<PrintUpdatedPlugins>b__0"
   },
   "InstallerUpdateStatusPending": {
     "message": "Pending",
@@ -69,6 +69,10 @@
   },
   "InstallerUpdateStatusFailedLoad": {
     "message": "Load failed",
+    "description": "PluginUpdateStatus.LocalizeUpdateStatusKind"
+  },
+  "InstallerUpdateStatusBusy": {
+    "message": "Still loading or unloading",
     "description": "PluginUpdateStatus.LocalizeUpdateStatusKind"
   },
   "InstallerUpdateStatusSuccess": {
@@ -119,6 +123,10 @@
     "message": "Enabling collection \"{0}\"...",
     "description": "PluginManagementCommandHandler.HandleProfileOperation"
   },
+  "ProfileCommandsWaitingForBoot": {
+    "message": "Some plugins are still loading. This command may not run right-away.",
+    "description": "PluginManagementCommandHandler.HandleProfileOperation"
+  },
   "PluginCommandsFailed": {
     "message": "Plugin \"{0}\" has previously failed to load/unload, not continuing.",
     "description": "PluginManagementCommandHandler.HandlePluginOperation"
@@ -138,6 +146,22 @@
   "PluginCommandsDisabling": {
     "message": "Disabling plugin \"{0}\"...",
     "description": "PluginManagementCommandHandler.HandlePluginOperation"
+  },
+  "PluginCommandsDeferred": {
+    "message": "Plugin \"{0}\" is still loading or unloading. {1}",
+    "description": "PluginManagementCommandHandler.PrintIfDeferred"
+  },
+  "PluginCommandsDeferredEnable": {
+    "message": "It will be enabled after the process completes.",
+    "description": "PluginManagementCommandHandler.OnEnablePlugin"
+  },
+  "PluginCommandsDeferredDisable": {
+    "message": "It will be disabled after the process completes.",
+    "description": "PluginManagementCommandHandler.OnDisablePlugin"
+  },
+  "PluginCommandsDeferredToggle": {
+    "message": "It will be toggled after the process completes.",
+    "description": "PluginManagementCommandHandler.OnTogglePlugin"
   },
   "ProfileCommandsNotFound": {
     "message": "Collection \"{0}\" not found.",
@@ -855,17 +879,17 @@
     "message": "Dalamud Settings",
     "description": "SettingsWindow.get_Title"
   },
-  "DalamudSettingsSearchPlaceholder": {
-    "message": "Search for settings...",
-    "description": "SettingsWindow.Draw"
-  },
   "DalamudSettingsSaveBlocked": {
     "message": "Some settings have invalid values and cannot be saved.",
     "description": "SettingsWindow.Draw"
   },
+  "DalamudSettingsSearchPlaceholder": {
+    "message": "Search for settings...",
+    "description": "SettingsWindow.DrawSearchBox"
+  },
   "DalamudSettingsSearchResults": {
     "message": "Search Results",
-    "description": "SettingsWindow.DrawSearchResults"
+    "description": "SettingsWindow.DrawHeader"
   },
   "DalamudSettingsNoSearchResultsFound": {
     "message": "No results found...",
@@ -1081,11 +1105,11 @@
   },
   "DalamudSettingsAutoUpdateOptInNeverUpdate": {
     "message": "Never update this",
-    "description": "SettingsTabAutoUpdates.<Draw>g__OptKindToString|13_5"
+    "description": "SettingsTabAutoUpdates.<Draw>g__OptKindToString|15_5"
   },
   "DalamudSettingsAutoUpdateOptInAlwaysUpdate": {
     "message": "Always update this",
-    "description": "SettingsTabAutoUpdates.<Draw>g__OptKindToString|13_5"
+    "description": "SettingsTabAutoUpdates.<Draw>g__OptKindToString|15_5"
   },
   "DalamudSettingsBadge": {
     "message": "Badges",
@@ -1137,26 +1161,26 @@
   },
   "DalamudSettingsBadgeCornerTopRight": {
     "message": "Top right",
-    "description": "<>c.<.ctor>b__10_4"
+    "description": "<>c.<.ctor>b__12_4"
   },
   "DalamudSettingsBadgeCornerTopLeft": {
     "message": "Top left",
-    "description": "<>c.<.ctor>b__10_4"
+    "description": "<>c.<.ctor>b__12_4"
   },
   "DalamudSettingsBadgeCornerBottomRight": {
     "message": "Bottom right",
-    "description": "<>c.<.ctor>b__10_4"
+    "description": "<>c.<.ctor>b__12_4"
   },
   "DalamudSettingsBadgeCornerBottomLeft": {
     "message": "Bottom left",
-    "description": "<>c.<.ctor>b__10_4"
+    "description": "<>c.<.ctor>b__12_4"
   },
   "DalamudSettingsServerInfoBar": {
     "message": "Server Info Bar",
     "description": "SettingsTabDtr.get_Title"
   },
   "DalamudSettingServerInfoBarHint": {
-    "message": "Plugins can put additional information into your server information bar(where world & time can be seen).\nYou can reorder and disable these here.",
+    "message": "Plugins can put additional information into your server information bar (where world & time can be seen).\nYou can reorder and disable these here.",
     "description": "SettingsTabDtr.Draw"
   },
   "DalamudSettingServerInfoBarDidNone": {
@@ -1177,6 +1201,10 @@
   },
   "DalamudSettingServerInfoBarDirectionHint": {
     "message": "If checked, the Server Info Bar elements will expand to the right instead of the left.",
+    "description": "SettingsTabDtr.Draw"
+  },
+  "DalamudSettingServerInfoBarDirectionCheckboxLabel": {
+    "message": "Swap Direction",
     "description": "SettingsTabDtr.Draw"
   },
   "DalamudSettingEnableDeveloperMode": {
@@ -1353,7 +1381,7 @@
   },
   "DalamudSettingsChannelNone": {
     "message": "Do not pick \"None\".",
-    "description": "<>c.<.ctor>b__7_2"
+    "description": "<>c.<.ctor>b__9_2"
   },
   "DalamudSettingsVisual": {
     "message": "Look & Feel",
@@ -1615,14 +1643,6 @@
     "message": "Doing something, not sure what!",
     "description": "Locs.get_LoadingIndicator_Unknown"
   },
-  "InstallerLoadingIndicatorEnablingSingle": {
-    "message": "Enabling plugin...",
-    "description": "Locs.get_LoadingIndicator_EnablingSingle"
-  },
-  "InstallerLoadingIndicatorDisablingSingle": {
-    "message": "Disabling plugin...",
-    "description": "Locs.get_LoadingIndicator_DisablingSingle"
-  },
   "InstallerLoadingIndicatorUpdatingSingle": {
     "message": "Updating plugin...",
     "description": "Locs.get_LoadingIndicator_UpdatingSingle"
@@ -1639,29 +1659,17 @@
     "message": "Loading repositories...",
     "description": "Locs.get_LoadingIndicator_ManagerLoadingRepositoriesTitle"
   },
-  "InstallerLoadingIndicatorManagerLoadingUrl": {
-    "message": "Loading {0}",
-    "description": "Locs.get_LoadingIndicator_ManagerLoadingUrl"
-  },
   "InstallerLoadingIndicatorManagerLoadingPluginsTitle": {
     "message": "Loading installed plugins...",
     "description": "Locs.get_LoadingIndicator_ManagerLoadingPluginsTitle"
-  },
-  "InstallerLoadingIndicatorManagerLoadingPlugin": {
-    "message": "Loading {0}",
-    "description": "Locs.get_LoadingIndicator_ManagerLoadingPlugin"
-  },
-  "InstallerLoadingIndicatorManagerLoadingBothTitle": {
-    "message": "Loading repositories and plugins...",
-    "description": "Locs.get_LoadingIndicator_ManagerLoadingBothTitle"
   },
   "InstallerLoadingIndicatorProfilesLoading": {
     "message": "Collections are being applied...",
     "description": "Locs.get_LoadingIndicator_ProfilesLoading"
   },
-  "InstallerLoadingIndicatorStillLoadingLine1": {
-    "message": "One of your plugins may be blocking the installer.",
-    "description": "Locs.get_LoadingIndicator_StillLoadingLine1"
+  "InstallerLoadingIndicatorSlowBootLine1": {
+    "message": "One of your plugins is taking a long time to load.",
+    "description": "Locs.get_LoadingIndicator_SlowBootLine1"
   },
   "InstallerLoadingIndicatorStillLoadingLine2": {
     "message": "You can try restarting in safe mode, and deleting the plugin.",
@@ -1678,6 +1686,14 @@
   "InstallerDownloadFailed": {
     "message": "Download failed.",
     "description": "Locs.get_TabBody_DownloadFailed"
+  },
+  "InstallerUnreadablePlugins": {
+    "message": "Some installed plugins could not be read.\nPlease check the logs for errors or reach out for help.",
+    "description": "Locs.get_TabBody_UnreadablePlugins"
+  },
+  "InstallerBannerDismiss": {
+    "message": "Dismiss",
+    "description": "Locs.get_Banner_Dismiss"
   },
   "InstallerSafeMode": {
     "message": "Dalamud is running in Plugin Safe Mode, restart to activate plugins.",
@@ -1746,6 +1762,10 @@
   "InstallerInstalled": {
     "message": " (installed)",
     "description": "Locs.get_PluginTitleMod_Installed"
+  },
+  "InstallerPluginLoading": {
+    "message": " (loading)",
+    "description": "Locs.get_PluginTitleMod_Loading"
   },
   "InstallerDisabled": {
     "message": " (disabled)",
@@ -1943,13 +1963,21 @@
     "message": "This plugin failed to load. Please contact the author for more information.",
     "description": "Locs.get_PluginBody_LoadFailed"
   },
+  "InstallerUnloadFailedPluginBody": {
+    "message": "This plugin failed to unload. You may have to restart the game before it can be loaded again.",
+    "description": "Locs.get_PluginBody_UnloadFailed"
+  },
   "InstallerBannedPluginBody ": {
     "message": "This plugin was automatically disabled due to incompatibilities and is not available.",
     "description": "Locs.get_PluginBody_Banned"
   },
-  "InstallerPolicyPluginBody ": {
-    "message": "Plugin loads for this type of plugin were manually disabled.",
-    "description": "Locs.get_PluginBody_Policy"
+  "InstallerPolicyNotLoadedPluginBody": {
+    "message": "This plugin was not loaded, as plugins of this type are currently blocked from loading.",
+    "description": "Locs.get_PluginBody_PolicyNotLoaded"
+  },
+  "InstallerPolicyCannotEnablePluginBody": {
+    "message": "This plugin cannot be enabled, as plugins of this type are currently blocked from loading.",
+    "description": "Locs.get_PluginBody_PolicyCannotEnable"
   },
   "InstallerBannedPluginBodyReason ": {
     "message": "This plugin was automatically disabled: {0}",
@@ -2058,6 +2086,26 @@
   "InstallerButtonSafeModeTooltip": {
     "message": "Cannot enable plugins in safe mode.",
     "description": "Locs.get_PluginButtonToolTip_SafeMode"
+  },
+  "InstallerButtonPolicyTooltip": {
+    "message": "Plugins of this type are currently blocked from loading.",
+    "description": "Locs.get_PluginButtonToolTip_Policy"
+  },
+  "InstallerButtonWaitingForBootTooltip": {
+    "message": "Please wait until all plugins have finished loading.",
+    "description": "Locs.get_PluginButtonToolTip_WaitingForBoot"
+  },
+  "InstallerButtonStillLoadingTooltip": {
+    "message": "This plugin is still loading.",
+    "description": "Locs.get_PluginButtonToolTip_StillLoading"
+  },
+  "InstallerButtonBusyTooltip": {
+    "message": "This plugin is still loading or unloading.",
+    "description": "Locs.get_PluginButtonToolTip_Busy"
+  },
+  "InstallerButtonWaitingForToggleTooltip": {
+    "message": "Please wait until all plugins have been enabled or disabled.",
+    "description": "Locs.get_PluginButtonToolTip_WaitingForToggle"
   },
   "InstallerSingleProfileDisabled": {
     "message": "The collection '{0}' which contains this plugin is disabled.\nPlease enable it in the collections manager to toggle the plugin individually.",
@@ -2296,7 +2344,7 @@
     "description": "Locs.get_FeedbackModal_NotificationError"
   },
   "InstallerTestingWarning": {
-    "message": "Warning###InstallerTestingWarning",
+    "message": "Warning",
     "description": "Locs.get_TestingWarningModal_Title"
   },
   "InstallerTestingWarningDowngradeBody": {
@@ -2304,7 +2352,7 @@
     "description": "Locs.get_TestingWarningModal_DowngradeBody"
   },
   "InstallerDeletePluginConfigWarning": {
-    "message": "Warning###InstallerDeletePluginConfigWarning",
+    "message": "Warning",
     "description": "Locs.get_DeletePluginConfigWarningModal_Title"
   },
   "InstallerDeletePluginConfigWarningExplainTesting": {
@@ -2518,6 +2566,10 @@
   "ProfileManagerNotInstalled": {
     "message": "{0} (Not Installed)",
     "description": "Locs.NotInstalled"
+  },
+  "ProfileManagerStillLoading": {
+    "message": "{0} (Loading)",
+    "description": "Locs.StillLoading"
   },
   "ProfileManagerPickerInNCollections": {
     "message": "(in {0} other collections)",
