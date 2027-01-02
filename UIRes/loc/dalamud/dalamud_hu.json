@@ -53,7 +53,7 @@
   },
   "DalamudInstallerPluginChangelogHelp": {
     "message": "Változásnapló megnyitása",
-    "description": "<>c__DisplayClass65_0.<PrintUpdatedPlugins>b__0"
+    "description": "<>c__DisplayClass80_0.<PrintUpdatedPlugins>b__0"
   },
   "InstallerUpdateStatusPending": {
     "message": "Függőben",
@@ -69,6 +69,10 @@
   },
   "InstallerUpdateStatusFailedLoad": {
     "message": "A betöltés meghiúsult",
+    "description": "PluginUpdateStatus.LocalizeUpdateStatusKind"
+  },
+  "InstallerUpdateStatusBusy": {
+    "message": "Still loading or unloading",
     "description": "PluginUpdateStatus.LocalizeUpdateStatusKind"
   },
   "InstallerUpdateStatusSuccess": {
@@ -119,6 +123,10 @@
     "message": "A(z) „{0}” gyűjtemény engedélyezése folyamatban...",
     "description": "PluginManagementCommandHandler.HandleProfileOperation"
   },
+  "ProfileCommandsWaitingForBoot": {
+    "message": "Some plugins are still loading. This command may not run right-away.",
+    "description": "PluginManagementCommandHandler.HandleProfileOperation"
+  },
   "PluginCommandsFailed": {
     "message": "A(z) „{0}” bővítmény legutóbbi be-/kitöltése meghiúsult. A művelet megszakadt.",
     "description": "PluginManagementCommandHandler.HandlePluginOperation"
@@ -138,6 +146,22 @@
   "PluginCommandsDisabling": {
     "message": "A(z) „{0}” bővítmény letiltása folyamatban...",
     "description": "PluginManagementCommandHandler.HandlePluginOperation"
+  },
+  "PluginCommandsDeferred": {
+    "message": "Plugin \"{0}\" is still loading or unloading. {1}",
+    "description": "PluginManagementCommandHandler.PrintIfDeferred"
+  },
+  "PluginCommandsDeferredEnable": {
+    "message": "It will be enabled after the process completes.",
+    "description": "PluginManagementCommandHandler.OnEnablePlugin"
+  },
+  "PluginCommandsDeferredDisable": {
+    "message": "It will be disabled after the process completes.",
+    "description": "PluginManagementCommandHandler.OnDisablePlugin"
+  },
+  "PluginCommandsDeferredToggle": {
+    "message": "It will be toggled after the process completes.",
+    "description": "PluginManagementCommandHandler.OnTogglePlugin"
   },
   "ProfileCommandsNotFound": {
     "message": "A(z) „{0}” gyűjtemény nem található.",
@@ -855,17 +879,17 @@
     "message": "Dalamud-beállítások",
     "description": "SettingsWindow.get_Title"
   },
-  "DalamudSettingsSearchPlaceholder": {
-    "message": "Beállítások keresése…",
-    "description": "SettingsWindow.Draw"
-  },
   "DalamudSettingsSaveBlocked": {
     "message": "Bizonyos funkciók érvénytelen beállításokkal rendelkeznek, ezért nem lehet az állapotukat elmenteni.",
     "description": "SettingsWindow.Draw"
   },
+  "DalamudSettingsSearchPlaceholder": {
+    "message": "Beállítások keresése…",
+    "description": "SettingsWindow.DrawSearchBox"
+  },
   "DalamudSettingsSearchResults": {
     "message": "Keresési eredmények",
-    "description": "SettingsWindow.DrawSearchResults"
+    "description": "SettingsWindow.DrawHeader"
   },
   "DalamudSettingsNoSearchResultsFound": {
     "message": "Nincs találat…",
@@ -1081,11 +1105,11 @@
   },
   "DalamudSettingsAutoUpdateOptInNeverUpdate": {
     "message": "Automatikus frissítés soha",
-    "description": "SettingsTabAutoUpdates.<Draw>g__OptKindToString|13_5"
+    "description": "SettingsTabAutoUpdates.<Draw>g__OptKindToString|15_5"
   },
   "DalamudSettingsAutoUpdateOptInAlwaysUpdate": {
     "message": "Automatikus frissítés mindig",
-    "description": "SettingsTabAutoUpdates.<Draw>g__OptKindToString|13_5"
+    "description": "SettingsTabAutoUpdates.<Draw>g__OptKindToString|15_5"
   },
   "DalamudSettingsBadge": {
     "message": "Jelvények",
@@ -1137,26 +1161,26 @@
   },
   "DalamudSettingsBadgeCornerTopRight": {
     "message": "Jobb felső sarok",
-    "description": "<>c.<.ctor>b__10_4"
+    "description": "<>c.<.ctor>b__12_4"
   },
   "DalamudSettingsBadgeCornerTopLeft": {
     "message": "Bal felső sarok",
-    "description": "<>c.<.ctor>b__10_4"
+    "description": "<>c.<.ctor>b__12_4"
   },
   "DalamudSettingsBadgeCornerBottomRight": {
     "message": "Jobb alsó sarok",
-    "description": "<>c.<.ctor>b__10_4"
+    "description": "<>c.<.ctor>b__12_4"
   },
   "DalamudSettingsBadgeCornerBottomLeft": {
     "message": "Bal alsó sarok",
-    "description": "<>c.<.ctor>b__10_4"
+    "description": "<>c.<.ctor>b__12_4"
   },
   "DalamudSettingsServerInfoBar": {
     "message": "Kiszolgálóinformációs sáv",
     "description": "SettingsTabDtr.get_Title"
   },
   "DalamudSettingServerInfoBarHint": {
-    "message": "A különböző bővítményeknek lehetősége van további információval bővíteni a kiszolgálóinformációs sávot (ahol a játék a jelenlegi világot és az időt mutatja).\nEzeket a lehetőségeket itt rendezheted át vagy tilthatod le.",
+    "message": "Plugins can put additional information into your server information bar (where world & time can be seen).\nYou can reorder and disable these here.",
     "description": "SettingsTabDtr.Draw"
   },
   "DalamudSettingServerInfoBarDidNone": {
@@ -1177,6 +1201,10 @@
   },
   "DalamudSettingServerInfoBarDirectionHint": {
     "message": "Ha ezt engedélyezed, akkor a kiszolgálóinformációs sáv elemei nem balra, hanem jobbra fognak bővülni.",
+    "description": "SettingsTabDtr.Draw"
+  },
+  "DalamudSettingServerInfoBarDirectionCheckboxLabel": {
+    "message": "Swap Direction",
     "description": "SettingsTabDtr.Draw"
   },
   "DalamudSettingEnableDeveloperMode": {
@@ -1353,7 +1381,7 @@
   },
   "DalamudSettingsChannelNone": {
     "message": "Ne válaszd ki a „None” (egyik sem) lehetőséget!",
-    "description": "<>c.<.ctor>b__7_2"
+    "description": "<>c.<.ctor>b__9_2"
   },
   "DalamudSettingsVisual": {
     "message": "Megjelenítés",
@@ -1615,14 +1643,6 @@
     "message": "Valami történik!",
     "description": "Locs.get_LoadingIndicator_Unknown"
   },
-  "InstallerLoadingIndicatorEnablingSingle": {
-    "message": "Bővítmény engedélyezése…",
-    "description": "Locs.get_LoadingIndicator_EnablingSingle"
-  },
-  "InstallerLoadingIndicatorDisablingSingle": {
-    "message": "Bővítmény letiltása…",
-    "description": "Locs.get_LoadingIndicator_DisablingSingle"
-  },
   "InstallerLoadingIndicatorUpdatingSingle": {
     "message": "Bővítmény frissítése...",
     "description": "Locs.get_LoadingIndicator_UpdatingSingle"
@@ -1639,29 +1659,17 @@
     "message": "Tárolók betöltése…",
     "description": "Locs.get_LoadingIndicator_ManagerLoadingRepositoriesTitle"
   },
-  "InstallerLoadingIndicatorManagerLoadingUrl": {
-    "message": "A(z) {0} betöltése…",
-    "description": "Locs.get_LoadingIndicator_ManagerLoadingUrl"
-  },
   "InstallerLoadingIndicatorManagerLoadingPluginsTitle": {
     "message": "Telepített bővítmények betöltése…",
     "description": "Locs.get_LoadingIndicator_ManagerLoadingPluginsTitle"
-  },
-  "InstallerLoadingIndicatorManagerLoadingPlugin": {
-    "message": "A(z) {0} betöltése…",
-    "description": "Locs.get_LoadingIndicator_ManagerLoadingPlugin"
-  },
-  "InstallerLoadingIndicatorManagerLoadingBothTitle": {
-    "message": "Tárolók és bővítmények betöltése…",
-    "description": "Locs.get_LoadingIndicator_ManagerLoadingBothTitle"
   },
   "InstallerLoadingIndicatorProfilesLoading": {
     "message": "Gyűjtemények beállításainak feldolgozása…",
     "description": "Locs.get_LoadingIndicator_ProfilesLoading"
   },
-  "InstallerLoadingIndicatorStillLoadingLine1": {
-    "message": "Lehetséges, hogy egy bővítmény akadályozza a telepítőt.",
-    "description": "Locs.get_LoadingIndicator_StillLoadingLine1"
+  "InstallerLoadingIndicatorSlowBootLine1": {
+    "message": "One of your plugins is taking a long time to load.",
+    "description": "Locs.get_LoadingIndicator_SlowBootLine1"
   },
   "InstallerLoadingIndicatorStillLoadingLine2": {
     "message": "Próbáld meg újraindítani a játékot csökkentett módban és a bővítmény törlését.",
@@ -1678,6 +1686,14 @@
   "InstallerDownloadFailed": {
     "message": "A letöltés meghiúsult.",
     "description": "Locs.get_TabBody_DownloadFailed"
+  },
+  "InstallerUnreadablePlugins": {
+    "message": "Some installed plugins could not be read.\nPlease check the logs for errors or reach out for help.",
+    "description": "Locs.get_TabBody_UnreadablePlugins"
+  },
+  "InstallerBannerDismiss": {
+    "message": "Dismiss",
+    "description": "Locs.get_Banner_Dismiss"
   },
   "InstallerSafeMode": {
     "message": "A Dalamud jelenleg csökkentett módban fut. A bővítmények engedélyezéséhez újra kell indítanod a játékot.",
@@ -1746,6 +1762,10 @@
   "InstallerInstalled": {
     "message": " (telepítve)",
     "description": "Locs.get_PluginTitleMod_Installed"
+  },
+  "InstallerPluginLoading": {
+    "message": " (loading)",
+    "description": "Locs.get_PluginTitleMod_Loading"
   },
   "InstallerDisabled": {
     "message": " (letiltva)",
@@ -1943,13 +1963,21 @@
     "message": "A bővítmény betöltése meghiúsult. További információért vedd fel a kapcsolatot a szerzővel.",
     "description": "Locs.get_PluginBody_LoadFailed"
   },
+  "InstallerUnloadFailedPluginBody": {
+    "message": "This plugin failed to unload. You may have to restart the game before it can be loaded again.",
+    "description": "Locs.get_PluginBody_UnloadFailed"
+  },
   "InstallerBannedPluginBody ": {
     "message": "A bővítmény kompatibilitási problémák miatt automatikusan le lett tiltva és nem használható.",
     "description": "Locs.get_PluginBody_Banned"
   },
-  "InstallerPolicyPluginBody ": {
-    "message": "Az ezen típusú bővítmények betöltése kézileg letiltásra került.",
-    "description": "Locs.get_PluginBody_Policy"
+  "InstallerPolicyNotLoadedPluginBody": {
+    "message": "This plugin was not loaded, as plugins of this type are currently blocked from loading.",
+    "description": "Locs.get_PluginBody_PolicyNotLoaded"
+  },
+  "InstallerPolicyCannotEnablePluginBody": {
+    "message": "This plugin cannot be enabled, as plugins of this type are currently blocked from loading.",
+    "description": "Locs.get_PluginBody_PolicyCannotEnable"
   },
   "InstallerBannedPluginBodyReason ": {
     "message": "A bővítmény automatikusan letiltása került: {0}",
@@ -2058,6 +2086,26 @@
   "InstallerButtonSafeModeTooltip": {
     "message": "Csökkentett módban nem használhatsz bővítményeket.",
     "description": "Locs.get_PluginButtonToolTip_SafeMode"
+  },
+  "InstallerButtonPolicyTooltip": {
+    "message": "Plugins of this type are currently blocked from loading.",
+    "description": "Locs.get_PluginButtonToolTip_Policy"
+  },
+  "InstallerButtonWaitingForBootTooltip": {
+    "message": "Please wait until all plugins have finished loading.",
+    "description": "Locs.get_PluginButtonToolTip_WaitingForBoot"
+  },
+  "InstallerButtonStillLoadingTooltip": {
+    "message": "This plugin is still loading.",
+    "description": "Locs.get_PluginButtonToolTip_StillLoading"
+  },
+  "InstallerButtonBusyTooltip": {
+    "message": "This plugin is still loading or unloading.",
+    "description": "Locs.get_PluginButtonToolTip_Busy"
+  },
+  "InstallerButtonWaitingForToggleTooltip": {
+    "message": "Please wait until all plugins have been enabled or disabled.",
+    "description": "Locs.get_PluginButtonToolTip_WaitingForToggle"
   },
   "InstallerSingleProfileDisabled": {
     "message": "Ez a bővítmény a(z) „{0}” gyűjtemény része, ami jelenleg le van tiltva.\nA bővítmény ki-/bekapcsolásához először engedélyezd a gyűjteménykezelőben.",
@@ -2296,7 +2344,7 @@
     "description": "Locs.get_FeedbackModal_NotificationError"
   },
   "InstallerTestingWarning": {
-    "message": "Figyelmeztetés###InstallerTestingWarning",
+    "message": "Warning",
     "description": "Locs.get_TestingWarningModal_Title"
   },
   "InstallerTestingWarningDowngradeBody": {
@@ -2304,7 +2352,7 @@
     "description": "Locs.get_TestingWarningModal_DowngradeBody"
   },
   "InstallerDeletePluginConfigWarning": {
-    "message": "Figyelmeztetés###InstallerDeletePluginConfigWarning",
+    "message": "Warning",
     "description": "Locs.get_DeletePluginConfigWarningModal_Title"
   },
   "InstallerDeletePluginConfigWarningExplainTesting": {
@@ -2518,6 +2566,10 @@
   "ProfileManagerNotInstalled": {
     "message": "{0} (nem telepített)",
     "description": "Locs.NotInstalled"
+  },
+  "ProfileManagerStillLoading": {
+    "message": "{0} (Loading)",
+    "description": "Locs.StillLoading"
   },
   "ProfileManagerPickerInNCollections": {
     "message": "(és {0} további gyűjtemény)",
